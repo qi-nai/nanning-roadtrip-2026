@@ -13,7 +13,7 @@
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:title" content="南宁出发 · 7 天 6 晚自驾游方案">
-<meta property="og:description" content="2026.12.21–12.27，6 条路线可选：主选 D 粤西→广州，次选 C 滇东南；交互地图、逐日行程、玩法时长、门票与美食人均、一周天气。">
+<meta property="og:description" content="2026.12.21–12.27，6 条路线可选：主选 A 粤西→广州，次选 B 滇东南；交互地图、逐日行程、玩法时长、门票与美食人均、一周天气。">
 <meta property="og:locale" content="zh_CN">
 <style>
 /* ============ 桂行记 · 旅行方案样式 ============ */
@@ -200,6 +200,8 @@ button{font-family:inherit}
 .meter i{height:5px;flex:1;border-radius:3px;background:#e8e0d2}
 .meter i.on{background:var(--accent)}
 .meter-row b{font-weight:700;color:var(--ink);font-size:12px;font-variant-numeric:tabular-nums}
+.card-toll{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:10px;padding:6px 10px;border-radius:10px;background:#fbf6ea;border:1px dashed #e3d4b4;font-size:11.5px;color:#6d5d43}
+.card-toll b{font-family:var(--serif);font-size:14px;color:#7a4b12;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .card-actions{display:flex;align-items:center;gap:8px;margin-top:14px}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;cursor:pointer;
@@ -215,7 +217,7 @@ button{font-family:inherit}
 
 /* ---------- 对比表 ---------- */
 .table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--shadow-sm);-webkit-overflow-scrolling:touch}
-table.cmp{border-collapse:collapse;width:100%;min-width:1020px;font-size:13px}
+table.cmp{border-collapse:collapse;width:100%;min-width:1140px;font-size:13px}
 table.cmp th,table.cmp td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:top}
 table.cmp thead th{
   background:#f7f2e8;font-size:11.5px;letter-spacing:.08em;color:#7c715f;font-weight:700;white-space:nowrap;
@@ -282,7 +284,7 @@ table.wx-table thead th:first-child{z-index:3}
 .plan-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .plan-tags .tag{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.16);color:#f2ead9}
 .plan-stats{
-  position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:24px;
+  position:relative;z-index:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:24px;
 }
 .pstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:11px 13px;backdrop-filter:blur(4px)}
 .pstat b{display:block;font-family:var(--serif);font-size:20px;line-height:1.25;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
@@ -293,6 +295,8 @@ table.wx-table thead th:first-child{z-index:3}
   border-left:4px solid #ecc37f;border-radius:12px;padding:12px 15px;font-size:13.5px;line-height:1.7;color:#e7eee9;
 }
 .wx-strategy b{color:#f6d59c;font-weight:700;letter-spacing:.04em;margin-right:6px}
+.toll-note{position:relative;z-index:1;margin:10px 0 0;font-size:12px;line-height:1.65;color:#b8c9c1}
+.toll-note b{color:#f6d59c;font-weight:700;letter-spacing:.04em;margin-right:6px}
 .plan-body{padding-top:18px}
 .plan-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:18px;align-items:start}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
@@ -383,8 +387,9 @@ table.wx-table thead th:first-child{z-index:3}
 .day-main{min-width:0}
 .day-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:4px}
 .day-title{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.35;margin:0 4px 0 0}
-.drive-chip,.wx-chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;line-height:1.55}
+.drive-chip,.toll-chip,.wx-chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;line-height:1.55}
 .drive-chip{background:color-mix(in srgb, var(--accent) 10%, #fff);color:color-mix(in srgb, var(--accent) 86%, #000);border:1px solid color-mix(in srgb, var(--accent) 24%, #fff);font-variant-numeric:tabular-nums}
+.toll-chip{background:#fbf3e2;color:#7a4b12;border:1px solid #ead9b8;font-variant-numeric:tabular-nums}
 .wx-chip.sun{background:#fff1d2;color:#8a5a08;border:1px solid #f0ddb4}
 .wx-chip.cloud{background:#eef2f4;color:#48606c;border:1px solid #d8e0e4}
 .wx-chip.overcast{background:#eceeed;color:#58635e;border:1px solid #dadddc}
@@ -481,7 +486,8 @@ table.wx-table thead th:first-child{z-index:3}
   .pstat{background:#fff;border-color:#bbb}
   .pstat b,.pstat span{color:#111}
   .plan-tags .tag,.wx-strategy{background:#fff;color:#111;border-color:#bbb}
-  .wx-strategy b{color:#111}
+  .wx-strategy b,.toll-note b{color:#111}
+  .toll-note{color:#333}
   .city-card{position:static;max-height:none;overflow:visible}
   a{color:#111}
 }
@@ -501,12 +507,12 @@ table.wx-table thead th:first-child{z-index:3}
       </a>
       <nav class="tabs" role="tablist" aria-label="页面导航">
         <button class="tab" role="tab" id="tabbtn-overview" data-tab="overview" aria-controls="tab-overview" aria-selected="true">总览 · 怎么选</button>
-        <button class="tab" role="tab" id="tabbtn-D" data-tab="D" aria-controls="tab-D" aria-selected="false">D 粤西广州 · 主选</button>
-        <button class="tab" role="tab" id="tabbtn-C" data-tab="C" aria-controls="tab-C" aria-selected="false">C 滇东南 · 次选</button>
-        <button class="tab" role="tab" id="tabbtn-A" data-tab="A" aria-controls="tab-A" aria-selected="false">A 黔桂环线</button>
-        <button class="tab" role="tab" id="tabbtn-F" data-tab="F" aria-controls="tab-F" aria-selected="false">F 桂西边关</button>
-        <button class="tab" role="tab" id="tabbtn-B" data-tab="B" aria-controls="tab-B" aria-selected="false">B 黔渝重庆</button>
-        <button class="tab" role="tab" id="tabbtn-E" data-tab="E" aria-controls="tab-E" aria-selected="false">E 桂北漓江</button>
+        <button class="tab" role="tab" id="tabbtn-A" data-tab="A" aria-controls="tab-A" aria-selected="false">A 粤西广州 · 主选</button>
+        <button class="tab" role="tab" id="tabbtn-B" data-tab="B" aria-controls="tab-B" aria-selected="false">B 滇东南 · 次选</button>
+        <button class="tab" role="tab" id="tabbtn-C" data-tab="C" aria-controls="tab-C" aria-selected="false">C 黔桂环线</button>
+        <button class="tab" role="tab" id="tabbtn-D" data-tab="D" aria-controls="tab-D" aria-selected="false">D 桂西边关</button>
+        <button class="tab" role="tab" id="tabbtn-E" data-tab="E" aria-controls="tab-E" aria-selected="false">E 黔渝重庆</button>
+        <button class="tab" role="tab" id="tabbtn-F" data-tab="F" aria-controls="tab-F" aria-selected="false">F 桂北漓江</button>
         <button class="tab" role="tab" id="tabbtn-weather" data-tab="weather" aria-controls="tab-weather" aria-selected="false">一周天气</button>
         <button class="tab" role="tab" id="tabbtn-tips" data-tab="tips" aria-controls="tab-tips" aria-selected="false">自驾与长辈</button>
       </nav>
@@ -535,7 +541,7 @@ table.wx-table thead th:first-child{z-index:3}
             <div class="rhythm-item"><span class="rt">12/21–23</span><span class="rx"><b>干爽窗口</b>：小七孔、普者黑、广州 / 肇庆最舒服，把最看天的山水放这里。</span></div>
             <div class="rhythm-item"><span class="rt">12/24–26</span><span class="rx"><b>冷空气 + 雨</b>：桂西、黔中黔南、滇东边缘有小雨，改博物馆、古城、温泉、美食。</span></div>
             <div class="rhythm-item"><span class="rt">12/27</span><span class="rx"><b>返程日</b>：南宁多云转晴 17/7℃，广东、桂东也转干，回程友好。</span></div>
-            <div class="rhythm-item"><span class="rt">结论</span><span class="rx"><b>主选 D 粤西广州（最轻松、雨最少），次选 C 滇东南（天气最舒服）</b>；原计划 A 也能走，但要带羽绒服、按雨调整。</span></div>
+            <div class="rhythm-item"><span class="rt">结论</span><span class="rx"><b>主选 A 粤西广州（最轻松、雨最少），次选 B 滇东南（天气最舒服）</b>；原计划 C 也能走，但要带羽绒服、按雨调整。</span></div>
           </div>
           <p class="side-note">天气来源：中国天气网 / 中央气象台 / 墨迹天气（2026-12-18 更新）。8–15 天预报是趋势、不是保证；每天 7:00 再看一次。</p>
         </aside>
@@ -544,10 +550,10 @@ table.wx-table thead th:first-child{z-index:3}
       <div class="verdict">
         <div class="verdict-mark">选</div>
         <div>
-          <h2>方案已定：主选 D 粤西→广州，次选 C 滇东南</h2>
-          <p><b>D 粤西→广州（天气 8.5/10 · 主选 · 最轻松）</b>：约 1,500 km、纯开约 16 小时，日均只开 2.3 小时；梧州骑楼、肇庆七星岩、广州早茶、佛山美食、开平碉楼、海陵岛看海一路吃过去，长辈最不累。广州 / 肇庆几乎全程无雨，只有海陵岛风大不能下海。</p>
-          <p><b>C 滇东南（天气 9/10 · 次选）</b>：15–21℃，前半周干爽，普者黑、弥勒温泉、建水小火车、昆明红嘴鸥一条龙，天气最舒服；代价是 D6 昆明→百色要开约 6.5 小时（备选可拆到兴义住一晚）。如果 12/20 晚看天气发现广东转雨，就换它。</p>
-          <p class="alt">其余按推荐度排：<b>A 黔桂环线</b>（原计划）已保留并做了“雨天版”排序——小七孔抢在 12/22 晴天，12/24–25 的雨换成省博、青岩、安顺小吃，12/26 转阴再玩黄果树；<b>F 桂西边关</b> 每天只开 1.5–3 小时，是外公累了时的省力保底；<b>B 重庆</b> 最累，除非砍掉一站，否则不太建议带长辈走；<b>E 桂北漓江</b> 适合想看烟雨漓江、不介意下雨。</p>
+          <h2>方案已定：主选 A 粤西→广州，次选 B 滇东南</h2>
+          <p><b>A 粤西→广州（天气 8.5/10 · 主选 · 最轻松）</b>：约 1,500 km、纯开约 16 小时，日均只开 2.3 小时；梧州骑楼、肇庆七星岩、广州早茶、佛山美食、开平碉楼、海陵岛看海一路吃过去，长辈最不累。广州 / 肇庆几乎全程无雨，只有海陵岛风大不能下海。</p>
+          <p><b>B 滇东南（天气 9/10 · 次选）</b>：15–21℃，前半周干爽，普者黑、弥勒温泉、建水小火车、昆明红嘴鸥一条龙，天气最舒服；代价是 D6 昆明→百色要开约 6.5 小时（备选可拆到兴义住一晚）。如果 12/20 晚看天气发现广东转雨，就换它。</p>
+          <p class="alt">其余按推荐度排：<b>C 黔桂环线</b>（原计划）已保留并做了“雨天版”排序——小七孔抢在 12/22 晴天，12/24–25 的雨换成省博、青岩、安顺小吃，12/26 转阴再玩黄果树；<b>D 桂西边关</b> 每天只开 1.5–3 小时，是外公累了时的省力保底；<b>E 重庆</b> 最累，除非砍掉一站，否则不太建议带长辈走；<b>F 桂北漓江</b> 适合想看烟雨漓江、不介意下雨。</p>
         </div>
       </div>
 
@@ -566,8 +572,8 @@ table.wx-table thead th:first-child{z-index:3}
         <div class="sec-head">
           <div>
             <div class="sec-kicker">COMPARE</div>
-            <h2 id="h-cmp">放在一张表里：里程、强度、天气、预算</h2>
-            <p class="sec-desc">预算按 3 位成人、6 晚 2 间房、普通点餐、含油费过路费与门票 / 观光车估算，不含购物与高档餐厅；实际会随酒店档次浮动。</p>
+            <h2 id="h-cmp">放在一张表里：里程、强度、天气、预算与高速费</h2>
+            <p class="sec-desc">预算按 3 位成人、6 晚 2 间房、普通点餐、含油费、高速费与门票 / 观光车估算，不含购物与高档餐厅。高速费按 5/7 座一类客车约 0.45–0.55 元/km 估算（只算高速及桥隧段，市区 / 景区道路多免费），实际以收费站为准。</p>
           </div>
         </div>
         <div class="table-scroll">
@@ -666,12 +672,12 @@ table.wx-table thead th:first-child{z-index:3}
         <div class="tip-card">
           <p>打开“一周天气”看三件事：<b>① 12/22–23 想去的户外点是不是晴 / 多云；② 12/24–25 雨带落在哪；③ 12/27 返程路线有没有雨。</b> 然后对号入座：</p>
           <div class="decision">
-            <div class="dec"><em>主选</em><b>不想久坐车 → D 粤西广州</b><span>日均 2.3 小时，吃得好、雨最少；海陵岛风大不下海。</span></div>
-            <div class="dec"><em>天气备选</em><b>怕冷怕雨 → C 滇东南</b><span>15–21℃、前半周干爽；唯一长驾 D6 可拆到兴义。</span></div>
-            <div class="dec"><em>原计划</em><b>坚持贵州 → A 黔桂环线</b><span>小七孔抢 12/22 晴；24–25 雨日走省博 / 青岩 / 安顺；带羽绒服。</span></div>
-            <div class="dec"><em>省力保底</em><b>外公累了 → F 桂西边关</b><span>每天 1.5–3 小时车程，24–25 小雨正好看浩坤湖云雾。</span></div>
-            <div class="dec"><em>挑战之选</em><b>非去重庆不可 → B，但砍一站</b><span>总驾驶 26 小时；砍掉西江或荔波，或 D1 只到贵阳。</span></div>
-            <div class="dec"><em>烟雨情怀</em><b>不介意下雨 → E 桂北漓江</b><span>23–24 阳朔小雨，游船 / 银子岩照玩；25 后黄姚、梧州转晴。</span></div>
+            <div class="dec"><em>主选</em><b>不想久坐车 → A 粤西广州</b><span>日均 2.3 小时，吃得好、雨最少；海陵岛风大不下海。</span></div>
+            <div class="dec"><em>次选</em><b>怕冷怕雨 → B 滇东南</b><span>15–21℃、前半周干爽；唯一长驾 D6 可拆到兴义。</span></div>
+            <div class="dec"><em>原计划</em><b>坚持贵州 → C 黔桂环线</b><span>小七孔抢 12/22 晴；24–25 雨日走省博 / 青岩 / 安顺；带羽绒服。</span></div>
+            <div class="dec"><em>省力保底</em><b>外公累了 → D 桂西边关</b><span>每天 1.5–3 小时车程，24–25 小雨正好看浩坤湖云雾。</span></div>
+            <div class="dec"><em>挑战之选</em><b>非去重庆不可 → E，但砍一站</b><span>总驾驶 26 小时；砍掉西江或荔波，或 D1 只到贵阳。</span></div>
+            <div class="dec"><em>烟雨情怀</em><b>不介意下雨 → F 桂北漓江</b><span>23–24 阳朔小雨，游船 / 银子岩照玩；25 后黄姚、梧州转晴。</span></div>
           </div>
         </div>
       </section>
@@ -685,11 +691,11 @@ table.wx-table thead th:first-child{z-index:3}
               <li><b>每 2 小时或 150 km 进一次服务区</b>，休息 15 分钟；两个人轮换开，D1 和 D6 这种长途日尤其要换。</li>
               <li><b>不赶夜路：</b>12 月南方 18:00 前就天黑，山区 / 高速雨夜视线差；每天 17:30 前到酒店。</li>
               <li><b>雨雾天：</b>开雾灯、降速、拉大车距，不急刹；贵州、桂北山区隧道群多，出隧道口注意横风。</li>
-              <li><b>结冰 / 雨夹雪：</b>A、B 线高海拔（雷山、西江、黄果树）如遇 0℃ 以下降雨，问清酒店是否备防滑链，必要时改走高速主线、放弃山路景点。</li>
+              <li><b>结冰 / 雨夹雪：</b>C、E 线高海拔（雷山、西江、黄果树）如遇 0℃ 以下降雨，问清酒店是否备防滑链，必要时改走高速主线、放弃山路景点。</li>
               <li><b>停车：</b>酒店优先选“免费停车 + 电梯”；古镇（西江、黄姚、建水）车停外围停车场，别硬开进石板街。</li>
               <li><b>证件包：</b>身份证、驾驶证、行驶证、交强险 / 商业险电子单；放在副驾手套箱一个拉链袋里。</li>
               <li><b>导航：</b>提前下载离线地图；山区信号弱，别只依赖实时路况；给妈妈和外公手机开好位置共享。</li>
-              <li><b>收费站 / ETC：</b>确认 ETC 正常或备一点现金；春节前暂无免费高速，按 0.45–0.55 元/km 估算过路费。</li>
+              <li><b>收费站 / ETC：</b>确认 ETC 正常或备一点现金；春节前暂无免费高速。高速费按 5/7 座一类客车约 0.45–0.55 元/km 估算，ETC 通常再有 95–98 折、桥隧可能另加；每条线的合计与每日金额都标在对应方案里，实际以收费站为准。</li>
               <li><b>保险：</b>给 3 人各买一份 7 天境内自驾 / 旅行意外险（约 ¥10–40/人），含紧急医疗垫付更好。</li>
             </ul>
           </div>
@@ -743,9 +749,9 @@ table.wx-table thead th:first-child{z-index:3}
           </div>
 
           <div class="tip-card" style="grid-column:1 / -1">
-            <h3><span>预算</span>3 个人大概要花多少钱</h3>
+            <h3><span>预算</span>3 个人大概要花多少钱（含高速费）</h3>
             <ul id="budget-list" style="list-style:none;padding-left:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px"></ul>
-            <p style="font-size:12.5px;color:var(--muted);margin-top:8px">口径：油费 + 过路费按 1.1–1.2 元/km 估；住宿按 6 晚 × 2 间 × ¥260–400；餐饮按 3 人每天 ¥350–500；门票 / 观光车 / 游船按各线实际项目估算；不含购物、酒水与高档餐厅。实际以预订为准。</p>
+            <p style="font-size:12.5px;color:var(--muted);margin-top:8px">口径：总预算里已含油费和过路费，下面把<b>高速费估算单独拆出来</b>（按 5/7 座一类客车、高速路段约 0.45–0.55 元/km，含少量桥隧，市区 / 景区道路多免费；不是额外再加一笔）；油费 + 过路费合计约 1.1–1.2 元/km；住宿按 6 晚 × 2 间 × ¥260–400；餐饮按 3 人每天 ¥350–500；门票 / 观光车 / 游船按各线实际项目估算；不含购物、酒水与高档餐厅。实际以预订和收费站为准。</p>
           </div>
         </div>
       </section>
@@ -1159,7 +1165,7 @@ Object.assign(CITIES, {
   }
 });
 
-/* ============ 城市玩法与美食数据（E 桂北线、F 桂西线新增城市） ============ */
+/* ============ 城市玩法与美食数据（F 桂北线、D 桂西线新增城市） ============ */
 Object.assign(CITIES, {
   liuzhou: {
     name: "柳州",
@@ -1323,11 +1329,11 @@ Object.assign(CITIES, {
   }
 });
 
-/* ============ 线路数据 A / B ============ */
+/* ============ 线路数据 C（黔桂环线）/ E（黔渝重庆）============ */
 const PLANS = [];
 
 PLANS.push({
-  id: "A",
+  id: "C",
   badge: "原定方案 · 贵州去百色回",
   short: "黔桂环线",
   title: "黔桂环线 · 贵州山水苗寨",
@@ -1344,7 +1350,8 @@ PLANS.push({
   weatherScore: 6.5,
   wxText: "后半周有雨、偏冷",
   budget: "约 ¥1.0–1.3 万",
-  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票观光车，不含购物",
+  budgetNote: "3 人合计，含油费、高速费约 ¥630–825（过路费）、6 晚住宿 2 间、餐饮、门票观光车，不含购物",
+  toll: "约 ¥630–825",
   tags: ["喀斯特", "苗寨夜景", "黄果树", "万峰林", "红色边城"],
   wxStrategy: "把最看天的两站压在 12/22（小七孔，晴）和 12/23（西江，阴）；12/24–25 冷空气带来小雨，正好安排省博、青岩、安顺小吃；12/26 转阴无雨，黄果树和万峰林也能玩。全程带羽绒服——西江、黄果树、兴义最低 0–4℃。",
   map: {
@@ -1374,6 +1381,7 @@ PLANS.push({
     {
       d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿荔波", route: "南宁 → 荔波",
       drive: "约 410 km · 5–5.5 小时", wx: "南宁 多云转晴 13/7℃ → 荔波 晴转多云 12/2℃",
+      toll: "约 ¥165–200",
       items: [
         ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
         ["12:00", "午饭在家 / 路上简餐，13:00 准时上高速（G75 兰海高速，都安 / 河池方向）。"],
@@ -1387,6 +1395,7 @@ PLANS.push({
     {
       d: "D2", date: "12/22", wd: "周二", title: "小七孔全天 · 晴天窗口", route: "荔波县城 → 小七孔（约 30 分钟）",
       drive: "约 30 km · 40 分钟", wx: "荔波 晴转阴 13/3℃",
+      toll: "¥0–10（县道 / 景区路）",
       items: [
         ["07:30", "早餐（米粉 / 包子），8:00 出发。"],
         ["08:30", "到小七孔东门，刷身份证入园，观光车先到卧龙潭。"],
@@ -1401,6 +1410,7 @@ PLANS.push({
     {
       d: "D3", date: "12/23", wd: "周三", title: "大七孔晨游 → 西江千户苗寨夜景", route: "荔波 → 西江",
       drive: "约 170 km · 2.5 小时", wx: "荔波 小雨 10/7℃ → 西江 阴 8/3℃",
+      toll: "约 ¥50–80",
       items: [
         ["08:00", "早餐后去大七孔（2 小时，天生桥 / 恐怖峡栈道）。"],
         ["10:30", "回酒店退房，11:00 出发（经三都 / 丹寨）。"],
@@ -1415,6 +1425,7 @@ PLANS.push({
     {
       d: "D4", date: "12/24", wd: "周四", title: "西江晨景 → 贵阳（雨天室内线）", route: "西江 → 贵阳",
       drive: "约 180 km · 2.5 小时", wx: "西江 阴 9/4℃ → 贵阳 小雨 8/4℃",
+      toll: "约 ¥75–100",
       items: [
         ["08:30", "清晨再上一次观景台看晨雾（1 小时），9:30 退房。"],
         ["10:30", "出发去贵阳，13:00 到市区，午餐。"],
@@ -1428,6 +1439,7 @@ PLANS.push({
     {
       d: "D5", date: "12/25", wd: "周五", title: "青岩古镇 → 安顺老城小吃", route: "贵阳 → 青岩 → 安顺",
       drive: "约 140 km · 2.5 小时（分段）", wx: "贵阳 小雨 7/2℃ → 安顺 阴 8/1℃",
+      toll: "约 ¥45–70",
       items: [
         ["08:30", "出发去青岩古镇（约 50 分钟），9:30–11:30 逛主街、吃卤猪脚。"],
         ["11:30", "出发去安顺（约 1.5 小时），13:00 到市区入住、午餐。"],
@@ -1440,6 +1452,7 @@ PLANS.push({
     {
       d: "D6", date: "12/26", wd: "周六", title: "黄果树大瀑布 → 兴义", route: "安顺 → 黄果树 → 兴义",
       drive: "约 235 km · 3.5 小时（分段）", wx: "安顺 阴 6/1℃ → 兴义 阴 10/3℃",
+      toll: "约 ¥95–125",
       items: [
         ["08:00", "早餐后出发去黄果树（约 45 分钟），9:00 入园。"],
         ["09:15", "陡坡塘（1 小时）→ 天星桥（2 小时，走下半程精华）。"],
@@ -1454,6 +1467,7 @@ PLANS.push({
     {
       d: "D7", date: "12/27", wd: "周日", title: "万峰林晨游 → 百色 → 南宁", route: "兴义 → 百色 → 南宁",
       drive: "约 460 km · 5.5–6 小时", wx: "兴义 阴 10/4℃ → 南宁 多云转晴 17/7℃",
+      toll: "约 ¥200–240",
       items: [
         ["07:30", "早餐，8:00 去万峰林（观光车 2 小时，八卦田 / 纳灰村）。"],
         ["10:00", "出发回南宁（经百色），12:30 在百色服务区 / 市区简餐。"],
@@ -1472,7 +1486,7 @@ PLANS.push({
 });
 
 PLANS.push({
-  id: "B",
+  id: "E",
   badge: "挑战版 · 车程最长",
   short: "黔渝大环线",
   title: "黔渝大环线 · 山城重庆",
@@ -1489,7 +1503,8 @@ PLANS.push({
   weatherScore: 5.5,
   wxText: "冷 + 后半周雨",
   budget: "约 ¥1.2–1.5 万",
-  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票观光车，不含购物",
+  budgetNote: "3 人合计，含油费、高速费约 ¥910–1,130（过路费）、6 晚住宿 2 间、餐饮、门票观光车，不含购物",
+  toll: "约 ¥910–1,130",
   tags: ["重庆", "火锅", "洪崖洞", "遵义", "苗寨", "小七孔"],
   wxStrategy: "前 4 天（12/21–24）基本无雨，适合赶路和逛重庆；12/25 起黔东南、黔南转阴小雨，西江和荔波都在 1–9℃ 的湿冷里。D6 下午抢玩小七孔、D7 上午大七孔 / 古镇后返程，避免周日赶路。若外公坐车超过 4 小时就累，不建议选这条。",
   map: {
@@ -1519,6 +1534,7 @@ PLANS.push({
     {
       d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿贵阳", route: "南宁 → 贵阳",
       drive: "约 580 km · 6.5–7 小时", wx: "南宁 多云转晴 13/7℃ → 贵阳 多云转阴 9/0℃",
+      toll: "约 ¥260–310",
       items: [
         ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
         ["13:00", "准时出发（G75 兰海高速，经都安 / 河池 / 都匀）。"],
@@ -1532,6 +1548,7 @@ PLANS.push({
     {
       d: "D2", date: "12/22", wd: "周二", title: "贵阳 → 重庆 · 洪崖洞夜景", route: "贵阳 → 重庆",
       drive: "约 380 km · 4.5 小时", wx: "贵阳 阴 8/2℃ → 重庆 阴 10/8℃",
+      toll: "约 ¥180–225",
       items: [
         ["08:30", "出发（兰海高速，经遵义 / 綦江）。"],
         ["11:00", "服务区休息 15 分钟。"],
@@ -1546,6 +1563,7 @@ PLANS.push({
     {
       d: "D3", date: "12/23", wd: "周三", title: "重庆全天 · 古镇与博物馆", route: "重庆市区（地铁 + 打车）",
       drive: "市区约 30 km · 1 小时", wx: "重庆 阴 11/9℃",
+      toll: "¥0（市区地铁）",
       items: [
         ["08:30", "磁器口古镇（2.5 小时，陈麻花、古镇小吃）。"],
         ["11:30", "古镇午餐或回市区江湖菜。"],
@@ -1559,6 +1577,7 @@ PLANS.push({
     {
       d: "D4", date: "12/24", wd: "周四", title: "重庆 → 遵义 · 遵义会议会址", route: "重庆 → 遵义",
       drive: "约 240 km · 3 小时", wx: "重庆 小雨 11/10℃ → 遵义 阴 6/4℃",
+      toll: "约 ¥110–140",
       items: [
         ["08:30", "冒小雨出发（兰海高速）。"],
         ["11:30", "到遵义，入住老城，捞沙巷午餐（羊肉粉 / 豆花面）。"],
@@ -1572,6 +1591,7 @@ PLANS.push({
     {
       d: "D5", date: "12/25", wd: "周五", title: "遵义 → 西江千户苗寨", route: "遵义 → 西江",
       drive: "约 290 km · 4 小时", wx: "遵义 阴 6/2℃ → 西江 阴 7/3℃",
+      toll: "约 ¥135–170",
       items: [
         ["07:30", "早餐后出发（经贵阳 / 凯里）。"],
         ["10:30", "服务区休息 15 分钟。"],
@@ -1585,6 +1605,7 @@ PLANS.push({
     {
       d: "D6", date: "12/26", wd: "周六", title: "西江晨景 → 荔波 · 小七孔精华", route: "西江 → 荔波",
       drive: "约 170 km · 2.5 小时", wx: "西江 少云 9/1℃ → 荔波 阴 15/4℃",
+      toll: "约 ¥55–80",
       items: [
         ["08:30", "寨内晨景 1 小时，9:30 退房出发。"],
         ["12:00", "到荔波，午餐。"],
@@ -1597,6 +1618,7 @@ PLANS.push({
     {
       d: "D7", date: "12/27", wd: "周日", title: "大七孔 / 古镇 → 南宁", route: "荔波 → 南宁",
       drive: "约 410 km · 5–5.5 小时", wx: "荔波 阴转多云 13/6℃ → 南宁 多云转晴 17/7℃",
+      toll: "约 ¥170–205",
       items: [
         ["08:00", "大七孔（1.5 小时）或睡到自然醒逛古镇。"],
         ["10:00", "出发回南宁（G75 兰海高速）。"],
@@ -1614,9 +1636,9 @@ PLANS.push({
   ]
 });
 
-/* ============ 线路数据 C / D ============ */
+/* ============ 线路数据 B（滇东南 · 次选）/ A（粤西→广州 · 主选）============ */
 PLANS.push({
-  id: "C",
+  id: "B",
   badge: "次选 · 天气最稳",
   short: "滇东南环线",
   title: "滇东南环线 · 温泉古城",
@@ -1633,7 +1655,8 @@ PLANS.push({
   weatherScore: 9,
   wxText: "干爽温和，仅 25 日局地小雨",
   budget: "约 ¥1.1–1.4 万",
-  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票观光车 / 游船 / 小火车，不含购物",
+  budgetNote: "3 人合计，含油费、高速费约 ¥850–1,040（过路费）、6 晚住宿 2 间、餐饮、门票观光车 / 游船 / 小火车，不含购物",
+  toll: "约 ¥850–1,040",
   tags: ["滇东南", "温泉", "古城", "红嘴鸥", "小火车", "百色进出"],
   wxStrategy: "本周滇东南天气最给力：12/21–24 多云到晴、15–21℃，普者黑和弥勒正好排在 22–24 日；12/25 建水 20℃、昆明 13℃，12/26 昆明 18℃；仅 12/25 弥勒 / 丘北有局地小雨，不影响行程。要咬牙的是 D6 昆明→百色约 6.5 小时，建议 7:30 前出发、两人轮换；不想开这么久可改住兴义（见备选）。",
   map: {
@@ -1664,6 +1687,7 @@ PLANS.push({
     {
       d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，傍晚到百色", route: "南宁 → 百色",
       drive: "约 230 km · 2.5 小时", wx: "南宁 多云转晴 13/7℃ → 百色 晴转多云 15/6℃",
+      toll: "约 ¥105–125",
       items: [
         ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
         ["13:00", "出发（G80 广昆高速），路好开。"],
@@ -1677,6 +1701,7 @@ PLANS.push({
     {
       d: "D2", date: "12/22", wd: "周二", title: "百色 → 普者黑 · 仙人洞村与日落", route: "百色 → 普者黑",
       drive: "约 370 km · 4–4.5 小时", wx: "百色 晴 18/6℃ → 丘北 多云 17/5℃",
+      toll: "约 ¥165–200",
       items: [
         ["08:00", "出发（G80 广昆高速 → 富宁 / 广南方向）。"],
         ["10:00", "富宁或广南服务区休息 15 分钟。"],
@@ -1691,6 +1716,7 @@ PLANS.push({
     {
       d: "D3", date: "12/23", wd: "周三", title: "普者黑乘船 → 弥勒 · 东风韵与温泉", route: "普者黑 → 弥勒",
       drive: "约 130 km · 2 小时", wx: "普者黑 多云 17/6℃ → 弥勒 多云 16/7℃",
+      toll: "约 ¥60–80",
       items: [
         ["08:30", "普者黑景区乘船（柳叶舟，2 小时，冬季不打水仗纯看山水）。"],
         ["11:00", "回民宿退房，11:30 出发去弥勒。"],
@@ -1705,6 +1731,7 @@ PLANS.push({
     {
       d: "D4", date: "12/24", wd: "周四", title: "弥勒 → 建水 · 古城小火车", route: "弥勒 → 建水",
       drive: "约 140 km · 2 小时", wx: "弥勒 多云 20/7℃ → 建水 多云 21/9℃",
+      toll: "约 ¥60–80",
       items: [
         ["08:30", "出发（高速 + 省道，约 2 小时）。"],
         ["10:30", "到建水，先到古城酒店放行李。"],
@@ -1719,6 +1746,7 @@ PLANS.push({
     {
       d: "D5", date: "12/25", wd: "周五", title: "建水古城 → 昆明 · 翠湖红嘴鸥", route: "建水 → 昆明",
       drive: "约 210 km · 3 小时", wx: "建水 多云 20/7℃ → 昆明 阴转多云 13/5℃",
+      toll: "约 ¥95–120",
       items: [
         ["08:00", "朱家花园（1.5 小时）或建水文庙，二选一。"],
         ["09:45", "退房，10:30 出发去昆明。"],
@@ -1733,6 +1761,7 @@ PLANS.push({
     {
       d: "D6", date: "12/26", wd: "周六", title: "昆明 → 百色（全程最长驾驶日）", route: "昆明 → 百色",
       drive: "约 570 km · 6.5 小时", wx: "昆明 阴转多云 18/6℃ → 百色 阴 16/8℃",
+      toll: "约 ¥260–310",
       items: [
         ["07:30", "早餐、退房；8:00–9:15 海埂大坝看红嘴鸥（视体力）。"],
         ["09:30", "出发上 G78 汕昆高速（经石林 / 陆良 / 罗平 / 兴义）。"],
@@ -1746,6 +1775,7 @@ PLANS.push({
     {
       d: "D7", date: "12/27", wd: "周日", title: "百色纪念园 → 南宁", route: "百色 → 南宁",
       drive: "约 230 km · 2.5 小时", wx: "百色 阴 17/9℃ → 南宁 多云转晴 17/7℃",
+      toll: "约 ¥105–125",
       items: [
         ["08:00", "早餐（卷筒粉）。"],
         ["09:00", "百色起义纪念园（周日开放，1.5 小时）或解放街 40 分钟。"],
@@ -1764,7 +1794,7 @@ PLANS.push({
 });
 
 PLANS.push({
-  id: "D",
+  id: "A",
   badge: "主选 · 最轻松 · 吃得最好",
   short: "粤西广州线",
   title: "粤西→广州 · 岭南美食环线",
@@ -1781,7 +1811,8 @@ PLANS.push({
   weatherScore: 8.5,
   wxText: "广东干爽，沿海风大",
   budget: "约 ¥1.0–1.3 万",
-  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票，不含购物与海鲜大餐加菜",
+  budgetNote: "3 人合计，含油费、高速费约 ¥615–770（过路费）、6 晚住宿 2 间、餐饮、门票，不含购物与海鲜大餐加菜",
+  toll: "约 ¥615–770",
   tags: ["早茶", "骑楼", "碉楼", "海岛", "车程最短", "美食"],
   wxStrategy: "广州、肇庆 12/21–27 基本无雨，13–20℃，是六条线里天气最稳的；梧州 12/22–25 有雨，但骑楼连廊正好遮雨；海陵岛有 60% 概率晴、东北风 4–5 级，不能下海但看海 / 博物馆没问题。整体只带轻薄羽绒 + 防风外套，长辈最舒服。",
   map: {
@@ -1812,6 +1843,7 @@ PLANS.push({
     {
       d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿梧州", route: "南宁 → 梧州",
       drive: "约 330 km · 3.5–4 小时", wx: "南宁 多云转晴 13/7℃ → 梧州 多云 14/4℃",
+      toll: "约 ¥150–180",
       items: [
         ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
         ["13:00", "出发（G80 广昆高速 → 梧州方向）。"],
@@ -1826,6 +1858,7 @@ PLANS.push({
     {
       d: "D2", date: "12/22", wd: "周二", title: "梧州早茶 → 肇庆七星岩", route: "梧州 → 肇庆",
       drive: "约 190 km · 2 小时", wx: "梧州 多云转小雨 16/6℃ → 肇庆 多云 15/8℃",
+      toll: "约 ¥85–105",
       items: [
         ["07:30", "冰泉豆浆馆早餐（白云山脚，滴珠豆浆 + 油条）。"],
         ["08:30", "骑楼城补拍 / 梧州博物馆（1 小时，可选）。"],
@@ -1840,6 +1873,7 @@ PLANS.push({
     {
       d: "D3", date: "12/23", wd: "周三", title: "肇庆城墙 → 广州 · 陈家祠与珠江夜游", route: "肇庆 → 广州",
       drive: "约 100 km · 1.5 小时", wx: "肇庆 多云 18/13℃ → 广州 多云 20/13℃",
+      toll: "约 ¥45–60",
       items: [
         ["08:30", "宋城墙 / 阅江楼（1 小时）。"],
         ["10:30", "退房出发去广州。"],
@@ -1855,6 +1889,7 @@ PLANS.push({
     {
       d: "D4", date: "12/24", wd: "周四", title: "广州全天 · 早茶与西关老城", route: "广州市区（地铁 + 打车）",
       drive: "市区约 20 km · 地铁", wx: "广州 多云 20/13℃",
+      toll: "¥0（市区地铁 + 打车）",
       items: [
         ["08:30", "早茶（点都德 / 陶陶居，9:00 前取号）。"],
         ["10:30", "南越王博物院（2 小时，室内）。"],
@@ -1868,6 +1903,7 @@ PLANS.push({
     {
       d: "D5", date: "12/25", wd: "周五", title: "广州 → 佛山祖庙 → 开平碉楼", route: "广州 → 佛山 → 开平",
       drive: "约 160 km · 2.5 小时（分段）", wx: "广州 多云 17/8℃ → 开平 多云 17/10℃",
+      toll: "约 ¥50–80",
       items: [
         ["08:30", "出发去佛山祖庙（约 40 分钟）。"],
         ["09:00", "祖庙（2 小时，10:00 醒狮表演，以景区为准）。"],
@@ -1883,6 +1919,7 @@ PLANS.push({
     {
       d: "D6", date: "12/26", wd: "周六", title: "开平 → 海陵岛 · 南海 I 号与银滩", route: "开平 → 海陵岛",
       drive: "约 150 km · 2 小时", wx: "开平 晴 17/7℃ → 海陵岛 晴 16/14℃（风 5 级）",
+      toll: "约 ¥65–85",
       items: [
         ["08:30", "立园（1.5 小时）或赤坎华侨古镇（2 小时）。"],
         ["10:30", "出发去海陵岛。"],
@@ -1898,6 +1935,7 @@ PLANS.push({
     {
       d: "D7", date: "12/27", wd: "周日", title: "海陵岛 → 南宁", route: "海陵岛 → 南宁",
       drive: "约 480 km · 5 小时", wx: "海陵岛 晴 16/13℃（风 5 级）→ 南宁 多云转晴 17/7℃",
+      toll: "约 ¥220–260",
       items: [
         ["08:30", "早餐后退房，9:00 出发（经茂名 / 玉林）。"],
         ["11:00", "服务区休息 15 分钟。"],
@@ -1915,9 +1953,9 @@ PLANS.push({
   ]
 });
 
-/* ============ 线路数据 E / F ============ */
+/* ============ 线路数据 F（桂北漓江）/ D（桂西边关）============ */
 PLANS.push({
-  id: "E",
+  id: "F",
   badge: "烟雨之选 · 山水情怀",
   short: "桂北漓江线",
   title: "桂北漓江 · 黄姚古城线",
@@ -1934,9 +1972,10 @@ PLANS.push({
   weatherScore: 5,
   wxText: "23–25 日多雨，烟雨漓江",
   budget: "约 ¥0.9–1.2 万",
-  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、游船 / 门票 / 观光车，不含购物",
+  budgetNote: "3 人合计，含油费、高速费约 ¥490–625（过路费）、6 晚住宿 2 间、餐饮、游船 / 门票 / 观光车，不含购物",
+  toll: "约 ¥490–625",
   tags: ["漓江", "烟雨", "古镇", "米粉", "车程短"],
-  wxStrategy: "12/22 下午起桂林、阳朔转小雨，23–24 日持续；25 日阳朔转多云、黄姚转晴，26–27 日桂东放晴。所以把“雨中也有味道”的漓江游船、十里画廊包车、银子岩溶洞排在前半段，把古镇、梧州和返程留给后半周的好天气。若讨厌雨天，这条不如 C / D。",
+  wxStrategy: "12/22 下午起桂林、阳朔转小雨，23–24 日持续；25 日阳朔转多云、黄姚转晴，26–27 日桂东放晴。所以把“雨中也有味道”的漓江游船、十里画廊包车、银子岩溶洞排在前半段，把古镇、梧州和返程留给后半周的好天气。若讨厌雨天，这条不如主选 A 粤西或次选 B 滇东南。",
   map: {
     nodes: [
       { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
@@ -1963,6 +2002,7 @@ PLANS.push({
     {
       d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿柳州", route: "南宁 → 柳州",
       drive: "约 220 km · 2.5 小时", wx: "南宁 多云转晴 13/7℃ → 柳州 晴 14/3℃",
+      toll: "约 ¥100–125",
       items: [
         ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
         ["13:00", "出发（G72 泉南高速）。"],
@@ -1977,6 +2017,7 @@ PLANS.push({
     {
       d: "D2", date: "12/22", wd: "周二", title: "柳州 → 桂林 · 象鼻山与两江四湖", route: "柳州 → 桂林",
       drive: "约 160 km · 2 小时", wx: "柳州 多云转小雨 15/5℃ → 桂林 阴转小雨 12/4℃",
+      toll: "约 ¥70–90",
       items: [
         ["08:30", "柳州博物馆（1.5 小时，周二开放、室内避雨）。"],
         ["10:30", "出发去桂林。"],
@@ -1992,6 +2033,7 @@ PLANS.push({
     {
       d: "D3", date: "12/23", wd: "周三", title: "桂林 → 阳朔 · 漓江三星游船", route: "桂林竹江码头 → 阳朔",
       drive: "约 65 km · 船程 4 小时", wx: "桂林 小雨 13/8℃ → 阳朔 小雨 13/8℃",
+      toll: "约 ¥25–35",
       items: [
         ["07:30", "早餐、退房；8:00 到竹江码头（行李装车，车停码头停车场）。"],
         ["09:00", "三星游船开船（全程约 4 小时，看九马画山、黄布倒影、20 元背景）。"],
@@ -2006,6 +2048,7 @@ PLANS.push({
     {
       d: "D4", date: "12/24", wd: "周四", title: "阳朔全天 · 遇龙河与银子岩", route: "阳朔（包车约 40 km）",
       drive: "包车约 40 km · 半天", wx: "阳朔 小雨 11/7℃",
+      toll: "¥0（包车，路费已含）",
       items: [
         ["08:30", "包车游十里画廊（1.5 小时，车上看 + 少量下车拍照）。"],
         ["10:30", "遇龙河畔（不入筏；富里桥 / 旧县段步行 1 小时）。"],
@@ -2020,6 +2063,7 @@ PLANS.push({
     {
       d: "D5", date: "12/25", wd: "周五", title: "阳朔 → 黄姚古镇", route: "阳朔 → 黄姚",
       drive: "约 210 km · 2.5–3 小时", wx: "阳朔 多云 13/4℃ → 黄姚 少云转晴 10/7℃",
+      toll: "约 ¥80–110",
       items: [
         ["08:30", "出发（经恭城 / 钟山）。"],
         ["11:30", "到黄姚，先午餐豆豉鸡。"],
@@ -2034,6 +2078,7 @@ PLANS.push({
     {
       d: "D6", date: "12/26", wd: "周六", title: "黄姚晨景 → 梧州骑楼城", route: "黄姚 → 梧州",
       drive: "约 170 km · 2 小时", wx: "黄姚 晴 13/5℃ → 梧州 多云 15/5℃",
+      toll: "约 ¥65–85",
       items: [
         ["08:30", "晨逛黄姚 1 小时，9:30 退房。"],
         ["10:00", "出发去梧州。"],
@@ -2048,6 +2093,7 @@ PLANS.push({
     {
       d: "D7", date: "12/27", wd: "周日", title: "梧州 → 南宁", route: "梧州 → 南宁",
       drive: "约 330 km · 3.5–4 小时", wx: "梧州 多云 17/6℃ → 南宁 多云转晴 17/7℃",
+      toll: "约 ¥150–180",
       items: [
         ["08:00", "冰泉豆浆馆早餐（滴珠豆浆 + 油条）。"],
         ["09:00", "出发回南宁。"],
@@ -2066,7 +2112,7 @@ PLANS.push({
 });
 
 PLANS.push({
-  id: "F",
+  id: "D",
   badge: "慢游保底 · 最省心",
   short: "桂西边关线",
   title: "桂西边关 · 明仕浩坤慢游线",
@@ -2083,7 +2129,8 @@ PLANS.push({
   weatherScore: 6.5,
   wxText: "21–23 干爽，24–25 有小雨",
   budget: "约 ¥0.8–1.0 万",
-  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票 / 竹筏 / 观光车，不含购物",
+  budgetNote: "3 人合计，含油费、高速费约 ¥305–425（过路费）、6 晚住宿 2 间、餐饮、门票 / 竹筏 / 观光车，不含购物",
+  toll: "约 ¥305–425",
   tags: ["边关", "瀑布", "田园", "湖泊", "长辈最省力"],
   wxStrategy: "车程最短、每天只开 1.5–3 小时，但 12/23 起桂西转阴、24–25 日有小雨：把德天瀑布放 D2（22 日，多云到阴）、通灵大峡谷放 D3（23 日，阴天不晒），D4 转移浩坤湖（3 小时车程，雨天正好看云雾），D5 湖景后去百色。26–27 日转阴无雨，百色老城和返程都舒服。",
   map: {
@@ -2112,6 +2159,7 @@ PLANS.push({
     {
       d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿明仕田园", route: "南宁 → 明仕田园",
       drive: "约 210 km · 2.5–3 小时", wx: "南宁 多云转晴 13/7℃ → 大新 多云 14/5℃",
+      toll: "约 ¥85–110",
       items: [
         ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
         ["13:00", "出发（G7211 南友高速 → 崇左 → 大新）。"],
@@ -2125,6 +2173,7 @@ PLANS.push({
     {
       d: "D2", date: "12/22", wd: "周二", title: "德天跨国瀑布 → 靖西旧州", route: "明仕 → 德天 → 靖西",
       drive: "约 120 km · 2–2.5 小时（分段）", wx: "大新 阴转小雨 14/6℃ → 靖西 晴转多云 15/4℃",
+      toll: "约 ¥35–55",
       items: [
         ["08:00", "出发去德天（约 40 分钟）。"],
         ["08:45", "坐观光车上最高观景台，再一路往下到瀑布（2.5–3 小时）。"],
@@ -2139,6 +2188,7 @@ PLANS.push({
     {
       d: "D3", date: "12/23", wd: "周三", title: "通灵大峡谷 → 鹅泉", route: "靖西（约 50 km）",
       drive: "约 50 km · 1 小时", wx: "靖西 阴 13/9℃",
+      toll: "¥0–15（省道为主）",
       items: [
         ["08:30", "出发去通灵大峡谷（约 40 分钟）。"],
         ["09:15", "通灵大峡谷（2.5–3 小时，走到瀑布就回，不硬走全程）。"],
@@ -2152,6 +2202,7 @@ PLANS.push({
     {
       d: "D4", date: "12/24", wd: "周四", title: "靖西 → 浩坤湖 · 湖边慢生活", route: "靖西 → 浩坤湖",
       drive: "约 170 km · 2.5–3 小时", wx: "靖西 阴转小雨 15/11℃ → 浩坤湖 阴转小雨 16/11℃",
+      toll: "约 ¥60–85",
       items: [
         ["08:30", "出发（经百色 / 凌云方向）。"],
         ["11:00", "服务区 / 百色短歇 15 分钟。"],
@@ -2166,6 +2217,7 @@ PLANS.push({
     {
       d: "D5", date: "12/25", wd: "周五", title: "浩坤湖 → 百色 · 红色老城", route: "浩坤湖 → 百色",
       drive: "约 70 km · 1.5 小时", wx: "浩坤湖 阴转小雨 15/8℃ → 百色 阴转小雨 16/9℃",
+      toll: "约 ¥20–35",
       items: [
         ["08:30", "环湖 / 观景台（2 小时，雨小才走远）。"],
         ["11:00", "退房出发去百色。"],
@@ -2180,6 +2232,7 @@ PLANS.push({
     {
       d: "D6", date: "12/26", wd: "周六", title: "百色慢游 · 澄碧湖与老城", route: "百色市区（约 15 km）",
       drive: "市区约 15 km", wx: "百色 阴 16/8℃",
+      toll: "¥0（市区）",
       items: [
         ["08:30", "卷筒粉早餐。"],
         ["09:30", "半岛公园 / 右江边散步（1 小时）。"],
@@ -2194,6 +2247,7 @@ PLANS.push({
     {
       d: "D7", date: "12/27", wd: "周日", title: "百色 → 南宁", route: "百色 → 南宁",
       drive: "约 230 km · 2.5 小时", wx: "百色 阴 17/9℃ → 南宁 多云转晴 17/7℃",
+      toll: "约 ¥105–125",
       items: [
         ["08:30", "早餐。"],
         ["09:00", "百色起义纪念园补打卡（1.5 小时）或解放街 40 分钟。"],
@@ -2259,8 +2313,8 @@ const WX_TABLE = {
     return [n.lon != null ? n.lon : c[0], n.lat != null ? n.lat : c[1]];
   };
 
-  // 展示顺序：D 主选 → C 次选 → 其余按推荐度（A → F → B → E）
-  const PLAN_ORDER = ["D", "C", "A", "F", "B", "E"];
+  // 展示顺序：A 主选 → B 次选 → 其余按推荐度（C → D → E → F）
+  const PLAN_ORDER = ["A", "B", "C", "D", "E", "F"];
   const TAB_IDS = ["overview", "A", "B", "C", "D", "E", "F", "weather", "tips"];
 
   /* ---------------- 天气小工具 ---------------- */
@@ -2492,6 +2546,7 @@ const WX_TABLE = {
         <div class="day-title-row">
           <h4 class="day-title">${esc(d.title)}</h4>
           <span class="drive-chip">车程 ${esc(d.drive)}</span>
+          <span class="toll-chip">高速费 ${esc(d.toll)}</span>
           <span class="wx-chip wx-${wxClass(d.wx)}">${esc(d.wx)}</span>
         </div>
         <p class="day-route">路线：<b>${esc(d.route)}</b></p>
@@ -2525,7 +2580,9 @@ const WX_TABLE = {
           <div class="pstat"><b>${esc(p.intensity)}</b><span>驾驶强度 · ${esc(p.intensityNote)}</span></div>
           <div class="pstat"><b>${p.weatherScore}<small>/10</small></b><span>天气友好度 · ${esc(p.wxText)}</span></div>
           <div class="pstat"><b>${esc(p.budget.replace("约 ", ""))}</b><span>3 人预算参考</span></div>
+          <div class="pstat"><b>${esc(p.toll.replace("约 ", ""))}</b><span>高速费参考 · 一类客车</span></div>
         </div>
+        <p class="toll-note"><b>高速费估算</b>按 5/7 座一类客车估算（高速路段约 0.45–0.55 元/km，含少量桥隧；市区 / 景区道路多免费），ETC 通常另享 95–98 折；每日金额见下方逐日行程，实际以收费站为准。</p>
         <div class="wx-strategy"><b>天气策略</b>${esc(p.wxStrategy)}</div>
       </div>
       <div class="plan-body">
@@ -2581,6 +2638,7 @@ const WX_TABLE = {
           <div class="stat-mini"><b>${esc(p.intensity)}</b><span>${esc(p.intensityNote)}</span></div>
         </div>
         <div class="meter-row"><span>天气友好度</span><div class="meter">${meterHTML(p.weatherScore)}</div><b>${p.weatherScore}/10</b></div>
+        <div class="card-toll"><span>高速费参考（5/7 座一类车）</span><b>${esc(p.toll)}</b></div>
         <p class="card-theme" style="margin-top:10px;color:#3f4d47">${esc(p.oneLiner)}</p>
         <div class="card-actions">
           <button type="button" class="btn" data-goto="${p.id}">查看完整路线 →</button>
@@ -2596,10 +2654,11 @@ const WX_TABLE = {
       <td class="nowrap">${esc(p.intensity)}</td>
       <td class="nowrap"><span class="star">${p.weatherScore}<span class="off">/10</span></span><small>${esc(p.wxText)}</small></td>
       <td class="nowrap">${esc(p.budget)}</td>
+      <td class="nowrap"><b>${esc(p.toll)}</b><small>5/7 座 · 一类车</small></td>
       <td>${esc(p.fits)}<small>${esc(p.oneLiner)}</small></td>
     </tr>`).join("");
     $("#cmp-table").innerHTML = `<thead><tr>
-      <th>方案</th><th>里程 · 驾驶 / 强度</th><th>驾驶强度</th><th>天气友好度</th><th>3 人预算参考</th><th>适合谁 · 一句话</th>
+      <th>方案</th><th>里程 · 驾驶 / 强度</th><th>驾驶强度</th><th>天气友好度</th><th>3 人预算参考</th><th>高速费参考</th><th>适合谁 · 一句话</th>
     </tr></thead><tbody>${rows}</tbody>`;
   }
 
@@ -2624,14 +2683,14 @@ const WX_TABLE = {
       <div class="wi-tag" style="color:${p.color}">方案 ${p.id} · ${esc(p.short)} · 天气 ${p.weatherScore}/10</div>
       <h3>${esc(p.title)}</h3>
       <p>${esc(p.wxStrategy)}</p>
-      <p style="margin-top:8px;color:var(--faint);font-size:12px">占比：${esc(p.km)} / ${esc(p.drive)} · 强度 ${esc(p.intensity)} · 预算 ${esc(p.budget)}</p>
+      <p style="margin-top:8px;color:var(--faint);font-size:12px">占比：${esc(p.km)} / ${esc(p.drive)} · 强度 ${esc(p.intensity)} · 预算 ${esc(p.budget)} · 高速费 ${esc(p.toll)}</p>
     </div>`).join("");
   }
 
   function renderBudget() {
     const el = $("#budget-list");
     if (!el) return;
-    el.innerHTML = PLANS.map((p) => `<li><b>${p.id} ${esc(p.short)}</b>：${esc(p.budget)} <span style="color:var(--faint)">· ${esc(p.km)} / ${esc(p.drive)}</span></li>`).join("");
+    el.innerHTML = PLANS.map((p) => `<li><b>${p.id} ${esc(p.short)}</b>：${esc(p.budget)} <span style="color:var(--faint)">· 含高速费${esc(p.toll)} · ${esc(p.km)} / ${esc(p.drive)}</span></li>`).join("");
   }
 
   /* ---------------- 出发清单（localStorage） ---------------- */
