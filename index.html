@@ -1,0 +1,2703 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>南宁出发 · 7 天 6 晚自驾游方案（6 条路线 · 天气 · 地图 · 玩法与美食）</title>
+<meta name="description" content="2026.12.21–12.27 南宁出发，带妈妈和外公的 7 天自驾游：6 条路线、可交互路线地图、逐日行程、城市玩法、门票与人均消费、一周天气。">
+<meta name="theme-color" content="#1d6a58">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:title" content="南宁出发 · 7 天 6 晚自驾游方案">
+<meta property="og:description" content="2026.12.21–12.27，6 条路线可选：交互地图、逐日行程、玩法时长、门票与美食人均、一周天气。">
+<meta property="og:locale" content="zh_CN">
+<style>
+/* ============ 桂行记 · 旅行方案样式 ============ */
+:root{
+  --paper:#f4eee3;
+  --paper-2:#ece3d3;
+  --card:#fffdf8;
+  --card-2:#faf6ee;
+  --ink:#1f2d28;
+  --ink-2:#33443d;
+  --muted:#65736c;
+  --faint:#8c978f;
+  --line:#ddd3c1;
+  --line-soft:#ebe3d5;
+  --green:#1d6a58;
+  --green-deep:#134b40;
+  --gold:#b9812a;
+  --red:#b0452c;
+  --blue:#25607f;
+  --shadow:0 16px 44px rgba(56,44,22,.09);
+  --shadow-sm:0 4px 14px rgba(56,44,22,.06);
+  --radius:22px;
+  --radius-sm:14px;
+  --serif:"Noto Serif SC","Songti SC","STSong","SimSun","Source Han Serif SC",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Segoe UI",sans-serif;
+  --topbar-h:62px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:15px;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(1100px 500px at 88% -8%, rgba(193,150,80,.16), transparent 60%),
+    radial-gradient(900px 500px at -5% 10%, rgba(35,110,92,.10), transparent 55%),
+    var(--paper);
+  background-attachment:fixed;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:repeating-linear-gradient(0deg, rgba(90,70,40,.025) 0 1px, transparent 1px 4px);
+}
+#app{position:relative;z-index:1}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+::selection{background:#e8d2a8;color:#2a1d0c}
+:focus-visible{outline:3px solid rgba(37,96,127,.45);outline-offset:2px;border-radius:6px}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;height:var(--topbar-h);
+  background:rgba(247,242,233,.88);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{max-width:1320px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-seal{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(145deg,#23695a,#113f36);color:#f7ecd4;
+  display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:18px;
+  box-shadow:0 4px 10px rgba(19,75,64,.25);letter-spacing:0;
+}
+.brand-text{font-family:var(--serif);font-weight:700;font-size:17px;line-height:1.15;letter-spacing:.04em;white-space:nowrap}
+.brand-text small{display:block;font-family:var(--sans);font-weight:500;font-size:10.5px;letter-spacing:.16em;color:var(--faint);margin-top:2px}
+.tabs{display:flex;gap:3px;overflow-x:auto;scrollbar-width:none;flex:1;padding:4px 2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{
+  border:0;background:transparent;color:var(--muted);font-size:13.5px;font-weight:500;
+  padding:7px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.18s;
+}
+.tab:hover{background:rgba(31,45,40,.06);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff;box-shadow:0 4px 10px rgba(31,45,40,.22)}
+.top-link{
+  flex:none;font-size:12.5px;font-weight:600;color:var(--green-deep);
+  border:1px solid #bfd2c9;background:rgba(255,253,248,.75);padding:7px 11px;border-radius:999px;
+  text-decoration:none;white-space:nowrap;transition:.18s;
+}
+.top-link:hover{background:#fff;text-decoration:none;border-color:var(--green)}
+
+/* ---------- 布局 ---------- */
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px 72px}
+.tab-panel[hidden]{display:none!important}
+.section{margin-top:40px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{font-family:var(--serif);font-size:clamp(22px,2.5vw,30px);line-height:1.25;margin:4px 0 0;font-weight:700;letter-spacing:.01em}
+.sec-kicker{font-size:11.5px;letter-spacing:.22em;font-weight:700;color:var(--gold);text-transform:uppercase}
+.sec-desc{max-width:680px;color:var(--muted);font-size:13.5px;margin:6px 0 0}
+.mt-8{margin-top:8px}.mt-16{margin-top:16px}.mt-24{margin-top:24px}
+
+/* ---------- 首页 Hero ---------- */
+.hero{padding:46px 0 8px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:30px;align-items:stretch}
+.hero h1{
+  font-family:var(--serif);font-weight:700;font-size:clamp(34px,4.9vw,60px);
+  line-height:1.13;margin:12px 0 16px;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--green);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:9px;background:rgba(185,129,42,.25);z-index:-1;border-radius:4px}
+.lead{font-size:16.5px;color:#48564f;max-width:660px;margin:0}
+.lead b{color:var(--ink);font-weight:600}
+.hero-facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;background:rgba(255,253,248,.78);font-size:13px;color:var(--ink-2);
+}
+.pill i{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.hero-side{
+  position:relative;overflow:hidden;border-radius:26px;padding:24px 24px 20px;color:#f4eee3;
+  background:
+    radial-gradient(420px 220px at 110% -10%, rgba(214,165,86,.35), transparent 60%),
+    radial-gradient(300px 200px at -10% 110%, rgba(53,146,124,.4), transparent 65%),
+    linear-gradient(160deg,#1d3a33 0%,#162b26 60%,#13221f 100%);
+  box-shadow:0 22px 50px rgba(18,38,33,.28);
+  display:flex;flex-direction:column;
+}
+.hero-side::after{
+  content:"";position:absolute;right:-40px;bottom:-70px;width:200px;height:200px;border-radius:50%;
+  border:1px solid rgba(244,238,227,.12);box-shadow:0 0 0 26px rgba(244,238,227,.045),0 0 0 54px rgba(244,238,227,.03);
+}
+.side-title{font-family:var(--serif);font-size:20px;font-weight:700;margin:0 0 2px;letter-spacing:.02em}
+.side-sub{font-size:12px;color:#b9c9c1;margin:0 0 16px;letter-spacing:.04em}
+.rhythm{display:grid;gap:11px;position:relative;z-index:1}
+.rhythm-item{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:start;font-size:13px;line-height:1.55}
+.rhythm-item .rt{font-weight:700;color:#f1c987;font-size:12.5px;letter-spacing:.02em;padding-top:1px;font-variant-numeric:tabular-nums}
+.rhythm-item .rx{color:#dbe4de}
+.rhythm-item .rx b{color:#fff;font-weight:600}
+.side-note{
+  margin-top:auto;padding-top:14px;border-top:1px dashed rgba(244,238,227,.2);
+  font-size:11.5px;color:#a9bdb5;line-height:1.6;position:relative;z-index:1;
+}
+.side-note b{color:#f1c987;font-weight:600}
+
+/* ---------- 推荐结论 ---------- */
+.verdict{
+  margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;box-shadow:var(--shadow-sm);display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
+}
+.verdict-mark{
+  width:52px;height:52px;border-radius:16px;background:#f4ead7;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:700;font-size:20px;color:#9a6a1e;flex:none;
+}
+.verdict h2{font-family:var(--serif);font-size:20px;margin:0 0 6px;font-weight:700}
+.verdict p{margin:0;color:#48564f;font-size:14.5px}
+.verdict p + p{margin-top:6px}
+.verdict b{color:var(--green-deep)}
+.verdict .alt{color:var(--muted);font-size:13px}
+
+/* ---------- 路线卡片 ---------- */
+.plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.plan-card{
+  --accent:#1d6a58;position:relative;display:flex;flex-direction:column;text-align:left;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:transform .22s, box-shadow .22s, border-color .22s;
+}
+.plan-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfc2ab}
+.plan-card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--accent)}
+.card-head{padding:18px 18px 0;display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.card-badge{
+  display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.05em;
+  color:var(--accent);background:color-mix(in srgb, var(--accent) 10%, #fff);border:1px solid color-mix(in srgb, var(--accent) 26%, #fff);
+  padding:3px 10px;border-radius:999px;white-space:nowrap;
+}
+.card-id{
+  font-family:var(--serif);font-size:34px;font-weight:700;line-height:1;color:color-mix(in srgb, var(--accent) 80%, #000);opacity:.9;
+}
+.mini-map{padding:4px 10px 0}
+.mini-map svg{display:block;width:100%;height:auto}
+.card-body{padding:6px 18px 18px;display:flex;flex-direction:column;flex:1}
+.card-title{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.3;margin:2px 0 4px}
+.card-theme{font-size:13px;color:var(--muted);margin:0 0 10px;line-height:1.55}
+.card-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:6px;background:#f4efe4;color:#6d5d43;border:1px solid #e8dfcf}
+.card-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.stat-mini b{display:block;font-family:var(--serif);font-size:17px;line-height:1.2;color:var(--ink);font-weight:700}
+.stat-mini span{font-size:11px;color:var(--faint);letter-spacing:.02em}
+.meter-row{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:11.5px;color:var(--muted)}
+.meter{display:flex;gap:3px;flex:1}
+.meter i{height:5px;flex:1;border-radius:3px;background:#e8e0d2}
+.meter i.on{background:var(--accent)}
+.meter-row b{font-weight:700;color:var(--ink);font-size:12px;font-variant-numeric:tabular-nums}
+.card-actions{display:flex;align-items:center;gap:8px;margin-top:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;cursor:pointer;
+  font-size:13px;font-weight:600;padding:9px 15px;border-radius:999px;transition:.18s;text-decoration:none;
+  background:var(--accent);color:#fff;box-shadow:0 6px 14px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+.btn:hover{filter:brightness(1.07);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--accent);border:1px solid color-mix(in srgb, var(--accent) 38%, #fff);box-shadow:none}
+.btn-ghost:hover{background:color-mix(in srgb, var(--accent) 7%, #fff);filter:none}
+.btn-ink{background:var(--ink);box-shadow:0 6px 14px rgba(31,45,40,.25)}
+.linkish{background:none;border:0;padding:0;color:var(--accent);font-size:12.5px;font-weight:600;cursor:pointer;margin-left:auto;white-space:nowrap}
+.linkish:hover{text-decoration:underline}
+
+/* ---------- 对比表 ---------- */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--shadow-sm);-webkit-overflow-scrolling:touch}
+table.cmp{border-collapse:collapse;width:100%;min-width:1020px;font-size:13px}
+table.cmp th,table.cmp td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:top}
+table.cmp thead th{
+  background:#f7f2e8;font-size:11.5px;letter-spacing:.08em;color:#7c715f;font-weight:700;white-space:nowrap;
+  position:sticky;top:0;z-index:1;
+}
+table.cmp tbody tr:last-child td{border-bottom:0}
+table.cmp tbody tr:hover td{background:#fcfaf4}
+table.cmp td.plan-cell{font-weight:700;white-space:nowrap}
+table.cmp td.plan-cell .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:7px;vertical-align:1px}
+table.cmp td small{display:block;color:var(--faint);font-size:11.5px;font-weight:400;margin-top:2px}
+table.cmp .nowrap{white-space:nowrap}
+.star{color:#c89232;letter-spacing:1px;font-size:12px;white-space:nowrap}
+.star .off{color:#dcd2c1}
+
+/* ---------- 天气 ---------- */
+.wx-insights{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.wx-insight{border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;background:var(--card);box-shadow:var(--shadow-sm)}
+.wx-insight.sun{background:linear-gradient(160deg,#fffaf0,#fdf5e4)}
+.wx-insight.rain{background:linear-gradient(160deg,#f3f8fb,#eaf2f7)}
+.wx-insight.mix{background:linear-gradient(160deg,#f8f6ef,#f1efe4)}
+.wx-insight .wi-tag{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--gold);margin-bottom:5px}
+.wx-insight.rain .wi-tag{color:#2b6a8c}
+.wx-insight h3{font-family:var(--serif);font-size:19px;margin:0 0 8px;font-weight:700}
+.wx-insight p{margin:0;font-size:13.5px;color:#4a5852}
+.wx-insight .wi-list{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.wi-chip{font-size:11.5px;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.75);border:1px solid var(--line);color:var(--ink-2)}
+.wx-note{font-size:12.5px;color:var(--muted);margin:10px 2px 0;line-height:1.65}
+.wx-legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.wx-legend .lg{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
+.wx-legend .lg i{width:9px;height:9px;border-radius:3px;display:inline-block}
+table.wx-table{border-collapse:separate;border-spacing:0;width:100%;min-width:1180px;font-size:12.5px}
+table.wx-table th,table.wx-table td{padding:8px 8px;text-align:center;border-bottom:1px solid var(--line-soft);white-space:nowrap}
+table.wx-table thead th{
+  background:#f7f2e8;color:#6f6452;font-size:12px;font-weight:700;position:sticky;top:0;z-index:1;
+  border-bottom:1px solid var(--line);
+}
+table.wx-table th:first-child,table.wx-table td:first-child{position:sticky;left:0;z-index:2;background:#fbf7ef;font-weight:700;text-align:left;padding-left:14px;min-width:112px;border-right:1px solid var(--line-soft)}
+table.wx-table thead th:first-child{z-index:3}
+.wxc{display:inline-block;padding:3px 8px;border-radius:8px;font-size:12px;line-height:1.45;font-weight:500}
+.wxc.sun{background:#fff1d2;color:#8a5a08}
+.wxc.cloud{background:#eef2f4;color:#48606c}
+.wxc.overcast{background:#eceeed;color:#5a6560}
+.wxc.rain{background:#e0edf7;color:#1f5d85;font-weight:600}
+.wxc.snow{background:#e9eef8;color:#35528a;font-weight:600}
+
+/* ---------- 方案详情 ---------- */
+.plan-panel{--accent:#1d6a58;padding-top:26px}
+.plan-hero{
+  position:relative;overflow:hidden;border-radius:28px;padding:28px 30px 26px;color:#f7f2e7;
+  background:linear-gradient(135deg,#1c332d 0%,#152722 65%,#11201c 100%);
+  background:
+    radial-gradient(520px 260px at 100% 0%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 65%),
+    linear-gradient(135deg,#1c332d 0%,#152722 65%,#11201c 100%);
+  box-shadow:0 20px 46px rgba(18,35,30,.26);
+}
+.plan-hero::after{
+  content:"";position:absolute;right:-70px;top:-80px;width:280px;height:280px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.1);box-shadow:0 0 0 34px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.02);
+}
+.plan-head{position:relative;z-index:1;display:flex;justify-content:space-between;gap:24px;align-items:flex-end;flex-wrap:wrap}
+.plan-kicker{font-size:12px;letter-spacing:.18em;font-weight:700;color:#f0ca8d}
+.plan-title{font-family:var(--serif);font-size:clamp(28px,3.6vw,44px);font-weight:700;line-height:1.2;margin:8px 0 8px;letter-spacing:.01em}
+.plan-sub{color:#cfdcd5;font-size:14px;margin:0;max-width:760px}
+.plan-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.plan-tags .tag{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.16);color:#f2ead9}
+.plan-stats{
+  position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:24px;
+}
+.pstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:11px 13px;backdrop-filter:blur(4px)}
+.pstat b{display:block;font-family:var(--serif);font-size:20px;line-height:1.25;font-weight:700;color:#fff;font-variant-numeric:tabular-nums}
+.pstat span{display:block;font-size:11px;color:#b8c9c1;margin-top:2px;letter-spacing:.03em}
+.pstat b small{font-family:var(--sans);font-weight:500;font-size:11px;color:#cbd8d2;margin-left:2px}
+.wx-strategy{
+  position:relative;z-index:1;margin-top:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+  border-left:4px solid #ecc37f;border-radius:12px;padding:12px 15px;font-size:13.5px;line-height:1.7;color:#e7eee9;
+}
+.wx-strategy b{color:#f6d59c;font-weight:700;letter-spacing:.04em;margin-right:6px}
+.plan-body{padding-top:18px}
+.plan-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.map-card{padding:16px 16px 12px}
+.map-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:2px 6px 8px;flex-wrap:wrap}
+.map-title{font-family:var(--serif);font-size:19px;font-weight:700;margin:0}
+.map-note{font-size:11.5px;color:var(--faint);letter-spacing:.02em}
+.map-wrap{border-radius:16px;overflow:hidden;background:#f8f3e9;border:1px solid var(--line-soft)}
+.map-wrap svg{display:block;width:100%;height:auto}
+.map-foot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;padding:10px 6px 0;font-size:11.5px;color:var(--muted)}
+.lg-item{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.lg-node{width:13px;height:13px;border-radius:50%;border:2px solid var(--accent);background:#fff;display:inline-block}
+.lg-node.start{background:var(--accent)}
+.lg-line{width:24px;height:0;border-top:3px solid var(--accent);border-radius:2px;display:inline-block}
+.lg-pill{font-size:10px;padding:1px 6px;border:1px solid var(--line);border-radius:999px;background:#fbf8f1;font-weight:600}
+.map-hint{margin-left:auto;color:var(--accent);font-weight:600}
+
+/* SVG 地图元素 */
+.map-bg-grid{stroke:#e2d8c7;stroke-width:1;opacity:.55}
+.prov-label{font-family:var(--serif);font-size:20px;font-weight:700;fill:#8b7f6b;opacity:.28;letter-spacing:.28em;pointer-events:none}
+.route-shadow{fill:none;stroke:#1f2d28;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.08}
+.route-line{fill:none;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.route-dash{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2 11;opacity:.85;animation:dashmove 14s linear infinite}
+@keyframes dashmove{to{stroke-dashoffset:-130}}
+.leg-pill rect{fill:rgba(255,253,248,.94);stroke:#d6cbb8;stroke-width:1}
+.leg-pill text{font-family:var(--sans);font-size:10.5px;font-weight:600;fill:#3d4a44;letter-spacing:.01em}
+.node{cursor:pointer;outline:none}
+.node-ring{fill:none;stroke-width:2;opacity:0;transition:opacity .18s;transform-box:fill-box;transform-origin:center}
+.leg-pill{pointer-events:none}
+.node:hover .node-ring,.node:focus-visible .node-ring{opacity:.4}
+.node.is-active .node-ring{opacity:.28;animation:ringpulse 2.2s ease-out infinite}
+@keyframes ringpulse{0%{transform:scale(.75);opacity:.5}70%{transform:scale(1.45);opacity:.06}100%{transform:scale(1.5);opacity:0}}
+.node-dot{fill:#fff;stroke-width:3;transition:.18s}
+.node.is-active .node-dot{fill:var(--accent);stroke:#fff}
+.node-num{font-family:var(--sans);font-size:11px;font-weight:700;fill:#33443d;pointer-events:none;transition:.18s}
+.node.is-active .node-num{fill:#fff}
+.node-name{
+  font-family:var(--sans);font-size:12px;font-weight:700;fill:#26332e;pointer-events:none;
+  paint-order:stroke;stroke:#fbf7ef;stroke-width:4px;stroke-linejoin:round;letter-spacing:.02em;
+}
+.node-start .node-dot{fill:#1f2d28;stroke:#fbf7ef}
+.node-start .node-num{fill:#fff}
+
+/* 城市详情卡 */
+.city-card{position:sticky;top:calc(var(--topbar-h) + 14px);max-height:calc(100vh - var(--topbar-h) - 28px);overflow:auto;padding:20px 20px 18px;scrollbar-width:thin;scrollbar-color:#d5c9b5 transparent}
+.city-card::-webkit-scrollbar{width:6px}
+.city-card::-webkit-scrollbar-thumb{background:#d9cdb9;border-radius:99px}
+.city-kicker{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--accent);margin-bottom:2px}
+.city-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.city-name{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.25;margin:0}
+.city-theme{color:var(--muted);font-size:13px;margin:4px 0 0}
+.city-wx-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.city-meta{display:grid;grid-template-columns:1fr;gap:6px;margin-top:12px;padding:10px 12px;background:var(--card-2);border:1px solid var(--line-soft);border-radius:12px;font-size:12.5px;color:#4e5c55}
+.city-meta b{color:var(--ink);font-weight:600}
+.block{margin-top:16px}
+.block-title{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:17px;font-weight:700;margin:0 0 8px}
+.block-title::before{content:"";width:4px;height:15px;border-radius:2px;background:var(--accent);display:inline-block}
+.block-title small{font-family:var(--sans);font-size:11px;font-weight:500;color:var(--faint);letter-spacing:.02em}
+.poi-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.poi{border:1px solid var(--line-soft);border-radius:12px;padding:10px 12px;background:#fffefb}
+.poi-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.poi-name{font-size:14px;font-weight:700;color:var(--ink);margin-right:2px}
+.chip{display:inline-flex;align-items:center;font-size:11px;line-height:1.5;padding:1.5px 7px;border-radius:6px;white-space:nowrap;font-weight:600}
+.chip-time{background:#eef4f1;color:#1f5c4c;border:1px solid #d6e7df}
+.chip-money{background:#fcf2df;color:#8a5a10;border:1px solid #f0dfbd}
+.chip-free{background:#eaf5ec;color:#23663a;border:1px solid #cfe7d5}
+.poi-desc{margin:5px 0 0;font-size:12.8px;color:#56635c;line-height:1.62}
+.food-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.food{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr) auto;gap:8px 10px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--line-soft);font-size:12.8px}
+.food:last-child{border-bottom:0;padding-bottom:0}
+.food-shop{font-weight:700;color:var(--ink);line-height:1.5}
+.food-dish{color:#5b6862;line-height:1.5}
+.food-price{font-weight:700;color:#8a5a10;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12px}
+.food-note{grid-column:1 / -1;color:var(--faint);font-size:11.8px;line-height:1.5;margin-top:-3px}
+.elder-tip{margin-top:14px;background:#f6f1e4;border:1px solid #eadfc6;border-radius:12px;padding:10px 12px;font-size:12.8px;line-height:1.68;color:#5b4c32}
+.elder-tip b{color:#7a5a20;font-weight:700;letter-spacing:.04em;display:block;font-size:11.5px;margin-bottom:2px}
+.price-note{font-size:11.5px;color:var(--faint);margin-top:10px;line-height:1.6}
+
+/* ---------- 逐日行程 ---------- */
+.days-head{margin-top:30px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.days-head h3{font-family:var(--serif);font-size:24px;margin:2px 0 0;font-weight:700}
+.days{display:grid;gap:11px;margin-top:14px}
+.day{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 18px 14px;box-shadow:var(--shadow-sm)}
+.day-left{border-right:1px dashed var(--line);padding-right:10px}
+.day-no{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1;color:var(--accent);letter-spacing:-.02em}
+.day-date{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.45}
+.day-date b{display:block;color:var(--ink-2);font-weight:600;font-size:12px}
+.day-main{min-width:0}
+.day-title-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:4px}
+.day-title{font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.35;margin:0 4px 0 0}
+.drive-chip,.wx-chip{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;line-height:1.55}
+.drive-chip{background:color-mix(in srgb, var(--accent) 10%, #fff);color:color-mix(in srgb, var(--accent) 86%, #000);border:1px solid color-mix(in srgb, var(--accent) 24%, #fff);font-variant-numeric:tabular-nums}
+.wx-chip.sun{background:#fff1d2;color:#8a5a08;border:1px solid #f0ddb4}
+.wx-chip.cloud{background:#eef2f4;color:#48606c;border:1px solid #d8e0e4}
+.wx-chip.overcast{background:#eceeed;color:#58635e;border:1px solid #dadddc}
+.wx-chip.rain{background:#e0edf7;color:#1f5d85;border:1px solid #c4dbeb}
+.wx-chip.snow{background:#e9eef8;color:#35528a;border:1px solid #ccd8ef}
+.day-route{font-size:12.5px;color:var(--muted);margin:0 0 6px}
+.day-route b{color:var(--ink-2);font-weight:600}
+.sched{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}
+.sched li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px;font-size:13.3px;line-height:1.65;color:#3f4d47}
+.sched .t{font-weight:700;color:var(--accent);font-size:12px;font-variant-numeric:tabular-nums;padding-top:1.5px;letter-spacing:.01em}
+.day-foot{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:9px;padding-top:8px;border-top:1px dashed var(--line-soft);font-size:12.3px;color:var(--muted)}
+.day-foot b{color:var(--ink-2);font-weight:600}
+.day-tip{color:#6b5735}
+.alt-box{margin-top:14px;background:#f7f1e3;border:1px dashed #d9c7a4;border-radius:16px;padding:14px 16px;font-size:13px;color:#5b4c32;line-height:1.7}
+.alt-box b{color:#7a5a20;font-weight:700;letter-spacing:.04em;margin-right:4px}
+.alt-box ul{margin:4px 0 0;padding-left:18px}
+.alt-box li{margin:3px 0}
+
+/* ---------- 贴士 ---------- */
+.tips-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tip-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:var(--shadow-sm)}
+.tip-card h3{font-family:var(--serif);font-size:20px;font-weight:700;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.tip-card h3 span{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--gold);background:#f7eedb;border-radius:6px;padding:2px 7px}
+.tip-card ul{margin:6px 0 0;padding-left:19px;color:#44534c;font-size:13.5px}
+.tip-card li{margin:5px 0;line-height:1.68}
+.tip-card li b{color:var(--ink)}
+.tip-card p{font-size:13.5px;color:#44534c;margin:6px 0}
+.pack-list{list-style:none;padding:0!important;margin:8px 0 0!important;display:grid;grid-template-columns:1fr 1fr;gap:5px 12px}
+.pack-list li{margin:0}
+.pack-list label{display:flex;align-items:flex-start;gap:7px;font-size:13px;cursor:pointer;line-height:1.55;color:#3f4d47}
+.pack-list input{margin:5px 0 0;accent-color:var(--green);width:14px;height:14px;flex:none}
+.pack-list input:checked + span{color:var(--faint);text-decoration:line-through}
+.decision{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.dec{border:1px solid var(--line);border-radius:14px;padding:13px 14px;background:var(--card)}
+.dec b{display:block;font-family:var(--serif);font-size:16px;margin-bottom:3px}
+.dec span{font-size:12.5px;color:var(--muted);line-height:1.6;display:block}
+.dec em{display:inline-block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--gold);margin-bottom:4px}
+
+/* ---------- 页脚 ---------- */
+.footer{border-top:1px solid var(--line);margin-top:46px;padding:24px 0 40px;color:var(--faint);font-size:12px;line-height:1.8}
+.footer b{color:var(--muted)}
+.footer .sign{font-family:var(--serif);font-size:14px;color:#6c5c40;margin-top:6px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1080px){
+  .plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{grid-template-columns:1fr;gap:20px}
+  .hero-side{max-width:none}
+  .plan-layout{grid-template-columns:1fr}
+  .city-card{position:relative;top:0;max-height:none;overflow:visible}
+  .plan-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tips-grid{grid-template-columns:1fr}
+  .decision{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  :root{--topbar-h:56px}
+  .topbar-inner{padding:0 14px;gap:10px}
+  .brand-text{display:none}
+  .top-link{font-size:11.5px;padding:6px 9px}
+  .wrap{padding:0 14px 52px}
+  .hero{padding-top:28px}
+  .plan-grid,.wx-insights{grid-template-columns:1fr}
+  .plan-hero{padding:22px 18px 20px;border-radius:22px}
+  .plan-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .day{grid-template-columns:1fr;gap:8px;padding:14px 14px 12px}
+  .day-left{display:flex;align-items:baseline;gap:10px;border-right:0;border-bottom:1px dashed var(--line);padding:0 0 7px}
+  .day-no{font-size:24px}
+  .day-date{display:flex;gap:6px;margin:0}
+  .day-date b{display:inline}
+  .sched li{grid-template-columns:44px minmax(0,1fr);font-size:13px}
+  .verdict{grid-template-columns:1fr;gap:10px;padding:18px}
+  .verdict-mark{width:42px;height:42px;font-size:17px;border-radius:12px}
+  .food{grid-template-columns:1fr auto;gap:2px 10px}
+  .food-dish{grid-column:1}
+  .food-price{grid-column:2;grid-row:1 / span 2;align-self:start}
+  .food-note{grid-column:1 / -1}
+  .city-card{padding:16px 14px 14px}
+  .pack-list{grid-template-columns:1fr}
+  .map-note{display:none}
+  #budget-list{grid-template-columns:1fr!important}
+}
+
+/* ---------- 打印 ---------- */
+@media print{
+  body{background:#fff;font-size:11.5px}
+  body::before{display:none}
+  .topbar,.tabs,.top-link,.card-actions,.map-hint,.tab-panel[hidden]{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .tab-panel{display:block!important}
+  .plan-card,.day,.city-card,.tip-card,.wx-insight{break-inside:avoid;box-shadow:none}
+  .plan-hero{background:#fff!important;color:#111;border:1px solid #999;box-shadow:none}
+  .plan-hero::after{display:none}
+  .plan-sub,.plan-kicker{color:#333}
+  .pstat{background:#fff;border-color:#bbb}
+  .pstat b,.pstat span{color:#111}
+  .plan-tags .tag,.wx-strategy{background:#fff;color:#111;border-color:#bbb}
+  .wx-strategy b{color:#111}
+  .city-card{position:static;max-height:none;overflow:visible}
+  a{color:#111}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#tab-overview" data-goto="overview" aria-label="回到总览">
+        <span class="brand-seal">桂</span>
+        <span class="brand-text">桂行记<small>2026 WINTER · 7 DAYS</small></span>
+      </a>
+      <nav class="tabs" role="tablist" aria-label="页面导航">
+        <button class="tab" role="tab" id="tabbtn-overview" data-tab="overview" aria-controls="tab-overview" aria-selected="true">总览 · 怎么选</button>
+        <button class="tab" role="tab" id="tabbtn-A" data-tab="A" aria-controls="tab-A" aria-selected="false">A 黔桂环线</button>
+        <button class="tab" role="tab" id="tabbtn-B" data-tab="B" aria-controls="tab-B" aria-selected="false">B 黔渝重庆</button>
+        <button class="tab" role="tab" id="tabbtn-C" data-tab="C" aria-controls="tab-C" aria-selected="false">C 滇东南</button>
+        <button class="tab" role="tab" id="tabbtn-D" data-tab="D" aria-controls="tab-D" aria-selected="false">D 粤西广州</button>
+        <button class="tab" role="tab" id="tabbtn-E" data-tab="E" aria-controls="tab-E" aria-selected="false">E 桂北漓江</button>
+        <button class="tab" role="tab" id="tabbtn-F" data-tab="F" aria-controls="tab-F" aria-selected="false">F 桂西边关</button>
+        <button class="tab" role="tab" id="tabbtn-weather" data-tab="weather" aria-controls="tab-weather" aria-selected="false">一周天气</button>
+        <button class="tab" role="tab" id="tabbtn-tips" data-tab="tips" aria-controls="tab-tips" aria-selected="false">自驾与长辈</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ================= 总览 ================= -->
+    <section class="tab-panel" id="tab-overview" role="tabpanel" aria-labelledby="tabbtn-overview">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">2026 · 冬 · 7 天 6 晚 · 3 人自驾</div>
+          <h1>带妈妈和外公，<br>去<em>冬天不冷</em>的地方。</h1>
+          <p class="lead">下周一（12/21）上午在市区办完事，<b>13:00 出发</b>；<b>周日 12/27 必须回到南宁</b>。我按“天气优先、长辈舒服、不赶夜路”排了 <b>6 条线</b>——贵州、重庆、云南、广东、桂北、桂西都有。每条都能点地图上的城市，看玩什么、待多久、门票多少、去哪吃、人均多少。</p>
+          <div class="hero-facts">
+            <span class="pill"><i></i>12/21 周一 13:00 出发</span>
+            <span class="pill"><i></i>12/27 周日回南宁</span>
+            <span class="pill"><i></i>外公：身体好、能爬小山</span>
+            <span class="pill"><i></i>先看天气再定路线</span>
+          </div>
+        </div>
+        <aside class="hero-side" aria-label="天气洞察">
+          <h2 class="side-title">先看天气，再选路线</h2>
+          <p class="side-sub">预报更新于 12/18 · 出发前晚再确认一次</p>
+          <div class="rhythm">
+            <div class="rhythm-item"><span class="rt">12/21–23</span><span class="rx"><b>干爽窗口</b>：小七孔、普者黑、广州 / 肇庆最舒服，把最看天的山水放这里。</span></div>
+            <div class="rhythm-item"><span class="rt">12/24–26</span><span class="rx"><b>冷空气 + 雨</b>：桂西、黔中黔南、滇东边缘有小雨，改博物馆、古城、温泉、美食。</span></div>
+            <div class="rhythm-item"><span class="rt">12/27</span><span class="rx"><b>返程日</b>：南宁多云转晴 17/7℃，广东、桂东也转干，回程友好。</span></div>
+            <div class="rhythm-item"><span class="rt">结论</span><span class="rx"><b>首选 C 滇东南，次选 D 粤西广州</b>；原计划 A 也能走，但要带羽绒服、按雨调整。</span></div>
+          </div>
+          <p class="side-note">天气来源：中国天气网 / 中央气象台 / 墨迹天气（2026-12-18 更新）。8–15 天预报是趋势、不是保证；每天 7:00 再看一次。</p>
+        </aside>
+      </div>
+
+      <div class="verdict">
+        <div class="verdict-mark">选</div>
+        <div>
+          <h2>如果只做一个决定：优先 C，其次 D</h2>
+          <p><b>C 滇东南（天气 9/10）</b>：15–21℃，前半周干爽，普者黑、弥勒温泉、建水小火车、昆明红嘴鸥一条龙，最照顾妈妈和外公的体感；代价是 D6 昆明→百色要开约 6.5 小时（备选可拆到兴义住一晚）。</p>
+          <p><b>D 粤西→广州（天气 8.5/10，最轻松）</b>：总车程最短、吃饭最省心，广州 / 肇庆几乎全程无雨；只有海陵岛风大不能下海。</p>
+          <p class="alt">原定的 <b>A 黔桂环线</b> 已保留并做了“雨天版”排序：小七孔抢在 12/22 晴天，12/24–25 的雨换成省博、青岩、安顺小吃，12/26 转阴再玩黄果树。E 适合想看烟雨漓江、不介意下雨；F 是每天只开 1.5–3 小时的省力保底；B 重庆最累，除非砍掉一站，否则不太建议带长辈走。</p>
+        </div>
+      </div>
+
+      <section class="section" aria-labelledby="h-plans">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">SIX ROUTES</div>
+            <h2 id="h-plans">6 条路线，一眼对比</h2>
+            <p class="sec-desc">点“查看完整路线”进入该方案：可交互路线地图、逐日时间表、城市玩法与美食、门票和人均消费。价格均为参考，现场为准。</p>
+          </div>
+        </div>
+        <div class="plan-grid" id="plan-cards"></div>
+      </section>
+
+      <section class="section" aria-labelledby="h-cmp">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">COMPARE</div>
+            <h2 id="h-cmp">放在一张表里：里程、强度、天气、预算</h2>
+            <p class="sec-desc">预算按 3 位成人、6 晚 2 间房、普通点餐、含油费过路费与门票 / 观光车估算，不含购物与高档餐厅；实际会随酒店档次浮动。</p>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table class="cmp" id="cmp-table"></table>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="h-wx">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">WEATHER FIRST</div>
+            <h2 id="h-wx">这一周的三个天气结论</h2>
+            <p class="sec-desc">六条线的差别，很大程度就是“谁在室内、谁在室外、谁在路上”。</p>
+          </div>
+        </div>
+        <div class="wx-insights">
+          <div class="wx-insight sun">
+            <div class="wi-tag">12/21–23 · 前半周</div>
+            <h3>干爽窗口，先玩户外</h3>
+            <p>除桂东、黔东南局地小雨外，多数方向适合把最看天的山水排进来。贵州早晚 0–3℃，羽绒服必备；云南、广东 15–21℃，体感最舒服。</p>
+            <div class="wi-list"><span class="wi-chip">小七孔 晴 12/2℃</span><span class="wi-chip">普者黑 多云 17/5℃</span><span class="wi-chip">建水 多云 21/9℃</span><span class="wi-chip">广州 多云 20/13℃</span></div>
+          </div>
+          <div class="wx-insight rain">
+            <div class="wi-tag">12/24–26 · 后半周</div>
+            <h3>冷空气南下，雨带铺开</h3>
+            <p>雨集中在桂西、黔中黔南、滇东边缘；广东、昆明仍以多云为主。24–25 日安排博物馆 / 古城 / 温泉最稳；桂东北高寒山区有雨夹雪，避免夜间山路。</p>
+            <div class="wi-list"><span class="wi-chip">贵阳 小雨 8/4℃</span><span class="wi-chip">百色 小雨 16/9℃</span><span class="wi-chip">兴义 小雨 9/4℃</span><span class="wi-chip">弥勒 多云转小雨 13/6℃</span></div>
+          </div>
+          <div class="wx-insight mix">
+            <div class="wi-tag">12/27 · 周日返程</div>
+            <h3>华南转干，适合回家</h3>
+            <p>南宁多云转晴 17/7℃，广州、梧州也转干；从昆明回百色仍要 6.5 小时，必须早出发。周日不排重景点，把时间留给回程和休息。</p>
+            <div class="wi-list"><span class="wi-chip">南宁 多云转晴 17/7℃</span><span class="wi-chip">广州 多云转晴 16/6℃</span><span class="wi-chip">昆明 小雨转多云 13/6℃</span><span class="wi-chip">贵阳 阴 9/2℃</span></div>
+          </div>
+        </div>
+        <p class="wx-note">说明：以上为 12/18 发布的 8–15 天趋势预报，综合中国天气网、中央气象台与墨迹天气；不同模式对“12/24–25 雨区”和“海陵岛风力”仍有分歧，出发前一晚（12/20）和每天早上请再核对。完整 7 天 × 12 城市表格见“一周天气”。</p>
+      </section>
+    </section>
+
+    <!-- 路线面板由 JS 注入 -->
+    <div id="plan-mount"></div>
+
+    <!-- ================= 天气 ================= -->
+    <section class="tab-panel" id="tab-weather" role="tabpanel" aria-labelledby="tabbtn-weather" hidden>
+      <div class="hero" style="padding-top:30px;display:block">
+        <div class="eyebrow">WEATHER · 2026.12.21 – 12.27</div>
+        <h1 style="font-size:clamp(30px,4vw,46px);margin-bottom:10px">一周天气总表：<em>哪个方向不下雨？</em></h1>
+        <p class="lead">表格为 12/18 更新的趋势预报，白天天气 + 最高 / 最低气温（℃）；海陵岛另标风力。颜色只帮助扫读：暖黄=晴 / 少云，灰蓝=多云，灰=阴，蓝=雨 / 雪。</p>
+      </div>
+
+      <section class="section" style="margin-top:18px">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">7 DAYS × 12 CITIES</div>
+            <h2>逐日天气对比</h2>
+            <p class="sec-desc">横向滑动看全 12 个城市；“南宁”是出发地和返程地，放第一列方便对照。</p>
+          </div>
+        </div>
+        <div class="wx-legend">
+          <span class="lg"><i style="background:#fff1d2;border:1px solid #f0ddb4"></i>晴 / 少云</span>
+          <span class="lg"><i style="background:#eef2f4;border:1px solid #d8e0e4"></i>多云 / 多云转阴</span>
+          <span class="lg"><i style="background:#eceeed;border:1px solid #dadddc"></i>阴</span>
+          <span class="lg"><i style="background:#e0edf7;border:1px solid #c4dbeb"></i>雨</span>
+          <span class="lg"><i style="background:#e9eef8;border:1px solid #ccd8ef"></i>雪 / 雨夹雪</span>
+        </div>
+        <div class="table-scroll">
+          <table class="wx-table" id="wx-table"></table>
+        </div>
+        <p class="wx-note">数据来源：中国天气网（中央气象台，2026-12-18 更新）、墨迹天气（2026-12-18 更新）、nmc.cn 中央气象台。8–15 天预报为客观趋势产品，存在不确定性；贵州高海拔（雷山、西江）可能更低 1–3℃ 并出现雨夹雪，请以出发前 24–48 小时预报为准。</p>
+      </section>
+
+      <section class="section" aria-labelledby="h-impact">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">IMPACT</div>
+            <h2 id="h-impact">天气对 6 条路线分别意味着什么</h2>
+            <p class="sec-desc">每条路线的“天气策略”都写进了逐日行程里：不是避开雨，而是把室内 / 室外排在正确的时间。</p>
+          </div>
+        </div>
+        <div class="wx-insights" id="wx-impact"></div>
+      </section>
+    </section>
+
+    <!-- ================= 贴士 ================= -->
+    <section class="tab-panel" id="tab-tips" role="tabpanel" aria-labelledby="tabbtn-tips" hidden>
+      <div class="hero" style="padding-top:30px;display:block">
+        <div class="eyebrow">BEFORE YOU GO · 自驾与长辈</div>
+        <h1 style="font-size:clamp(30px,4vw,46px);margin-bottom:10px">把<em>安全与舒服</em>，放在景点前面。</h1>
+        <p class="lead">这一页是可以直接照着做的清单：怎么拍板、怎么开车、怎么照顾长辈、带什么、订什么、花多少钱。建议出发前一晚逐项打勾。</p>
+      </div>
+
+      <section class="section" style="margin-top:18px">
+        <div class="sec-head">
+          <div><div class="sec-kicker">DECISION</div><h2>12/20 晚上，用 5 分钟做决定</h2></div>
+        </div>
+        <div class="tip-card">
+          <p>打开“一周天气”看三件事：<b>① 12/22–23 想去的户外点是不是晴 / 多云；② 12/24–25 雨带落在哪；③ 12/27 返程路线有没有雨。</b> 然后对号入座：</p>
+          <div class="decision">
+            <div class="dec"><em>最推荐</em><b>怕冷怕雨 → C 滇东南</b><span>15–21℃、前半周干爽；唯一长驾 D6 可拆到兴义。</span></div>
+            <div class="dec"><em>最轻松</em><b>不想久坐车 → D 粤西广州</b><span>日均 2.3 小时，吃得好、雨最少；海陵岛风大不下海。</span></div>
+            <div class="dec"><em>原计划</em><b>坚持贵州 → A 黔桂环线</b><span>小七孔抢 12/22 晴；24–25 雨日走省博 / 青岩 / 安顺；带羽绒服。</span></div>
+            <div class="dec"><em>省力保底</em><b>外公累了 → F 桂西边关</b><span>每天 1.5–3 小时车程，24–25 小雨正好看浩坤湖云雾。</span></div>
+            <div class="dec"><em>烟雨情怀</em><b>不介意下雨 → E 桂北漓江</b><span>23–24 阳朔小雨，游船 / 银子岩照玩；25 后黄姚、梧州转晴。</span></div>
+            <div class="dec"><em>非去不可</em><b>重庆 → B，但砍一站</b><span>总驾驶 26 小时；砍掉西江或荔波，或 D1 只到贵阳。</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="tips-grid">
+          <div class="tip-card">
+            <h3><span>自驾</span>车与路：冬季南方自驾的 10 条底线</h3>
+            <ul>
+              <li><b>出发前检查：</b>胎压 + 备胎、刹车、防冻液、玻璃水、灯光、雨刷；油车加满，电车充到 90% 以上并查沿途服务区充电桩。</li>
+              <li><b>每 2 小时或 150 km 进一次服务区</b>，休息 15 分钟；两个人轮换开，D1 和 D6 这种长途日尤其要换。</li>
+              <li><b>不赶夜路：</b>12 月南方 18:00 前就天黑，山区 / 高速雨夜视线差；每天 17:30 前到酒店。</li>
+              <li><b>雨雾天：</b>开雾灯、降速、拉大车距，不急刹；贵州、桂北山区隧道群多，出隧道口注意横风。</li>
+              <li><b>结冰 / 雨夹雪：</b>A、B 线高海拔（雷山、西江、黄果树）如遇 0℃ 以下降雨，问清酒店是否备防滑链，必要时改走高速主线、放弃山路景点。</li>
+              <li><b>停车：</b>酒店优先选“免费停车 + 电梯”；古镇（西江、黄姚、建水）车停外围停车场，别硬开进石板街。</li>
+              <li><b>证件包：</b>身份证、驾驶证、行驶证、交强险 / 商业险电子单；放在副驾手套箱一个拉链袋里。</li>
+              <li><b>导航：</b>提前下载离线地图；山区信号弱，别只依赖实时路况；给妈妈和外公手机开好位置共享。</li>
+              <li><b>收费站 / ETC：</b>确认 ETC 正常或备一点现金；春节前暂无免费高速，按 0.45–0.55 元/km 估算过路费。</li>
+              <li><b>保险：</b>给 3 人各买一份 7 天境内自驾 / 旅行意外险（约 ¥10–40/人），含紧急医疗垫付更好。</li>
+            </ul>
+          </div>
+
+          <div class="tip-card">
+            <h3><span>长辈</span>妈妈和外公的舒适守则</h3>
+            <ul>
+              <li><b>每天只排 1 个核心景点</b>，最多加 1 个顺路小点；午后留 1 小时回酒店 / 咖啡馆休息。</li>
+              <li><b>住宿三优先：</b>有电梯、离早餐厅近、离景区门口 / 观光车站近；古镇民宿订前问“要不要爬坡、能不能接行李”。</li>
+              <li><b>防滑第一：</b>给小七孔、黄果树、通灵、西江准备防滑鞋 + 登山杖；雨天栈道湿滑就少走或绕行，不勉强。</li>
+              <li><b>保暖：</b>贵州线带羽绒服、帽子、手套、围巾；昆明 / 普者黑早晚温差 12℃+，采用“薄羽绒 + 外套”叠穿。</li>
+              <li><b>饮食：</b>酸辣粉、酸汤鱼、螺蛳粉先点微辣 / 小份；每餐有 1 个清淡菜和热汤；海鲜先问价、不贪生冷。</li>
+              <li><b>泡温泉：</b>长辈每次 15–20 分钟就上来休息、补水；血压不稳、心脏病史者不泡或只泡足浴。</li>
+              <li><b>常用药：</b>降压药、降糖药、肠胃药、感冒药、晕车药、创可贴、护膝 / 膏药，按天分装小药盒。</li>
+              <li><b>如厕与喝水：</b>上车前、每个服务区都去一次；保温杯装温水，少喝冰饮。</li>
+              <li><b>高差：</b>昆明 1,890 m 一般无高原反应，但第一天别快走、别洗太热太久；如有胸闷头痛及时休息。</li>
+              <li><b>心情：</b>把“今天最想看什么”交给妈妈和外公决定，行程随时可删减——玩得动、吃得香比打卡数量重要。</li>
+            </ul>
+          </div>
+
+          <div class="tip-card">
+            <h3><span>清单</span>出发前打勾（点一下可保存）</h3>
+            <ul class="pack-list" id="pack-list">
+              <li><label><input type="checkbox" data-pack="idcard"><span>身份证（3 人）+ 驾驶证</span></label></li>
+              <li><label><input type="checkbox" data-pack="drive"><span>驾驶证、行驶证、保险单</span></label></li>
+              <li><label><input type="checkbox" data-pack="down"><span>羽绒服 / 防风外套（每人）</span></label></li>
+              <li><label><input type="checkbox" data-pack="shoes"><span>防滑运动鞋 / 登山杖</span></label></li>
+              <li><label><input type="checkbox" data-pack="rain"><span>折叠伞 + 轻便雨衣</span></label></li>
+              <li><label><input type="checkbox" data-pack="warm"><span>帽子、围巾、手套</span></label></li>
+              <li><label><input type="checkbox" data-pack="bottle"><span>保温杯 + 能量零食</span></label></li>
+              <li><label><input type="checkbox" data-pack="med"><span>常用药 + 晕车药 + 创可贴</span></label></li>
+              <li><label><input type="checkbox" data-pack="power"><span>充电宝、车充、数据线</span></label></li>
+              <li><label><input type="checkbox" data-pack="cash"><span>现金 ¥300 + 银行卡</span></label></li>
+              <li><label><input type="checkbox" data-pack="book"><span>酒店 / 景区 / 游船预约截图</span></label></li>
+              <li><label><input type="checkbox" data-pack="sun"><span>防晒霜、润唇膏、湿巾</span></label></li>
+              <li><label><input type="checkbox" data-pack="car"><span>三角牌、灭火器、拖车绳</span></label></li>
+              <li><label><input type="checkbox" data-pack="offline"><span>离线地图 + 酒店地址电话</span></label></li>
+            </ul>
+            <p style="margin-top:10px;color:var(--faint);font-size:12px">勾选状态只保存在本机浏览器，不会上传。</p>
+          </div>
+
+          <div class="tip-card">
+            <h3><span>预订</span>必须提前订 / 预约的东西</h3>
+            <ul>
+              <li><b>酒店：</b>全部选“入住前 1–2 天可免费取消”，方便 12/20 晚上按天气换线；西江、普者黑、黄姚、浩坤湖优先选管家能接行李的。</li>
+              <li><b>博物馆（免费但需预约）：</b>贵州省博物馆（周一闭馆）、重庆三峡博物馆（周一闭馆）、遵义会议会址（周一闭馆）、百色起义纪念园（周一闭馆）、南越王博物院、粤剧艺术博物馆、云南大学。</li>
+              <li><b>船 / 车 / 索道：</b>漓江三星游船（提前 1 天订、带身份证）、建水小火车（提前 1–2 天）、龙江 / 遇龙河竹筏（问清年龄限制）、长江索道、珠江夜游、两江四湖。</li>
+              <li><b>餐厅：</b>重庆火锅 16:30 取号；广州早茶 9:00 前到；西江长桌宴提前 1 天订；普者黑 / 浩坤湖民宿晚餐提前半天说。</li>
+              <li><b>门票：</b>小七孔、黄果树、德天、通灵、七星岩等提前 1 天在官方公众号 / 平台买，避开现场排队。</li>
+            </ul>
+          </div>
+
+          <div class="tip-card" style="grid-column:1 / -1">
+            <h3><span>预算</span>3 个人大概要花多少钱</h3>
+            <ul id="budget-list" style="list-style:none;padding-left:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px"></ul>
+            <p style="font-size:12.5px;color:var(--muted);margin-top:8px">口径：油费 + 过路费按 1.1–1.2 元/km 估；住宿按 6 晚 × 2 间 × ¥260–400；餐饮按 3 人每天 ¥350–500；门票 / 观光车 / 游船按各线实际项目估算；不含购物、酒水与高档餐厅。实际以预订为准。</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <footer class="footer">
+      <b>资料与口径</b>：行程与价格为 2026-12-19 凌晨整理；天气预报来自中国天气网 / 中央气象台 / 墨迹天气（2026-12-18 更新）。景区门票、观光车、游船、餐饮人均均为公开信息参考，淡旺季与店铺调价可能浮动，出行前以官方当日公告为准。<br>
+      <b>安全提示</b>：自驾请遵守交通规则，不疲劳驾驶、不酒后驾车；山区雨雪天气以路况与景区公告为准，行程可随时删减。本页勾选状态仅保存在本机浏览器，不上传任何数据。<br>
+      <span class="sign">愿一路平安，吃得开心、玩得从容。</span>
+    </footer>
+  </main>
+</div>
+
+<script>
+/* ============ 城市玩法与美食数据（A–D 线常用城市） ============ */
+const CITIES = {};
+
+Object.assign(CITIES, {
+  nanning: {
+    name: "南宁",
+    theme: "起点 · 整备与出发",
+    stay: "仅作为出发 / 返程停靠",
+    area: "—（出发前在家把行李装车）",
+    plays: [
+      ["出发前整备（装车 · 加油）", "约 30–45 分钟", "免费", "周一上午在市区办完事后回家装车：证件、保暖外套、常用药、充电线一次放齐；加满油、电车充到 90%，12:00 午饭、13:00 出发。"],
+      ["青秀山风景区（返程备选）", "3–4 小时", "约¥20/人（观光车另付）", "周日下午若 13:00 前到南宁、大家不累才去；只逛西门—龙象塔核心区即可。"],
+      ["三街两巷 · 中山路", "1.5–2 小时", "免费", "返程晚餐或夜宵备选；骑楼老街区，人多时约定集合点。"]
+    ],
+    foods: [
+      ["舒记老友粉（七星路老店）", "老友粉", "约¥20/人", "酸笋豆豉爆炒、微辣，点单时说“少辣”"],
+      ["甘家界牌柠檬鸭（多店）", "柠檬鸭、鸭血粉丝", "约¥80/人", "酸辣开胃，3 人点中份足够"],
+      ["中山路夜市", "酸嘢、烤生蚝、粉饺", "约¥40–60/人", "品种多、以逛为主，长辈肠胃别吃太杂"]
+    ],
+    tip: "出发前加满油 / 电车充到 90% 以上，检查胎压、备胎、玻璃水；周日返程争取 15:00 前到南宁，避开晚高峰。",
+    wx: { "12/21": "多云转晴 13/7℃", "12/22": "多云转阴 15/10℃", "12/23": "小雨 12/9℃", "12/24": "小雨 16/10℃", "12/25": "多云 14/9℃", "12/26": "多云转阴 13/8℃", "12/27": "多云转晴 17/7℃" }
+  },
+
+  libo: {
+    name: "荔波",
+    theme: "地球绿宝石 · 小七孔",
+    stay: "1.5–2 天（本次住 1–2 晚）",
+    area: "荔波县城 / 古镇（吃饭方便）；小七孔东门附近（进园快）",
+    plays: [
+      ["小七孔景区", "5–7 小时", "约¥150/人（门票+观光车，淡季浮动）", "卧龙潭、翠谷瀑布、水上森林、68 级跌水瀑布、小七孔古桥；坐观光车逐点玩，水上森林石面湿滑，长辈可绕行。"],
+      ["大七孔景区", "1.5–2 小时", "约¥55/人（游船另付）", "天生桥、恐怖峡，栈道平缓、人少，适合清晨或半天补玩。"],
+      ["荔波古镇", "1.5–2 小时", "免费", "夜景 + 小吃 + 民族表演，晚饭后散步刚好。"],
+      ["瑶山古寨", "2–3 小时", "约¥80/人", "白裤瑶文化、歌舞表演，距小七孔东门约 20 分钟车程；时间紧可略。"]
+    ],
+    foods: [
+      ["樟江边烤鱼 / 豆花烤鱼（沿河一带）", "豆花烤鱼、酸汤鱼", "约¥60–80/人", "现点现烤要等 20–30 分钟，先上几串烧烤垫肚子"],
+      ["瑶山鸡火锅 / 瑶王宴（县城、瑶山古寨）", "瑶山鸡、腊肉、糯米饭", "约¥70–100/人", "先问清按份还是按斤"],
+      ["邹记冰浆（县城老店，认准门店）", "冰浆、杨梅汤", "约¥10–15/人", "冬天少量尝鲜即可，别让长辈贪凉"],
+      ["荔波古镇小吃街", "臭酸、割肉粉、炸洋芋", "约¥15–30/人", "臭酸是本地特色，气味重、先小份试"]
+    ],
+    tip: "小七孔 8:30 前入园能避开旅行团；园内餐饮少、贵，自带面包、保温杯和能量棒；带防滑鞋，观光车扶手冰凉，备薄手套。",
+    wx: { "12/21": "晴转多云 12/2℃", "12/22": "晴转阴 13/3℃", "12/23": "小雨 10/7℃", "12/24": "小雨 11/6℃", "12/25": "阴 10/4℃", "12/26": "阴 15/4℃", "12/27": "阴转多云 13/6℃" }
+  },
+
+  xijiang: {
+    name: "西江千户苗寨",
+    theme: "万家灯火 · 苗族村寨",
+    stay: "1 晚（傍晚到、次日中午走最佳）",
+    area: "寨内观光车沿线客栈（少搬行李）；或寨外西门酒店（性价比高）",
+    plays: [
+      ["观景台（白天 + 夜景各一次）", "1 小时 × 2", "含在门票+观光车内", "傍晚约 18:00 看千家灯火；冬季天黑早，17:30 前上去占位，穿羽绒服。"],
+      ["西江苗族博物馆", "1 小时", "免费（凭门票）", "室内避雨、有暖气，先看一遍再逛寨子更有感觉。"],
+      ["嘎歌古巷 · 游方街", "1.5–2 小时", "免费", "银饰、蜡染、苗族古歌；商业街，慢慢逛不买也不尴尬。"],
+      ["长桌宴 · 高山流水", "1.5 小时（晚餐）", "约¥80–120/人", "气氛热闹；外公不想被敬酒，可提前和店家说“免高山流水”。"]
+    ],
+    foods: [
+      ["寨内酸汤鱼餐馆（嘎歌古巷一带）", "凯里酸汤鱼、腊拼", "约¥70–100/人", "问清按斤还是按份计价"],
+      ["长桌宴（需提前订）", "酸汤鱼、鼓藏肉、糯米饭", "约¥80–120/人", "选靠边、离舞台远一点的位置，不挤"],
+      ["草堂茶居（观景位）", "简餐、茶、甜品", "约¥50–70/人", "看夜景歇脚，在观景台附近"]
+    ],
+    tip: "西江 1–9℃、是全程最冷的一站：羽绒服 + 帽子 + 手套；寨内石阶多、不少客栈要爬坡，订房前问清“离观光车站多远、有没有电梯/行李接送”。",
+    wx: { "12/21": "少云 8/-2℃", "12/22": "少云转阵雨 9/-1℃", "12/23": "阴 8/3℃", "12/24": "阴 9/4℃", "12/25": "阴 7/3℃", "12/26": "少云 9/1℃", "12/27": "少云 9/1℃" }
+  },
+
+  guiyang: {
+    name: "贵阳",
+    theme: "爽爽贵阳 · 雨天的室内主场",
+    stay: "1 晚（中转 + 室内景点）",
+    area: "喷水池 / 甲秀楼 / 北京路地铁沿线（吃逛方便）",
+    plays: [
+      ["贵州省博物馆", "2–2.5 小时", "免费（需预约，周一闭馆）", "民族服饰、贵州历史，雨天首选，室内暖和；16:00 停止入馆。"],
+      ["甲秀楼", "0.5–1 小时", "免费", "地标夜景，晚饭后打车即到，南明河边走一小段。"],
+      ["青岩古镇", "2.5–3 小时", "古镇免费 / 联票约¥80", "距市区约 35 km；雨天石板路滑，主街慢走、吃卤猪脚即可。"],
+      ["黔灵山公园", "2–3 小时", "约¥5/人", "猕猴多，别手提塑料袋和吃的；膝盖不好可坐缆车（另付）。"]
+    ],
+    foods: [
+      ["老凯俚酸汤鱼（省府路等店）", "酸汤鱼", "约¥90–110/人", "小锅够 3 人，江团 / 鲶鱼刺少适合长辈"],
+      ["丝恋丝娃娃（连锁）", "丝娃娃、卷粉", "约¥50–70/人", "自己动手卷菜，清爽解辣"],
+      ["南门口肠旺面", "肠旺面", "约¥20–25/人", "辣油重，可点“少辣”"],
+      ["二七路小吃街", "但家香酥鸭、恋爱豆腐果、烤米皮", "约¥30–50/人", "晚上人多，注意随身物品"]
+    ],
+    tip: "D4 贵阳小雨 8/4℃：省博公众号提前 1–3 天预约（周一闭馆，16:00 停止入场），按“省博 → 甲秀楼夜景”走最稳。",
+    wx: { "12/21": "多云转阴 9/0℃", "12/22": "阴 8/2℃", "12/23": "阴 7/3℃", "12/24": "小雨 8/4℃", "12/25": "小雨 7/2℃", "12/26": "小雨转阴 9/2℃", "12/27": "阴 9/2℃" }
+  },
+
+  anshun: {
+    name: "安顺 · 黄果树",
+    theme: "瀑布轰鸣 · 屯堡小吃",
+    stay: "1 晚安顺 + 大半天黄果树",
+    area: "安顺市区顾府街附近（吃小吃方便）；黄果树新城（离景区近但餐饮一般）",
+    plays: [
+      ["黄果树大瀑布", "2–2.5 小时", "约¥140/人（淡季门票）+¥50 观光车", "水帘洞、犀牛潭；台阶多，可坐大扶梯（单程约¥30）省膝盖。"],
+      ["天星桥景区", "2 小时", "含在黄果树门票内", "下半程天星洞、水上石林更精彩；石阶湿滑，雨天慢走。"],
+      ["陡坡塘瀑布", "1 小时", "含在黄果树门票内", "最平缓好走，86 版《西游记》取景地，适合外公。"],
+      ["安顺武庙 · 文庙", "各 1 小时", "约¥10–20/人", "雨天 / 太冷时的室内备选，石雕木雕精致。"]
+    ],
+    foods: [
+      ["顾府街小吃（安顺老城）", "夺夺粉、裹卷、破酥包、油炸粑稀饭", "约¥30–50/人", "一路走一路吃，3 人分食最省胃"],
+      ["龙老太夺夺粉（老店）", "夺夺粉火锅", "约¥40–60/人", "酸辣小锅，先点小份试味"],
+      ["黄果树景区外农家菜", "腊肉、土鸡、野菜", "约¥60–80/人", "先问清价格再点，挑明码标价的店"]
+    ],
+    tip: "黄果树 12 月淡季 1–6℃，水雾大、体感更冷：穿防水外套 + 防滑鞋。若遇雨或栈道结冰临时关闭，就改安顺武庙 + 顾府街，不硬闯。",
+    wx: { "12/21": "多云 5/0℃", "12/22": "小雨 7/1℃", "12/23": "阴 8/2℃", "12/24": "多云 9/3℃", "12/25": "阴 8/1℃", "12/26": "阴 6/1℃", "12/27": "阴 6/2℃" }
+  },
+
+  xingyi: {
+    name: "兴义",
+    theme: "峰林田园 · 万峰成林",
+    stay: "1 晚（万峰林景区内住 1 晚更舒服）",
+    area: "万峰林纳灰村 / 将军桥一带民宿（推窗见峰林）；或兴义市区桔山大道（酒店多）",
+    plays: [
+      ["万峰林景区", "3–4 小时", "约¥80/人 + 观光车¥50", "八卦田、纳灰村、将军桥；观光车串点，走路少，适合长辈。"],
+      ["马岭河峡谷", "2–2.5 小时", "约¥80/人（观光电梯另付）", "峡谷瀑布群；台阶多，膝盖不好只走平缓段。"],
+      ["万峰湖", "2 小时（含车程）", "免费（游船另付）", "湖景开阔，时间紧可略。"],
+      ["刘氏庄园（下五屯）", "1 小时", "约¥30/人", "民国建筑，下雨可替换的室内点。"]
+    ],
+    foods: [
+      ["将军桥蛋炒饭一条街（万峰林）", "蛋炒饭 + 酸菜 + 凉菜", "约¥20–35/人", "现炒现吃，加个煎蛋更香"],
+      ["兴义羊肉粉（市区老店）", "酱香羊肉粉", "约¥15–25/人", "早餐首选，可加份羊肉"],
+      ["布依八大碗（万峰林农家乐）", "布依族家常菜", "约¥50–70/人", "点菜前问清分量，3 人 3 菜够了"]
+    ],
+    tip: "D6 晚住兴义、D7 上午万峰林后返程；若想 D7 更早回南宁，可把万峰林挪到 D6 傍晚（冬季日落早，带厚外套）。",
+    wx: { "12/21": "多云转阴 11/1℃", "12/22": "多云转阴 12/2℃", "12/23": "阴转小雨 11/5℃", "12/24": "小雨 12/7℃", "12/25": "小雨 9/4℃", "12/26": "阴 10/3℃", "12/27": "阴 10/4℃" }
+  },
+
+  baise: {
+    name: "百色",
+    theme: "红色边城 · 芒果与烧烤",
+    stay: "1 晚（中转）或 2.5 小时短停",
+    area: "解放街 / 右江边（逛吃方便，离纪念园近）",
+    plays: [
+      ["百色起义纪念园", "1.5–2 小时", "免费（需预约，周一闭馆）", "D1 周一下午闭馆；安排在 D7 周日上午 9:00 开门后。园区台阶少、有扶梯。"],
+      ["粤东会馆（红七军军部旧址）", "1 小时", "免费", "解放街骑楼旁，老城核心，历史感强。"],
+      ["解放街 · 骑楼老街", "1 小时", "免费", "傍晚逛吃：卷筒粉、酸嘢、烧烤。"],
+      ["澄碧湖 / 浩坤湖（备选）", "2–3 小时（含车程）", "澄碧湖约¥20/人；浩坤湖约¥50/人", "D6 若在百色休整半天可去澄碧湖；浩坤湖距市区约 70 km，更适合线路 F。"]
+    ],
+    foods: [
+      ["百色烧烤（共和街一带）", "烤猪眼、烤五花、烤鱼", "约¥50–70/人", "烤猪眼是本地特色，不敢吃可只点烤肉"],
+      ["解放街卷筒粉 / 大菜糕", "卷筒粉、米饺、大菜糕", "约¥15–25/人", "现蒸现卷，适合当早餐或下午茶"],
+      ["酸嘢摊（解放街）", "芒果酸、萝卜酸、李子酸", "约¥10–20/人", "酸辣开胃，让长辈少量尝"]
+    ],
+    tip: "D7 若想 12:30 前到南宁，百色只逛解放街 40 分钟即可；纪念园周一闭馆、周日 9:00 开门，行程里已按周日安排。",
+    wx: { "12/21": "晴转多云 15/6℃", "12/22": "晴转多云 18/6℃", "12/23": "阴 15/11℃", "12/24": "阴转小雨 17/13℃", "12/25": "阴转小雨 16/9℃", "12/26": "阴 16/8℃", "12/27": "阴 17/9℃" }
+  },
+
+  chongqing: {
+    name: "重庆",
+    theme: "8D 山城 · 火锅与夜景",
+    stay: "2 晚（本线路核心城市）",
+    area: "解放碑 / 临江门地铁站（看夜景方便，但坡多）；观音桥（平路多、酒店性价比高）",
+    plays: [
+      ["洪崖洞", "1–1.5 小时", "免费", "夜景 19:00–21:00 最佳；1 楼和 11 楼都是马路，别走错出口；人非常多，牵好长辈。"],
+      ["解放碑 · 八一好吃街", "1.5 小时", "免费", "市中心打卡 + 小吃，周边商场可歇脚。"],
+      ["李子坝轻轨穿楼", "0.5 小时", "免费", "观景台拍轻轨穿楼，上午人少。"],
+      ["磁器口古镇", "2–2.5 小时", "免费", "陈麻花、古镇小吃；主街人多，可走江边小巷。"],
+      ["重庆中国三峡博物馆", "2 小时", "免费（需预约，周一闭馆）", "室内暖和，冷天 / 雨天首选；周三正常开放。"],
+      ["长江索道", "1 小时（含排队）", "单程约¥20/人", "排队久，长辈可只在江边拍照、不坐。"]
+    ],
+    foods: [
+      ["珮姐老火锅 / 周师兄火锅（解放碑等店）", "毛肚、鸭肠、嫩牛肉", "约¥100–130/人", "点鸳鸯锅，长辈吃清汤；排队久可 16:30 先取号"],
+      ["花市豌杂面（老店）", "豌杂面", "约¥18–25/人", "干溜豌豆杂酱，很香"],
+      ["磁器口陈麻花", "原味 / 椒盐麻花", "约¥20–30/袋", "伴手礼，先尝后买"],
+      ["好又来酸辣粉（八一好吃街）", "酸辣粉", "约¥10–15/人", "酸辣，点微辣"]
+    ],
+    tip: "重庆多坡坎台阶，给外公带登山杖；洪崖洞晚上人挤，17:30 先吃晚饭再去看灯；D2 下午到、D3 全天、D4 上午离开。",
+    wx: { "12/21": "多云 11/5℃", "12/22": "阴 10/8℃", "12/23": "阴 11/9℃", "12/24": "小雨 11/10℃", "12/25": "阴 10/6℃", "12/26": "阴 12/6℃", "12/27": "小雨 12/7℃" }
+  },
+
+  zunyi: {
+    name: "遵义",
+    theme: "红色转折之城 · 羊肉粉",
+    stay: "1 晚（中转）",
+    area: "遵义会议会址 / 老城步行街附近（吃逛都近）",
+    plays: [
+      ["遵义会议会址", "1.5–2 小时", "免费（需预约，周一闭馆）", "历史核心，室内参观为主；带好身份证。"],
+      ["遵义老城 · 湘江河畔", "1 小时", "免费", "饭后散步，看老城夜景。"],
+      ["捞沙巷小吃街", "1 小时", "免费（小吃另付）", "羊肉粉、豆花面、恋爱豆腐、炒洋芋都在这附近。"],
+      ["茅台镇（可选）", "3 小时（含车程 1.5h）", "约¥60/人（酒文化城）", "时间紧不建议再加，D5 还要开 4 小时去西江。"]
+    ],
+    foods: [
+      ["虾子羊肉粉（老城多店）", "羊肉粉", "约¥18–25/人", "冬至前后吃一碗很应景"],
+      ["豆花面（老城老店）", "豆花面", "约¥15–20/人", "干拌 / 蘸水两种吃法"],
+      ["捞沙巷小吃", "恋爱豆腐、炒洋芋、炸串", "约¥20–35/人", "小份多样，3 人分着吃"]
+    ],
+    tip: "D4 重庆→遵义约 3 小时，下午参观会址；会址需提前在公众号预约。D5 8:00 前出发去西江（约 4 小时），别拖到中午。",
+    wx: { "12/21": "晴 7/-2℃", "12/22": "阴 7/2℃", "12/23": "阴 6/4℃", "12/24": "阴 6/4℃", "12/25": "阴 6/2℃", "12/26": "小雨 9/2℃", "12/27": "阴 9/2℃" }
+  },
+
+  puzhehei: {
+    name: "普者黑",
+    theme: "高原水乡 · 喀斯特峰丛",
+    stay: "1 晚（住景区民宿）",
+    area: "普者黑村 / 仙人洞村民宿（推窗见湖与峰林，吃饭在农家乐）",
+    plays: [
+      ["普者黑景区乘船", "2–2.5 小时", "约¥200/人（柳叶舟）", "冬季不打水仗，纯看山水；穿救生衣，风大加外套、戴帽子。"],
+      ["仙人洞村 · 普者黑村", "1.5–2 小时", "免费", "湖景民宿、咖啡、日落，慢逛。"],
+      ["青龙山", "1–1.5 小时", "免费", "登顶看全景（约 30–40 分钟台阶）；外公体力好可上，否则山下等日落。"],
+      ["天鹅湖", "1.5 小时", "约¥80/人", "观鸟、湿地，冬季人少。"]
+    ],
+    foods: [
+      ["荷花宴农家乐（仙人洞村 / 普者黑村）", "荷叶鸡、荷花鱼、酸汤鱼", "约¥50–70/人", "冬季荷叶菜少，以湖鱼、土鸡为主"],
+      ["丘北辣椒家常菜", "小炒肉、辣椒蘸水、时蔬", "约¥40–60/人", "辣椒香而不燥，怕辣提前说"],
+      ["湖鲜烤鱼", "现烤湖鱼", "约¥50–70/人", "问清按条还是按斤"]
+    ],
+    tip: "D2 13:00 到，下午慢逛；D3 上午坐船、11:30 出发去弥勒。景区早晚 4–8℃，带厚外套；船上风大，帽子要有系绳。",
+    wx: { "12/21": "多云 16/2℃", "12/22": "多云 17/5℃", "12/23": "多云 17/6℃", "12/24": "多云转小雨 19/6℃", "12/25": "小雨 11/5℃", "12/26": "阴 13/5℃", "12/27": "阴 18/6℃" }
+  },
+
+  mile: {
+    name: "弥勒",
+    theme: "温泉酒庄 · 东风韵",
+    stay: "1 晚（温泉酒店）",
+    area: "湖泉生态园 / 温泉路一带（泡温泉方便）；东风韵景区旁民宿（拍照方便）",
+    plays: [
+      ["东风韵艺术小镇", "2.5–3 小时", "约¥60/人（含观光车）", "红砖建筑、万花筒、印章坊，路平缓、拍照好看。"],
+      ["湖泉半山温泉", "2–3 小时", "约¥150–200/人", "多种泡池；长辈每次泡 15–20 分钟就上来休息、补水，别空腹或酒后泡。"],
+      ["云南红酒庄", "1.5 小时", "约¥30–50/人（含品酒）", "酒窖、葡萄园；不喝酒也可看庄园。"],
+      ["可邑小镇", "2 小时", "约¥40/人", "阿细族村落，时间紧可略。"]
+    ],
+    foods: [
+      ["弥勒卤鸡米线（市区老店）", "卤鸡米线、卤鸡", "约¥15–25/人", "早餐或午饭都合适"],
+      ["彝族菜馆（市区）", "羊汤锅、坨坨肉、苦荞粑", "约¥50–70/人", "羊肉暖身，汤先喝一碗"],
+      ["红酒庄餐厅", "简餐、牛排", "约¥80–120/人", "环境好、价格略高，看体力选择"]
+    ],
+    tip: "D3 11:30 从普者黑出发，13:30 到弥勒；下午先去东风韵（16:30 后光线好），晚上泡温泉解乏。泡温泉前后各喝一杯温水。",
+    wx: { "12/21": "多云 15/4℃", "12/22": "多云 17/7℃", "12/23": "多云 16/7℃", "12/24": "多云 20/7℃", "12/25": "多云转小雨 13/6℃", "12/26": "阴 16/5℃", "12/27": "阴 14/5℃" }
+  },
+
+  jianshui: {
+    name: "建水",
+    theme: "千年临安 · 古城小火车",
+    stay: "1 晚（古城内 / 临安路附近）",
+    area: "临安路 / 朝阳楼附近（步行逛古城，晚上吃烧烤方便）",
+    plays: [
+      ["建水小火车", "4 小时（含往返）", "约¥100–120/人", "临安站 → 双龙桥 → 乡会桥 → 团山民居；固定班次、需提前订票，以当日公告为准。"],
+      ["朱家花园", "1.5 小时", "约¥35/人", "滇南大观园，庭院精美；与文庙二选一即可。"],
+      ["建水古城 · 朝阳楼", "1.5 小时", "古城免费 / 朝阳楼约¥15/人", "傍晚登楼看老城，楼下小吃多。"],
+      ["建水文庙", "1.5 小时", "约¥40/人", "规模大、平地多，适合长辈慢走。"]
+    ],
+    foods: [
+      ["建水烧烤（古城西门 / 紫陶街）", "烤豆腐、烤牛肉、烤小瓜", "约¥50–70/人", "围炉烤豆腐是特色，蘸水辣可少放"],
+      ["临安饭店（老字号）", "汽锅鸡、草芽米线", "约¥60–80/人", "汽锅鸡清甜，适合长辈"],
+      ["西门豆腐坊 / 小板井", "烧豆腐、豆浆", "约¥15–25/人", "现烤豆腐按颗算，吃多少烤多少"],
+      ["木瓜老店", "木瓜水、糖水", "约¥10/人", "解腻，冬天少量"]
+    ],
+    tip: "D4 11:00 到建水，午餐后坐 13:30 左右的小火车；D5 上午逛朱家花园 / 文庙，11:00 出发去昆明。建水 17–21℃，早晚加薄外套。",
+    wx: { "12/21": "多云 17/10℃", "12/22": "小雨转多云 18/10℃", "12/23": "多云 19/10℃", "12/24": "多云 21/9℃", "12/25": "多云 20/7℃", "12/26": "阴 17/8℃", "12/27": "阴 17/8℃" }
+  },
+
+  kunming: {
+    name: "昆明",
+    theme: "春城 · 红嘴鸥与翠湖",
+    stay: "1 晚（翠湖 / 市中心）",
+    area: "翠湖 / 南屏街 / 东风广场地铁沿线（逛吃方便、去海埂大坝顺路）",
+    plays: [
+      ["翠湖公园", "1.5 小时", "免费", "冬季红嘴鸥聚集（11 月–次年 3 月），可买鸥粮（约¥10）喂；早上 9–10 点最活跃。"],
+      ["滇池海埂大坝", "1.5 小时", "免费", "视野开阔、风大、红嘴鸥多；D6 早上可去后再出发。"],
+      ["云南大学 · 文林街", "1.5 小时", "免费（云大需预约）", "老建筑、咖啡、银杏，慢逛。"],
+      ["昆明老街 · 南强街", "1.5 小时", "免费", "晚餐 / 夜宵，老宅里的小吃。"],
+      ["石林风景区（可选）", "3–4 小时", "约¥130/人 + 观光车¥25", "距昆明约 1.5 小时车程；D6 若加石林，到百色会晚至 19:00，谨慎加。"]
+    ],
+    foods: [
+      ["建新园 / 桥香园过桥米线", "过桥米线", "约¥25–40/人", "汤碗很烫，长辈别端碗"],
+      ["福照楼汽锅鸡", "汽锅鸡、凉米线", "约¥80–100/人", "汽锅鸡清淡暖胃"],
+      ["嘉华鲜花饼（多店）", "现烤鲜花饼", "约¥5–10/个", "当伴手礼，现烤的最好吃"],
+      ["南强街小吃", "烤乳扇、包浆豆腐、小锅米线", "约¥30–50/人", "晚上逛吃"]
+    ],
+    tip: "D5 14:00 到昆明，下午翠湖；D6 8:30 去海埂大坝 1.5 小时，11:00 出发去百色（约 6.5 小时，中途服务区午餐），这是本线最长驾驶日，前一晚早睡。",
+    wx: { "12/21": "多云 14/5℃", "12/22": "多云 16/5℃", "12/23": "多云 17/6℃", "12/24": "多云 17/5℃", "12/25": "阴转多云 13/5℃", "12/26": "阴转多云 18/6℃", "12/27": "小雨转多云 13/6℃" }
+  },
+
+  wuzhou: {
+    name: "梧州",
+    theme: "百年骑楼 · 粤味小城",
+    stay: "1 晚（骑楼城附近）",
+    area: "骑楼城 / 河东老城（步行逛骑楼、吃小吃方便）",
+    plays: [
+      ["骑楼城", "1.5–2 小时", "免费", "规模大、连廊遮雨，雨天也能逛；老字号小吃多。"],
+      ["梧州博物馆 · 英国领事署旧址（珠山）", "1.5 小时", "免费", "俯看三江汇流，室内外结合。"],
+      ["白云山", "2 小时", "免费（观光车 / 缆车另付）", "山顶看梧州全景，可坐车上山。"],
+      ["龙母庙", "1 小时", "约¥30/人", "香火旺，长辈可能喜欢。"]
+    ],
+    foods: [
+      ["双钱龟苓膏（骑楼城店）", "龟苓膏 + 炼奶", "约¥15–20/人", "微苦回甘，加炼奶更好入口"],
+      ["纸包鸡（大东大酒家 / 粤西楼等老字号）", "纸包鸡、葱油鱼", "约¥60–80/人", "纸包鸡是梧州名片"],
+      ["冰泉豆浆馆（白云山脚）", "滴珠豆浆 + 油条", "约¥20–30/人", "早餐去，豆浆很浓"],
+      ["醒醒田螺（老城）", "田螺、酸笋", "约¥40/人", "酸笋味重，先小份试"]
+    ],
+    tip: "D1 17:00 到梧州，先逛骑楼城再吃纸包鸡；D2 早上喝冰泉豆浆后 9:30 出发去肇庆。",
+    wx: { "12/21": "多云 14/4℃", "12/22": "多云转小雨 16/6℃", "12/23": "小雨 15/6℃", "12/24": "小雨 15/10℃", "12/25": "小雨转多云 14/7℃", "12/26": "多云 15/5℃", "12/27": "多云 17/6℃" }
+  },
+
+  zhaoqing: {
+    name: "肇庆",
+    theme: "岭南山水 · 七星岩",
+    stay: "1 晚（七星岩 / 端州古城）",
+    area: "七星岩牌坊广场 / 端州四路（吃饭、去景区都方便）",
+    plays: [
+      ["七星岩", "3–4 小时", "约¥70/人（观光车、游船另付）", "五湖六岗七岩八洞；坐观光车 + 平路步行，长辈不用爬高。"],
+      ["宋城墙 · 丽谯楼", "1 小时", "免费", "千年城墙，傍晚散步。"],
+      ["阅江楼", "1 小时", "免费", "西江边，叶挺独立团团部旧址。"],
+      ["鼎湖山（可选）", "3–4 小时", "约¥70/人", "瀑布、原始森林，需爬山，行程紧可略。"]
+    ],
+    foods: [
+      ["皇中皇裹蒸粽（端州店）", "裹蒸粽", "约¥15–25/个", "个头大，3 人分一个尝鲜"],
+      ["西江河鲜（江滨 / 岩前村）", "清蒸西江鱼、黄骨鱼", "约¥70–100/人", "按斤称重，先确认价格"],
+      ["岩前村咖啡 / 农家菜", "简餐、湖景咖啡", "约¥50–80/人", "逛完七星岩歇脚"],
+      ["鼎湖山茶油鸡（市区餐馆）", "茶油鸡", "约¥60–80/人", "皮滑肉香"]
+    ],
+    tip: "D2 11:30 到肇庆，午餐后 13:00 进七星岩，17:00 出；D3 早上宋城墙 1 小时，10:30 出发广州（约 1.5 小时）。",
+    wx: { "12/21": "多云 13/5℃", "12/22": "多云 15/8℃", "12/23": "多云 18/13℃", "12/24": "多云 19/12℃", "12/25": "多云 17/10℃", "12/26": "晴 17/7℃", "12/27": "多云转晴 17/7℃" }
+  },
+
+  guangzhou: {
+    name: "广州",
+    theme: "食在广州 · 老城与江景",
+    stay: "2 晚（越秀 / 荔湾 / 天河地铁沿线）",
+    area: "公园前 / 北京路 / 长寿路地铁站（老城逛吃）；天河（酒店新但离老城远）",
+    plays: [
+      ["陈家祠", "1.5 小时", "约¥10/人", "岭南建筑木雕、砖雕、灰塑，室内外结合，长辈喜欢。"],
+      ["沙面岛", "1.5 小时", "免费", "欧陆建筑 + 古树，平地好走；附近黄沙水产市场可吃海鲜。"],
+      ["永庆坊 · 粤剧艺术博物馆", "2–2.5 小时", "免费（粤博需预约，周一闭馆）", "骑楼老街 + 园林，雨天也能逛。"],
+      ["南越王博物院（王墓展区）", "2 小时", "约¥10/人", "室内，看南越王墓原址；越秀公园就在旁边。"],
+      ["珠江夜游", "1.5 小时", "约¥80–150/人", "天字码头 / 大沙头码头上船，看小蛮腰灯光。"],
+      ["广州塔（可选）", "1 小时（不上塔）/ 2 小时（上塔）", "上塔约¥150–200/人", "长辈不愿排队，就在江边拍夜景即可。"]
+    ],
+    foods: [
+      ["点都德 / 陶陶居 / 广州酒家（早茶）", "虾饺、烧卖、凤爪、艇仔粥", "约¥70–110/人", "9:00 前到取号，长辈爱吃早茶"],
+      ["银记肠粉（老字号）", "韭黄牛肉肠粉", "约¥20–25/人", "皮薄馅足，当早餐/下午茶"],
+      ["陈添记鱼皮 · 宝华面店（西关）", "鱼皮、云吞面", "约¥25–35/人", "上下九附近，顺路吃"],
+      ["南信牛奶甜品专家", "双皮奶、姜撞奶", "约¥25/人", "甜而不腻，热的更适合长辈"],
+      ["炳胜品味", "烧鹅、叉烧", "约¥120–150/人", "多人分享，点例牌就够"]
+    ],
+    tip: "D3 中午到广州，下午陈家祠 + 沙面，晚上珠江夜游；D4 早茶 9:00 前取号，之后南越王博物院 / 永庆坊。广州市区停车贵，酒店选地铁沿线，车停酒店不动。",
+    wx: { "12/21": "晴转多云 14/4℃", "12/22": "多云 17/7℃", "12/23": "多云 20/13℃", "12/24": "多云 20/13℃", "12/25": "多云 17/8℃", "12/26": "多云 15/6℃", "12/27": "多云转晴 16/6℃" }
+  },
+
+  foshan: {
+    name: "佛山",
+    theme: "功夫与陶艺 · 岭南天地",
+    stay: "半天（D5 上午）",
+    area: "祖庙 / 岭南天地一带（车停商场或酒店，步行逛）",
+    plays: [
+      ["佛山祖庙", "1.5–2 小时", "约¥20/人", "黄飞鸿纪念馆、叶问堂、醒狮表演（上午场约 10:00，以景区当日为准）；长辈很爱。"],
+      ["南风古灶", "1.5 小时", "约¥25/人", "500 年龙窑、陶艺街，可做手工。"],
+      ["岭南天地", "1–1.5 小时", "免费", "骑楼改造街区，咖啡 / 餐厅，适合午饭。"]
+    ],
+    foods: [
+      ["应记面家（老字号）", "云吞面、牛腩面", "约¥20–30/人", "竹升面爽脆，汤头清"],
+      ["民信老铺", "双皮奶、姜撞奶", "约¥20–30/人", "顺德甜品老字号"],
+      ["顺德菜（猪肉婆等，需绕行）", "顺德鱼生、烧鹅", "约¥120–150/人", "时间紧就在岭南天地吃，别专程绕路"]
+    ],
+    tip: "D5 8:30 从广州出发，9:00 到祖庙看 10:00 醒狮，11:00 南风古灶或岭南天地午餐，13:30 出发去开平。",
+    wx: { "12/21": "多云 13/5℃", "12/22": "多云 15/8℃", "12/23": "多云 18/13℃", "12/24": "多云 19/12℃", "12/25": "多云 17/10℃", "12/26": "晴 17/7℃", "12/27": "多云转晴 17/7℃" }
+  },
+
+  kaiping: {
+    name: "开平",
+    theme: "侨乡碉楼 · 世界遗产",
+    stay: "1 晚（塘口 / 赤坎）",
+    area: "塘口镇（近自力村、立园）；赤坎古镇（看夜景、吃饭方便）",
+    plays: [
+      ["自力村碉楼群", "2 小时", "约¥78/人", "铭石楼、云幻楼，稻田 + 碉楼，路平；傍晚光线最好。"],
+      ["立园", "1.5 小时", "约¥100/人（联票更划算）", "华侨园林，亭台楼阁，适合长辈慢走。"],
+      ["赤坎华侨古镇", "2 小时", "约¥60/人", "民国骑楼街 + 电影感，晚饭 / 夜景。"],
+      ["马降龙碉楼群", "1.5 小时", "约¥60/人", "竹林碉楼，清静；时间紧可略。"]
+    ],
+    foods: [
+      ["黄鳝饭（塘口 / 赤坎老店）", "台山黄鳝饭", "约¥50–70/人", "现煲要等 20 分钟，锅巴最香"],
+      ["赤坎煲仔饭", "腊味煲仔饭、豆腐角", "约¥30–50/人", "柴火煲仔饭，冬天吃很暖"],
+      ["马冈鹅（开平老店）", "烧鹅 / 卤鹅", "约¥60–80/人", "皮脆肉厚，点四分之一只够 3 人"],
+      ["赤坎古镇糖水铺", "芝麻糊、番薯糖水", "约¥10–15/人", "逛累了来一碗热的"]
+    ],
+    tip: "D5 15:30 到开平先玩自力村（2 小时），日落前光线好；D6 上午立园或赤坎 1.5 小时，10:30 出发去海陵岛。碉楼内楼梯陡，长辈上楼要扶稳。",
+    wx: { "12/21": "多云 13/5℃", "12/22": "多云 15/8℃", "12/23": "多云 18/13℃", "12/24": "多云 19/12℃", "12/25": "多云 17/10℃", "12/26": "晴 17/7℃", "12/27": "多云转晴 17/7℃" }
+  },
+
+  hailingdao: {
+    name: "海陵岛",
+    theme: "南海 I 号 · 十里银滩",
+    stay: "1 晚（闸坡 / 保利银滩，选海景房）",
+    area: "闸坡渔港（吃海鲜方便）；十里银滩（海景房、离博物馆近）",
+    plays: [
+      ["南海 I 号博物馆（广东海上丝绸之路博物馆）", "1.5–2 小时", "约¥70/人", "沉船“南海 I 号”整体打捞展示，室内，风大 / 下雨首选。"],
+      ["十里银滩", "1–2 小时", "免费", "沙滩漫步、看海，风大不下水；傍晚看日落。"],
+      ["马尾岛", "1 小时", "免费", "看日落、渔港，路稍偏，傍晚结伴去。"],
+      ["大角湾", "1–1.5 小时", "约¥40/人", "冬季不游泳，海边栈道走走。"]
+    ],
+    foods: [
+      ["闸坡渔港海鲜大排档", "白灼虾、花蟹、海胆饭、生蚝", "约¥80–120/人", "先问清单价、称重前确认，避开“天价海鲜”陷阱"],
+      ["阳江鹅乸饭", "鹅乸饭", "约¥30–50/人", "香口管饱，适合午饭"],
+      ["猪肠碌 · 阳江豆豉", "猪肠碌、豆豉小吃", "约¥15–25/人", "阳江特色小吃"],
+      ["钱大妈海鲜饭店（闸坡店，连锁）", "海鲜、海胆饭", "约¥90–120/人", "明码标价，省心"]
+    ],
+    tip: "D6 12:30 到海陵岛，午餐后博物馆 + 银滩，傍晚马尾岛；D7 9:00 出发回南宁（约 5 小时）。海风 4–5 级，带防风外套和帽子，不下海。",
+    wx: { "12/21": "晴 14/10℃（风5级）", "12/22": "晴 18/13℃（风4级）", "12/23": "晴 18/16℃（风4级）", "12/24": "晴 20/17℃（风4级）", "12/25": "晴 18/16℃（风4级）", "12/26": "晴 16/14℃（风5级）", "12/27": "晴 16/13℃（风5级）" }
+  }
+});
+
+/* ============ 城市玩法与美食数据（E 桂北线、F 桂西线新增城市） ============ */
+Object.assign(CITIES, {
+  liuzhou: {
+    name: "柳州",
+    theme: "螺蛳粉故乡 · 百里柳江",
+    stay: "1 晚（D1 中转 + 夜游）",
+    area: "五星步行街 / 窑埠古镇附近（吃螺蛳粉、看江景方便）",
+    plays: [
+      ["窑埠古镇 · 柳江边", "1.5–2 小时", "免费", "江边夜景、人工瀑布、工业风街区，晚饭后散步刚好。"],
+      ["柳侯公园", "1 小时", "免费", "纪念柳宗元的老公园，平地绿树多，长辈走起来轻松。"],
+      ["柳州博物馆", "1.5 小时", "免费（周一闭馆）", "古生物化石、少数民族展厅；D2 上午若下雨可来。"],
+      ["柳江夜游（可选）", "1 小时", "约¥60–80/人", "看两岸灯光和音乐喷泉；冬季晚上冷，坐船舱内。"]
+    ],
+    foods: [
+      ["聚宝螺蛳粉 / 凤张螺蛳粉 / 西环肥仔螺蛳粉", "螺蛳粉", "约¥12–20/人", "酸笋味重、可加辣；长辈可点三鲜或干捞，第一次先微辣"],
+      ["柳州酸嘢摊", "酸嘢（芒果、萝卜、李子）", "约¥10–15/人", "酸辣开胃，小份尝鲜"],
+      ["融水滤粉 / 铜瓢粑", "滤粉、铜瓢粑", "约¥15–25/人", "本地小吃，不辣、长辈友好"],
+      ["窑埠古镇夜宵", "烤鱼、烤串", "约¥50–70/人", "看江景吃夜宵，注意保暖"]
+    ],
+    tip: "D1 15:30 到柳州，晚上窑埠古镇 + 螺蛳粉；D2 9:00 逛柳侯公园或博物馆 1 小时，10:30 出发去桂林（约 2 小时）。很多螺蛳粉老店下午休息，认准营业时间。",
+    wx: { "12/21": "晴 14/3℃", "12/22": "多云转小雨 15/5℃", "12/23": "小雨 14/8℃", "12/24": "小雨 13/8℃", "12/25": "小雨转阴 12/7℃", "12/26": "多云转阴 15/7℃", "12/27": "阴转多云 15/7℃" }
+  },
+
+  guilin: {
+    name: "桂林",
+    theme: "山水甲天下 · 两江四湖",
+    stay: "1 晚（市中心 / 东西巷）",
+    area: "东西巷 / 正阳步行街 / 两江四湖一带（步行可逛主要景点）",
+    plays: [
+      ["象鼻山", "1 小时", "免费（需预约）", "桂林城徽，平地环湖走一圈，长辈友好。"],
+      ["两江四湖夜游", "1.5 小时", "约¥180–210/人", "坐船看日月双塔、古桥灯光；雨天也发船，船内有顶。"],
+      ["东西巷 · 正阳步行街", "1.5 小时", "免费", "老宅改造街区 + 小吃，适合晚饭前后逛。"],
+      ["靖江王城 · 独秀峰", "1.5–2 小时", "约¥100/人", "登独秀峰可俯瞰桂林；台阶多，外公可只逛王城、不登顶。"],
+      ["桂林博物馆（雨天备选）", "1.5 小时", "免费（周一闭馆）", "在临桂新区，距市中心约 12 km，时间紧可不去。"]
+    ],
+    foods: [
+      ["石记米粉 / 崇善米粉 / 又益轩", "桂林卤菜粉", "约¥10–15/人", "先干拌吃粉、再加骨汤，是本地吃法"],
+      ["椿记烧鹅", "烧鹅、榴莲酥", "约¥70–90/人", "本地人常去，饭点要排队"],
+      ["啤酒鱼 / 漓江虾（市区餐馆）", "啤酒鱼、炒漓江虾", "约¥60–80/人", "3 人点一条小份鱼即可"],
+      ["桂花糕 · 糖水铺", "桂花糕、马蹄糕", "约¥10–15/人", "甜口小食，逛街顺手买"]
+    ],
+    tip: "D2 12:00 到桂林，下午象鼻山 + 东西巷，晚上两江四湖夜景；D3 若坐漓江游船，8:30 前到竹江码头（船程约 4 小时到阳朔）。雨天游船照常，烟雨漓江反而有味道，但甲板冷、带厚外套。",
+    wx: { "12/21": "多云 12/1℃", "12/22": "阴转小雨 12/4℃", "12/23": "小雨 13/8℃", "12/24": "小雨 10/7℃", "12/25": "多云 11/5℃", "12/26": "晴 14/5℃", "12/27": "晴 14/4℃" }
+  },
+
+  yangshuo: {
+    name: "阳朔",
+    theme: "漓江画廊 · 遇龙河",
+    stay: "2 晚（D3、D4）",
+    area: "西街外围（安静、停车方便）；遇龙河畔民宿（风景好，但吃饭选择少）",
+    plays: [
+      ["漓江三星游船（桂林竹江码头 → 阳朔）", "4 小时", "约¥215/人（含简餐）", "九马画山、黄布倒影、20 元人民币背景；全船程有座，长辈轻松。需提前订票、带身份证。"],
+      ["遇龙河竹筏", "1.5–2 小时", "约¥180–220/筏（2 人）", "金龙桥—旧县 / 水厄底—工农桥段；景区通常规定 70 岁以上、1.2 米以下不能乘筏，外公改乘电瓶车 / 包车沿岸看。"],
+      ["十里画廊", "2–3 小时", "免费（包车 / 电动车另付）", "建议包车游，路平、随停随看；冬季冷，坐车里看也很美。"],
+      ["银子岩", "2 小时", "约¥65/人", "溶洞内约 18℃、暖和，台阶多但平缓；雨天 / 冷天首选。"],
+      ["西街", "1.5 小时", "免费", "晚上热闹，酒吧街声音大，住得近要选远离主街的房。"]
+    ],
+    foods: [
+      ["啤酒鱼（谢大姐 / 大师傅等老店）", "漓江啤酒鱼", "约¥70–100/人", "按斤称鱼，先确认重量和单价"],
+      ["阳朔米粉（县城老店）", "卤菜粉、牛腩粉", "约¥12–18/人", "当早餐，比西街便宜"],
+      ["荔浦芋扣肉 · 田螺酿", "芋扣肉、田螺酿", "约¥50–70/人", "芋头软糯，适合长辈"],
+      ["桂花酿 · 手工姜糖", "桂花酿、姜糖", "约¥10–20/人", "伴手礼，先尝后买"]
+    ],
+    tip: "D3 8:30 前到竹江码头，14:00 左右到阳朔；D4 上午遇龙河（70 岁以上不能坐竹筏，外公改包车游十里画廊），下午银子岩（溶洞暖和，但台阶多慢走）。",
+    wx: { "12/21": "多云 12/1℃", "12/22": "阴转小雨 12/5℃", "12/23": "小雨 13/8℃", "12/24": "小雨 11/7℃", "12/25": "多云 13/4℃", "12/26": "晴转阴 14/4℃", "12/27": "阴转多云 14/5℃" }
+  },
+
+  huangyao: {
+    name: "黄姚古镇",
+    theme: "千年古镇 · 峰丛人家",
+    stay: "1 晚（D5，古镇内 / 入口旁）",
+    area: "古镇内客栈（体验好，但石板路搬行李；选近入口 / 带电梯的）；古镇外酒店（停车方便、性价比高）",
+    plays: [
+      ["黄姚古镇", "2.5–3 小时", "约¥70/人（以景区当日为准）", "带龙桥、仙人古井、石板街、古榕；石板路平缓但雨天滑，慢走。"],
+      ["古镇夜景", "1 小时", "免费（凭门票 / 住宿）", "灯笼亮起后很安静，巷子暗，带手机手电。"],
+      ["姑婆山（可选）", "3–4 小时（含车程）", "约¥80/人", "贺州方向，瀑布森林需爬山；雨天 / 时间紧不去。"]
+    ],
+    foods: [
+      ["黄姚豆豉鸡 / 豆豉排骨（古镇农家乐）", "豆豉鸡、豆豉排骨", "约¥50–70/人", "黄姚豆豉是特产，咸香下饭"],
+      ["黄姚米粉 · 豆腐酿", "米粉、豆腐酿", "约¥15–25/人", "午饭简单吃，留着肚子吃正餐"],
+      ["古镇油茶 · 糍粑", "油茶、糍粑", "约¥15–20/人", "冬天喝一碗油茶很暖"]
+    ],
+    tip: "D5 13:30 到黄姚，下午 + 傍晚逛古镇，住镇内；青石板雨天滑，穿防滑鞋。D6 上午可再逛 1 小时，10:30 出发去梧州（约 2 小时）。",
+    wx: { "12/21": "晴 11/2℃", "12/22": "晴转少云 12/5℃", "12/23": "阴转少云 13/9℃", "12/24": "少云 13/9℃", "12/25": "少云转晴 10/7℃", "12/26": "晴 13/5℃", "12/27": "晴 13/5℃" }
+  },
+
+  mingshi: {
+    name: "明仕田园",
+    theme: "中越边关 · 喀斯特田园",
+    stay: "1 晚（D1，明仕村 / 硕龙镇）",
+    area: "明仕田园景区旁民宿（推窗见山水，晚上安静）；硕龙镇（离德天近，第二天少开车）",
+    plays: [
+      ["明仕田园竹筏", "1.5–2 小时", "约¥120/人（门票 + 竹筏）", "山水版“小桂林”，竹筏平稳；高龄 / 行动不便先问景区能否乘筏，可改景区电瓶车 + 步行。"],
+      ["明仕村田园漫步", "1.5 小时", "免费（租自行车另付）", "田埂、喀斯特峰丛、小桥流水，平路好走。"],
+      ["沙屯叠瀑 · 黑水河", "1 小时", "免费（顺路）", "路边观景，停车拍照即可。"]
+    ],
+    foods: [
+      ["明仕农家乐", "土鸡、河鱼、酸笋炒肉", "约¥50–70/人", "现杀土鸡要等，先电话让民宿准备"],
+      ["大新烤猪 / 酸嘢（硕龙镇）", "烤猪肉、酸嘢", "约¥30–50/人", "酸嘢开胃，烤猪适合下饭"],
+      ["边境水果（砂糖橘、龙眼干）", "时令水果", "约¥10–20/人", "路边摊先问价再买"]
+    ],
+    tip: "D1 15:30 到明仕，下午竹筏 + 田园；D2 8:30 出发去德天（约 30–40 分钟），避开旅行团。住硕龙镇的话，晚上吃越南卷粉、喝滴漏咖啡。",
+    wx: { "12/21": "多云 14/5℃", "12/22": "阴转小雨 14/6℃", "12/23": "小雨 14/10℃", "12/24": "晴转小雨 16/12℃", "12/25": "小雨转多云 17/10℃", "12/26": "多云 14/9℃", "12/27": "晴 16/8℃" }
+  },
+
+  detian: {
+    name: "德天跨国瀑布",
+    theme: "亚洲第一大跨国瀑布",
+    stay: "半天（D2 上午，结束后去靖西）",
+    area: "硕龙镇（离景区约 10 分钟车程）",
+    plays: [
+      ["德天跨国瀑布", "2.5–3 小时", "约¥80/人 + 观光车¥35", "中越 53 号界碑、二级瀑布、稻田咖啡；冬季水量偏小但清秀，雨天水大、栈道滑。"],
+      ["高空观景台", "1 小时", "含在景区内", "先坐观光车上到最高观景台俯瞰全景，再一路往下走到瀑布，省爬坡。"],
+      ["中越边境集市 · 硕龙口岸", "1 小时", "免费", "越南咖啡、酸奶、拖鞋等小商品，别买贵重物品。"]
+    ],
+    foods: [
+      ["硕龙镇越南卷粉", "越南小卷粉、春卷", "约¥20–35/人", "皮薄清爽，不辣"],
+      ["硕龙农家乐", "土鸡、河鱼、野菜", "约¥50–70/人", "先问价再点"],
+      ["越南滴漏咖啡", "滴漏咖啡、越南酸奶", "约¥15–25/人", "咖啡馆坐一会儿再赶路"]
+    ],
+    tip: "D2 8:30 到德天，先坐观光车到最高观景台，再一路向下走到瀑布（省爬坡）；水雾大，给相机和外套带雨衣。下午 14:00 出发去靖西（约 1.5–2 小时）。",
+    wx: { "12/21": "多云 14/5℃", "12/22": "阴转小雨 14/6℃", "12/23": "小雨 14/10℃", "12/24": "晴转小雨 16/12℃", "12/25": "小雨转多云 17/10℃", "12/26": "多云 14/9℃", "12/27": "晴 16/8℃" }
+  },
+
+  jingxi: {
+    name: "靖西",
+    theme: "小桂林 · 鹅泉与旧州",
+    stay: "1 晚（D2–D3，市区 / 鹅泉旁）",
+    area: "靖西市区（吃住方便）；鹅泉景区旁民宿（清晨看泉景）",
+    plays: [
+      ["通灵大峡谷", "2.5–3 小时", "约¥115/人", "峡谷瀑布、溶洞、桫椤植物；台阶多且湿滑，长辈走一半、到瀑布观景台就返回也可。"],
+      ["鹅泉", "1.5–2 小时", "约¥50/人（竹筏另付）", "泉水清澈、九曲桥、清代石桥；平地好走，落日好看。"],
+      ["旧州老街", "1.5 小时", "免费", "壮族绣球街、文昌阁、老水闸，平地慢逛。"],
+      ["渠洋湖（可选）", "1.5 小时（含车程）", "约¥50/人", "高原湖泊，时间紧可略。"]
+    ],
+    foods: [
+      ["靖西米饺 · 酸嘢", "米饺、酸嘢", "约¥15–25/人", "米饺皮糯馅香，当下午茶"],
+      ["五色糯米饭 · 糍粑", "五色糯米饭、糍粑", "约¥10–15/人", "壮族特色，颜色是植物染的"],
+      ["鹅泉农家乐", "土鸡、河鱼、时蔬", "约¥50–70/人", "坐泉边吃饭，环境加分"]
+    ],
+    tip: "D3 上午通灵大峡谷（阴天不晒），下午鹅泉 + 旧州（日落前）；D4 8:30 出发去浩坤湖（约 2.5–3 小时）。通灵台阶多，给外公带登山杖。",
+    wx: { "12/21": "晴转多云 13/4℃", "12/22": "晴转多云 15/4℃", "12/23": "阴 13/9℃", "12/24": "阴转小雨 15/11℃", "12/25": "阴转小雨 14/7℃", "12/26": "阴转多云 13/6℃", "12/27": "阴 13/6℃" }
+  },
+
+  haokunhu: {
+    name: "浩坤湖",
+    theme: "高山湖泊 · 环湖慢生活",
+    stay: "1 晚（D4，湖边民宿）",
+    area: "浩坤湖畔民宿（湖景房，晚上安静，晚餐在民宿解决）",
+    plays: [
+      ["浩坤湖环湖", "2–3 小时", "约¥50/人（游船约¥60–80另付）", "观景台看湖湾、湖边栈道平缓；雨天云雾也美，但栈道湿滑、慢走。"],
+      ["猪笼洞（可选）", "1 小时", "免费", "爬到洞口看湖，台阶陡，外公可不上、在湖边等。"],
+      ["湖边下午茶 · 民宿发呆", "1–2 小时", "约¥30–60/人（含茶点）", "阴雨概率高时最舒服的安排：看云雾、喝凌云白毫茶。"]
+    ],
+    foods: [
+      ["湖边民宿土菜", "湖鱼、土鸡、腊肉", "约¥60–80/人", "提前和民宿订晚餐，省得出去找"],
+      ["凌云白毫茶", "白毫茶", "约¥20–40/壶", "凌云特产名茶，暖胃"],
+      ["农家糍粑 · 红薯粉", "糍粑、红薯粉", "约¥15–25/人", "民宿早餐常见"]
+    ],
+    tip: "D4 下午到浩坤湖，阴雨概率高：选湖景民宿看云雾，不去爬猪笼洞；D5 上午环湖 2 小时，11:30 出发去百色（约 1.5 小时）。湖边比百色市区低 1–2℃，带厚外套。",
+    wx: { "12/21": "晴转多云 15/6℃", "12/22": "晴 18/6℃", "12/23": "阴 15/10℃", "12/24": "阴转小雨 16/11℃", "12/25": "阴转小雨 15/8℃", "12/26": "阴 15/8℃", "12/27": "阴 16/8℃" }
+  }
+});
+
+/* ============ 线路数据 A / B ============ */
+const PLANS = [];
+
+PLANS.push({
+  id: "A",
+  badge: "原定方案 · 贵州去百色回",
+  short: "黔桂环线",
+  title: "黔桂环线 · 贵州山水苗寨",
+  theme: "喀斯特碧水 · 苗寨万家灯火 · 黄果树瀑布 · 万峰林",
+  summary: "从荔波小七孔一路向北到西江、贵阳，再折向安顺黄果树、兴义万峰林，最后经百色回南宁。景点最全、贵州精华一次打包，但后半周有雨且冷。",
+  oneLiner: "想走原定“贵州去、百色回”，选它；12/24–25 有雨，已把博物馆、古镇、小吃排进雨天。",
+  fits: "想走原定贵州环线、能接受 0–10℃ 和两天小雨的家庭",
+  color: "#2f7d5c",
+  km: "约 1,650 km",
+  drive: "约 21 小时",
+  perDay: "日均 3.0 h",
+  intensity: "★★★☆☆",
+  intensityNote: "适中偏充实",
+  weatherScore: 6.5,
+  wxText: "后半周有雨、偏冷",
+  budget: "约 ¥1.0–1.3 万",
+  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票观光车，不含购物",
+  tags: ["喀斯特", "苗寨夜景", "黄果树", "万峰林", "红色边城"],
+  wxStrategy: "把最看天的两站压在 12/22（小七孔，晴）和 12/23（西江，阴）；12/24–25 冷空气带来小雨，正好安排省博、青岩、安顺小吃；12/26 转阴无雨，黄果树和万峰林也能玩。全程带羽绒服——西江、黄果树、兴义最低 0–4℃。",
+  map: {
+    nodes: [
+      { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
+      { id: "libo", label: "荔波", num: "1", dates: ["12/21", "12/22"], lx: 8, ly: 31 },
+      { id: "xijiang", label: "西江苗寨", num: "2", dates: ["12/23", "12/24"], lx: -4, ly: -22 },
+      { id: "guiyang", label: "贵阳", num: "3", dates: ["12/24"], lx: 0, ly: -24 },
+      { id: "anshun", label: "安顺·黄果树", num: "4", dates: ["12/25", "12/26"], ox: -4, lx: -12, ly: 33 },
+      { id: "xingyi", label: "兴义", num: "5", dates: ["12/26", "12/27"], lx: -2, ly: 31 }
+    ],
+    legs: [
+      { a: "nanning", b: "libo", label: "≈5–5.5h · 410km", ldx: 62, ldy: -2 },
+      { a: "libo", b: "xijiang", label: "≈2.5h · 170km", ldx: -60, ldy: 2 },
+      { a: "xijiang", b: "guiyang", label: "≈2.5h · 180km", ldx: -30, ldy: 20 },
+      { a: "guiyang", b: "anshun", label: "≈2h · 130km", ldx: -44, ldy: -14 },
+      { a: "anshun", b: "xingyi", label: "≈2.5–3h · 190km", ldx: -26, ldy: 24 },
+      { a: "xingyi", b: "nanning", label: "≈5.5–6h · 460km", ldx: 74, ldy: 6 }
+    ],
+    regions: [
+      { n: "贵州", lon: 105.55, lat: 26.98 },
+      { n: "广西", lon: 108.15, lat: 23.15 },
+      { n: "云南", lon: 104.2, lat: 24.45 }
+    ]
+  },
+  days: [
+    {
+      d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿荔波", route: "南宁 → 荔波",
+      drive: "约 410 km · 5–5.5 小时", wx: "南宁 多云转晴 13/7℃ → 荔波 晴转多云 12/2℃",
+      items: [
+        ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
+        ["12:00", "午饭在家 / 路上简餐，13:00 准时上高速（G75 兰海高速，都安 / 河池方向）。"],
+        ["15:30", "都安或河池服务区休息 15 分钟，换人开或活动腿脚。"],
+        ["18:30", "到荔波县城 / 古镇入住；19:00 樟江边吃酸汤鱼或豆花烤鱼。"],
+        ["20:30", "荔波古镇散步 40 分钟，早点休息。"]
+      ],
+      stay: "住荔波县城或古镇（2 晚）",
+      tip: "第一天不安排景点；山区隧道多、限速多，别超速。荔波晚上 2℃，下车加衣服。"
+    },
+    {
+      d: "D2", date: "12/22", wd: "周二", title: "小七孔全天 · 晴天窗口", route: "荔波县城 → 小七孔（约 30 分钟）",
+      drive: "约 30 km · 40 分钟", wx: "荔波 晴转阴 13/3℃",
+      items: [
+        ["07:30", "早餐（米粉 / 包子），8:00 出发。"],
+        ["08:30", "到小七孔东门，刷身份证入园，观光车先到卧龙潭。"],
+        ["09:00", "卧龙潭 → 翠谷瀑布 → 水上森林（长辈可绕行湿滑段）→ 68 级跌水瀑布 → 小七孔古桥。"],
+        ["12:00", "园内简餐（自带面包 + 保温杯更稳），休息 30 分钟。"],
+        ["13:00", "鸳鸯湖 / 天钟洞（视体力），15:30 坐观光车回东门。"],
+        ["16:30", "回荔波县城，18:00 晚餐，晚上逛荔波古镇 1 小时。"]
+      ],
+      stay: "住荔波（同 D1）",
+      tip: "晴天是本周最好的一天，把最费腿的小七孔放今天；观光车末班别卡点。"
+    },
+    {
+      d: "D3", date: "12/23", wd: "周三", title: "大七孔晨游 → 西江千户苗寨夜景", route: "荔波 → 西江",
+      drive: "约 170 km · 2.5 小时", wx: "荔波 小雨 10/7℃ → 西江 阴 8/3℃",
+      items: [
+        ["08:00", "早餐后去大七孔（2 小时，天生桥 / 恐怖峡栈道）。"],
+        ["10:30", "回酒店退房，11:00 出发（经三都 / 丹寨）。"],
+        ["13:30", "到西江，先放行李（问清客栈离观光车站多远）。"],
+        ["14:00", "午餐酸汤鱼；15:30 逛苗族博物馆 + 嘎歌古巷 + 游方街。"],
+        ["17:30", "坐观光车上观景台看千家灯火（羽绒服、帽子、手套）。"],
+        ["19:00", "长桌宴 / 寨内晚餐，20:30 回客栈休息。"]
+      ],
+      stay: "住西江寨内（1 晚）",
+      tip: "今天明显降温（西江 3℃ 左右），观景台风大；若下雨，把博物馆和古巷时间拉长。"
+    },
+    {
+      d: "D4", date: "12/24", wd: "周四", title: "西江晨景 → 贵阳（雨天室内线）", route: "西江 → 贵阳",
+      drive: "约 180 km · 2.5 小时", wx: "西江 阴 9/4℃ → 贵阳 小雨 8/4℃",
+      items: [
+        ["08:30", "清晨再上一次观景台看晨雾（1 小时），9:30 退房。"],
+        ["10:30", "出发去贵阳，13:00 到市区，午餐。"],
+        ["14:00", "贵州省博物馆（提前预约，2–2.5 小时，16:00 停止入馆）。"],
+        ["16:40", "回酒店歇脚；18:00 晚餐（老凯俚酸汤鱼 / 丝恋丝娃娃）。"],
+        ["19:30", "甲秀楼夜景 40 分钟（打车），回酒店。"]
+      ],
+      stay: "住贵阳（1 晚）",
+      tip: "小雨 + 8℃，博物馆是最舒服的室内点；省博周一闭馆、周四正常开，提前 1–3 天预约。"
+    },
+    {
+      d: "D5", date: "12/25", wd: "周五", title: "青岩古镇 → 安顺老城小吃", route: "贵阳 → 青岩 → 安顺",
+      drive: "约 140 km · 2.5 小时（分段）", wx: "贵阳 小雨 7/2℃ → 安顺 阴 8/1℃",
+      items: [
+        ["08:30", "出发去青岩古镇（约 50 分钟），9:30–11:30 逛主街、吃卤猪脚。"],
+        ["11:30", "出发去安顺（约 1.5 小时），13:00 到市区入住、午餐。"],
+        ["14:30", "安顺武庙 / 文庙（各 1 小时，室内为主），或回酒店休息。"],
+        ["17:00", "顾府街小吃：夺夺粉、裹卷、破酥包。"]
+      ],
+      stay: "住安顺市区（1 晚）",
+      tip: "今天最冷（1–8℃）且小雨，青岩石板路滑；只逛主街、1.5–2 小时足够，别贪多。"
+    },
+    {
+      d: "D6", date: "12/26", wd: "周六", title: "黄果树大瀑布 → 兴义", route: "安顺 → 黄果树 → 兴义",
+      drive: "约 235 km · 3.5 小时（分段）", wx: "安顺 阴 6/1℃ → 兴义 阴 10/3℃",
+      items: [
+        ["08:00", "早餐后出发去黄果树（约 45 分钟），9:00 入园。"],
+        ["09:15", "陡坡塘（1 小时）→ 天星桥（2 小时，走下半程精华）。"],
+        ["12:30", "园内简餐 / 自带午餐，休息 30 分钟。"],
+        ["13:00", "黄果树大瀑布（2 小时，可坐大扶梯省膝盖）。"],
+        ["15:00", "出园出发去兴义（约 2.5–3 小时）。"],
+        ["18:00", "到兴义入住（万峰林民宿或市区），晚餐布依八大碗。"]
+      ],
+      stay: "住兴义（万峰林 / 市区，1 晚）",
+      tip: "黄果树 0–6℃、水雾大，穿防水外套；天星桥石阶湿滑，外公走慢点。阴天无雨，瀑布仍值得看。"
+    },
+    {
+      d: "D7", date: "12/27", wd: "周日", title: "万峰林晨游 → 百色 → 南宁", route: "兴义 → 百色 → 南宁",
+      drive: "约 460 km · 5.5–6 小时", wx: "兴义 阴 10/4℃ → 南宁 多云转晴 17/7℃",
+      items: [
+        ["07:30", "早餐，8:00 去万峰林（观光车 2 小时，八卦田 / 纳灰村）。"],
+        ["10:00", "出发回南宁（经百色），12:30 在百色服务区 / 市区简餐。"],
+        ["15:00", "进入广西后路况好，注意疲劳，服务区再歇 15 分钟。"],
+        ["16:30–17:00", "到南宁，结束行程。"]
+      ],
+      stay: "回南宁",
+      tip: "今天要开 5.5–6 小时，万峰林控制在 2 小时内；想更早到家可跳过万峰林，9:00 直接出发（14:30 到）。"
+    }
+  ],
+  alternatives: [
+    "若 12/22 预报转雨：把 D2 小七孔和 D3 大七孔对调，或 D2 先玩大七孔 + 古镇，D3 一早进小七孔（但 D3 有小雨，体验下降）。",
+    "不想去兴义：D6 黄果树玩完回安顺 / 贵阳住，D7 安顺→南宁约 560 km、6.5 小时，少玩一站但更省心。",
+    "若 D6 黄果树栈道因结冰关闭：改安顺武庙 + 顾府街，下午提前到兴义，去刘氏庄园或万峰林。"
+  ]
+});
+
+PLANS.push({
+  id: "B",
+  badge: "挑战版 · 车程最长",
+  short: "黔渝大环线",
+  title: "黔渝大环线 · 山城重庆",
+  theme: "重庆 8D 山城 · 火锅夜景 · 遵义 · 西江 · 荔波",
+  summary: "南宁直奔重庆，玩两天山城，再经遵义、西江、荔波一路往南回南宁。风景和体验最“反差”，但 7 天里纯开车约 26 小时，是六条线里最累的一条。",
+  oneLiner: "想去重庆、又不愿放弃苗寨和小七孔，才选它；带长辈要谨慎评估体力。",
+  fits: "体力好、能长时间坐车、特别想去重庆吃火锅看夜景的家庭",
+  color: "#a84a32",
+  km: "约 2,150 km",
+  drive: "约 26 小时",
+  perDay: "日均 4.3 h",
+  intensity: "★★★★☆",
+  intensityNote: "偏累，谨慎选",
+  weatherScore: 5.5,
+  wxText: "冷 + 后半周雨",
+  budget: "约 ¥1.2–1.5 万",
+  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票观光车，不含购物",
+  tags: ["重庆", "火锅", "洪崖洞", "遵义", "苗寨", "小七孔"],
+  wxStrategy: "前 4 天（12/21–24）基本无雨，适合赶路和逛重庆；12/25 起黔东南、黔南转阴小雨，西江和荔波都在 1–9℃ 的湿冷里。D6 下午抢玩小七孔、D7 上午大七孔 / 古镇后返程，避免周日赶路。若外公坐车超过 4 小时就累，不建议选这条。",
+  map: {
+    nodes: [
+      { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
+      { id: "guiyang", label: "贵阳", num: "1", dates: ["12/21"], lx: -32, ly: 8 },
+      { id: "chongqing", label: "重庆", num: "2", dates: ["12/22", "12/23", "12/24"], lx: 0, ly: -24 },
+      { id: "zunyi", label: "遵义", num: "3", dates: ["12/24", "12/25"], lx: 32, ly: 8 },
+      { id: "xijiang", label: "西江苗寨", num: "4", dates: ["12/25", "12/26"], lx: 40, ly: 8 },
+      { id: "libo", label: "荔波", num: "5", dates: ["12/26", "12/27"], lx: 36, ly: 10 }
+    ],
+    legs: [
+      { a: "nanning", b: "guiyang", label: "≈6.5–7h · 580km", ldx: -68, ldy: 4 },
+      { a: "guiyang", b: "chongqing", label: "≈4.5h · 380km", ldx: -68, ldy: -2 },
+      { a: "chongqing", b: "zunyi", label: "≈3h · 240km", ldx: 68, ldy: 4 },
+      { a: "zunyi", b: "xijiang", label: "≈4h · 290km", ldx: 68, ldy: -4 },
+      { a: "xijiang", b: "libo", label: "≈2.5h · 170km", ldx: 66, ldy: 4 },
+      { a: "libo", b: "nanning", label: "≈5–5.5h · 410km", ldx: 68, ldy: -6 }
+    ],
+    regions: [
+      { n: "重庆", lon: 107.15, lat: 29.55 },
+      { n: "贵州", lon: 107.15, lat: 27.1 },
+      { n: "广西", lon: 107.2, lat: 23.75 }
+    ]
+  },
+  days: [
+    {
+      d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿贵阳", route: "南宁 → 贵阳",
+      drive: "约 580 km · 6.5–7 小时", wx: "南宁 多云转晴 13/7℃ → 贵阳 多云转阴 9/0℃",
+      items: [
+        ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
+        ["13:00", "准时出发（G75 兰海高速，经都安 / 河池 / 都匀）。"],
+        ["15:30", "服务区休息 15 分钟。"],
+        ["18:30", "服务区简单晚餐 30 分钟，两人换着开。"],
+        ["20:00", "到贵阳入住（喷水池 / 甲秀楼附近），洗热水澡休息。"]
+      ],
+      stay: "住贵阳（1 晚）",
+      tip: "今天纯赶路，别再加景点；贵阳 0℃ 左右，下车前把羽绒服穿好。"
+    },
+    {
+      d: "D2", date: "12/22", wd: "周二", title: "贵阳 → 重庆 · 洪崖洞夜景", route: "贵阳 → 重庆",
+      drive: "约 380 km · 4.5 小时", wx: "贵阳 阴 8/2℃ → 重庆 阴 10/8℃",
+      items: [
+        ["08:30", "出发（兰海高速，经遵义 / 綦江）。"],
+        ["11:00", "服务区休息 15 分钟。"],
+        ["13:30", "到重庆，入住解放碑 / 观音桥一带，午餐。"],
+        ["15:30", "李子坝轻轨穿楼（0.5 小时）→ 解放碑 / 八一好吃街。"],
+        ["17:30", "火锅晚餐（16:30 先取号，点鸳鸯锅）。"],
+        ["19:00", "洪崖洞夜景（1–1.5 小时），21:00 回酒店。"]
+      ],
+      stay: "住重庆（2 晚）",
+      tip: "洪崖洞人山人海，牵好妈妈和外公；1 楼与 11 楼都是马路，别走错出口。"
+    },
+    {
+      d: "D3", date: "12/23", wd: "周三", title: "重庆全天 · 古镇与博物馆", route: "重庆市区（地铁 + 打车）",
+      drive: "市区约 30 km · 1 小时", wx: "重庆 阴 11/9℃",
+      items: [
+        ["08:30", "磁器口古镇（2.5 小时，陈麻花、古镇小吃）。"],
+        ["11:30", "古镇午餐或回市区江湖菜。"],
+        ["13:30", "重庆中国三峡博物馆（2 小时，提前预约，周一闭馆）。"],
+        ["16:00", "山城步道 / 中山四路（1.5 小时，视体力）。"],
+        ["18:00", "晚餐小面 / 酸辣粉，早点回酒店。"]
+      ],
+      stay: "住重庆（同 D2）",
+      tip: "今天步行多，给外公带登山杖；三峡博物馆周三正常开，室内暖和。"
+    },
+    {
+      d: "D4", date: "12/24", wd: "周四", title: "重庆 → 遵义 · 遵义会议会址", route: "重庆 → 遵义",
+      drive: "约 240 km · 3 小时", wx: "重庆 小雨 11/10℃ → 遵义 阴 6/4℃",
+      items: [
+        ["08:30", "冒小雨出发（兰海高速）。"],
+        ["11:30", "到遵义，入住老城，捞沙巷午餐（羊肉粉 / 豆花面）。"],
+        ["13:30", "遵义会议会址（1.5–2 小时，提前预约）。"],
+        ["16:00", "老城 / 湘江河畔散步 1 小时。"],
+        ["18:00", "晚餐，早休息。"]
+      ],
+      stay: "住遵义（1 晚）",
+      tip: "重庆小雨，早点出发；遵义比重庆低 5℃ 左右，加衣服。"
+    },
+    {
+      d: "D5", date: "12/25", wd: "周五", title: "遵义 → 西江千户苗寨", route: "遵义 → 西江",
+      drive: "约 290 km · 4 小时", wx: "遵义 阴 6/2℃ → 西江 阴 7/3℃",
+      items: [
+        ["07:30", "早餐后出发（经贵阳 / 凯里）。"],
+        ["10:30", "服务区休息 15 分钟。"],
+        ["12:00", "到西江，午餐后入住（选观光车站附近）。"],
+        ["14:00", "苗族博物馆 + 嘎歌古巷 + 观景台。"],
+        ["18:00", "观景台夜景 / 长桌宴，20:30 回客栈。"]
+      ],
+      stay: "住西江寨内（1 晚）",
+      tip: "4 小时车程 + 湿冷，是全程第二累的一天；西江 1–7℃，羽绒服、帽子手套都带上。"
+    },
+    {
+      d: "D6", date: "12/26", wd: "周六", title: "西江晨景 → 荔波 · 小七孔精华", route: "西江 → 荔波",
+      drive: "约 170 km · 2.5 小时", wx: "西江 少云 9/1℃ → 荔波 阴 15/4℃",
+      items: [
+        ["08:30", "寨内晨景 1 小时，9:30 退房出发。"],
+        ["12:00", "到荔波，午餐。"],
+        ["13:30", "小七孔精华快游（东门进出，卧龙潭 / 翠谷 / 水上森林 / 古桥，坐观光车，约 4 小时）。"],
+        ["18:30", "荔波古镇晚餐，入住。"]
+      ],
+      stay: "住荔波（1 晚）",
+      tip: "小七孔只给 4 小时是“精华快游”；想深度玩就 D7 上午进，但返程会到 17:30–18:00。"
+    },
+    {
+      d: "D7", date: "12/27", wd: "周日", title: "大七孔 / 古镇 → 南宁", route: "荔波 → 南宁",
+      drive: "约 410 km · 5–5.5 小时", wx: "荔波 阴转多云 13/6℃ → 南宁 多云转晴 17/7℃",
+      items: [
+        ["08:00", "大七孔（1.5 小时）或睡到自然醒逛古镇。"],
+        ["10:00", "出发回南宁（G75 兰海高速）。"],
+        ["12:30", "服务区午餐 30 分钟。"],
+        ["15:30–16:00", "到南宁，结束行程。"]
+      ],
+      stay: "回南宁",
+      tip: "周日返程 5 小时，别再加景点；如果 D6 没玩够小七孔，可 D7 8:00 进园 3 小时、12:00 出发，17:30 到。"
+    }
+  ],
+  alternatives: [
+    "只有 6.5 天又想去重庆：砍掉西江或荔波其中一个，改为“重庆 2 晚 + 贵阳 1 晚”，车程少 300–400 km。",
+    "若 12/25 西江预报雨夹雪：西江改为室内博物馆 + 长桌宴，或遵义→贵阳（2.5 小时）休整，D6 去荔波。",
+    "带长辈不建议把重庆放第一站（D1 已开 7 小时）；可 D1 到贵阳后休整半天，D2 少玩半天重庆。"
+  ]
+});
+
+/* ============ 线路数据 C / D ============ */
+PLANS.push({
+  id: "C",
+  badge: "综合首选 · 天气最稳",
+  short: "滇东南环线",
+  title: "滇东南环线 · 温泉古城",
+  theme: "普者黑山水 · 弥勒温泉 · 建水古城小火车 · 昆明红嘴鸥",
+  summary: "经百色进云南，先玩普者黑，再一路温泉、古城、小火车到昆明看红嘴鸥，最后经百色回南宁。前半周滇东南干爽温和（15–21℃），长辈体感最舒服，美食也完全不辣。",
+  oneLiner: "综合天气、温度、车程、长辈舒适度，六条线里最推荐它；唯一要接受 D6 从昆明到百色开 6.5 小时。",
+  fits: "怕冷怕雨、喜欢慢节奏山水古城、能接受一天较长驾驶的家庭",
+  color: "#b8662a",
+  km: "约 1,990 km",
+  drive: "约 23 小时",
+  perDay: "日均 3.3 h",
+  intensity: "★★★☆☆",
+  intensityNote: "适中，D6 较长",
+  weatherScore: 9,
+  wxText: "干爽温和，仅 25 日局地小雨",
+  budget: "约 ¥1.1–1.4 万",
+  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票观光车 / 游船 / 小火车，不含购物",
+  tags: ["滇东南", "温泉", "古城", "红嘴鸥", "小火车", "百色进出"],
+  wxStrategy: "本周滇东南天气最给力：12/21–24 多云到晴、15–21℃，普者黑和弥勒正好排在 22–24 日；12/25 建水 20℃、昆明 13℃，12/26 昆明 18℃；仅 12/25 弥勒 / 丘北有局地小雨，不影响行程。要咬牙的是 D6 昆明→百色约 6.5 小时，建议 7:30 前出发、两人轮换；不想开这么久可改住兴义（见备选）。",
+  map: {
+    nodes: [
+      { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
+      { id: "baise", label: "百色", num: "1", dates: ["12/21", "12/26"], lx: 0, ly: -22 },
+      { id: "puzhehei", label: "普者黑", num: "2", dates: ["12/22", "12/23"], lx: 0, ly: 31 },
+      { id: "mile", label: "弥勒", num: "3", dates: ["12/23", "12/24"], lx: 0, ly: 31 },
+      { id: "jianshui", label: "建水", num: "4", dates: ["12/24", "12/25"], lx: 0, ly: 31 },
+      { id: "kunming", label: "昆明", num: "5", dates: ["12/25", "12/26"], lx: 0, ly: -22 }
+    ],
+    legs: [
+      { a: "nanning", b: "baise", label: "≈2.5h · 230km", ldx: 26, ldy: -26 },
+      { a: "baise", b: "puzhehei", label: "≈4–4.5h · 370km", ldx: 6, ldy: -18 },
+      { a: "puzhehei", b: "mile", label: "≈2h · 130km", ldx: 18, ldy: -22 },
+      { a: "mile", b: "jianshui", label: "≈2h · 140km", ldx: -56, ldy: 12 },
+      { a: "jianshui", b: "kunming", label: "≈3h · 210km", ldx: 52, ldy: -34 },
+      { a: "kunming", b: "baise", label: "≈6.5h · 570km", ldx: 2, ldy: -24 },
+      { a: "baise", b: "nanning", label: "≈2.5h · 230km", ldx: 26, ldy: 26 }
+    ],
+    regions: [
+      { n: "云南", lon: 103.28, lat: 24.78 },
+      { n: "广西", lon: 107.95, lat: 23.05 },
+      { n: "贵州", lon: 105.45, lat: 24.72 }
+    ]
+  },
+  days: [
+    {
+      d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，傍晚到百色", route: "南宁 → 百色",
+      drive: "约 230 km · 2.5 小时", wx: "南宁 多云转晴 13/7℃ → 百色 晴转多云 15/6℃",
+      items: [
+        ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
+        ["13:00", "出发（G80 广昆高速），路好开。"],
+        ["15:30", "到百色入住解放街附近。"],
+        ["16:00", "解放街 / 粤东会馆（1 小时，周一纪念园闭馆，不进园）。"],
+        ["17:30", "右江边散步；18:30 百色烧烤晚餐。"]
+      ],
+      stay: "住百色（1 晚）",
+      tip: "今天最轻松；纪念园周一闭馆，放到 D7 周日上午。百色比南宁暖 2–3℃。"
+    },
+    {
+      d: "D2", date: "12/22", wd: "周二", title: "百色 → 普者黑 · 仙人洞村与日落", route: "百色 → 普者黑",
+      drive: "约 370 km · 4–4.5 小时", wx: "百色 晴 18/6℃ → 丘北 多云 17/5℃",
+      items: [
+        ["08:00", "出发（G80 广昆高速 → 富宁 / 广南方向）。"],
+        ["10:00", "富宁或广南服务区休息 15 分钟。"],
+        ["12:30", "到普者黑，民宿午餐、入住。"],
+        ["14:00", "仙人洞村 / 普者黑村慢逛（1.5–2 小时）。"],
+        ["17:00", "青龙山看日落（外公体力好再上，否则湖边等）。"],
+        ["18:30", "农家乐荷花宴 / 湖鱼晚餐。"]
+      ],
+      stay: "住普者黑景区民宿（1 晚）",
+      tip: "今天路况好，风景从广西喀斯特渐变云南高原；普者黑早晚 5℃、湖边风大，带厚外套。"
+    },
+    {
+      d: "D3", date: "12/23", wd: "周三", title: "普者黑乘船 → 弥勒 · 东风韵与温泉", route: "普者黑 → 弥勒",
+      drive: "约 130 km · 2 小时", wx: "普者黑 多云 17/6℃ → 弥勒 多云 16/7℃",
+      items: [
+        ["08:30", "普者黑景区乘船（柳叶舟，2 小时，冬季不打水仗纯看山水）。"],
+        ["11:00", "回民宿退房，11:30 出发去弥勒。"],
+        ["13:30", "到弥勒，午餐卤鸡米线，入住温泉酒店。"],
+        ["14:30", "东风韵艺术小镇（2.5 小时，红砖建筑 / 万花筒）。"],
+        ["17:30", "湖泉半山温泉（1.5–2 小时，分段泡、及时补水）。"],
+        ["19:30", "晚餐彝族菜（羊汤锅 / 苦荞粑）。"]
+      ],
+      stay: "住弥勒温泉酒店（1 晚）",
+      tip: "泡温泉每次 15–20 分钟就上来休息；外公血压 / 心脏控制不好就不泡，改足浴。船上风大，帽子要有系绳。"
+    },
+    {
+      d: "D4", date: "12/24", wd: "周四", title: "弥勒 → 建水 · 古城小火车", route: "弥勒 → 建水",
+      drive: "约 140 km · 2 小时", wx: "弥勒 多云 20/7℃ → 建水 多云 21/9℃",
+      items: [
+        ["08:30", "出发（高速 + 省道，约 2 小时）。"],
+        ["10:30", "到建水，先到古城酒店放行李。"],
+        ["11:00", "临安饭店午餐（汽锅鸡 / 草芽米线）。"],
+        ["13:00", "建水小火车（4 小时：临安站 → 双龙桥 → 乡会桥 → 团山民居）。"],
+        ["17:30", "回古城，逛朝阳楼、临安路。"],
+        ["18:30", "建水烧烤 / 西门豆腐晚餐。"]
+      ],
+      stay: "住建水古城（1 晚）",
+      tip: "小火车班次固定、务必提前 1–2 天订票；团山民居有台阶，慢走。建水 21℃，是全程最暖的一天。"
+    },
+    {
+      d: "D5", date: "12/25", wd: "周五", title: "建水古城 → 昆明 · 翠湖红嘴鸥", route: "建水 → 昆明",
+      drive: "约 210 km · 3 小时", wx: "建水 多云 20/7℃ → 昆明 阴转多云 13/5℃",
+      items: [
+        ["08:00", "朱家花园（1.5 小时）或建水文庙，二选一。"],
+        ["09:45", "退房，10:30 出发去昆明。"],
+        ["13:30", "到昆明，午餐过桥米线。"],
+        ["14:30", "翠湖公园看红嘴鸥（1.5 小时，可买鸥粮）。"],
+        ["16:30", "云南大学 / 文林街或南强街慢逛。"],
+        ["18:30", "福照楼汽锅鸡晚餐。"]
+      ],
+      stay: "住昆明市中心（1 晚）",
+      tip: "昆明海拔约 1,890 m，一般无高反，但走路别急；翠湖喂鸥别追鸟，抓稳帽子。"
+    },
+    {
+      d: "D6", date: "12/26", wd: "周六", title: "昆明 → 百色（全程最长驾驶日）", route: "昆明 → 百色",
+      drive: "约 570 km · 6.5 小时", wx: "昆明 阴转多云 18/6℃ → 百色 阴 16/8℃",
+      items: [
+        ["07:30", "早餐、退房；8:00–9:15 海埂大坝看红嘴鸥（视体力）。"],
+        ["09:30", "出发上 G78 汕昆高速（经石林 / 陆良 / 罗平 / 兴义）。"],
+        ["12:30", "服务区午餐 30 分钟。"],
+        ["15:00", "服务区休息 15 分钟，换人开。"],
+        ["16:30–17:00", "到百色，入住解放街附近；18:00 百色烧烤晚餐。"]
+      ],
+      stay: "住百色（1 晚）",
+      tip: "今天两人轮换开、每 2 小时必进服务区；若不想开 6.5 小时，见备选“兴义拆段”。"
+    },
+    {
+      d: "D7", date: "12/27", wd: "周日", title: "百色纪念园 → 南宁", route: "百色 → 南宁",
+      drive: "约 230 km · 2.5 小时", wx: "百色 阴 17/9℃ → 南宁 多云转晴 17/7℃",
+      items: [
+        ["08:00", "早餐（卷筒粉）。"],
+        ["09:00", "百色起义纪念园（周日开放，1.5 小时）或解放街 40 分钟。"],
+        ["10:45", "出发回南宁（G80 广昆高速）。"],
+        ["12:45–13:15", "到南宁，午餐后休整。"]
+      ],
+      stay: "回南宁",
+      tip: "纪念园需预约、周一闭馆；想 12:00 前到南宁，就只逛解放街 40 分钟、9:30 出发。"
+    }
+  ],
+  alternatives: [
+    "兴义拆段（怕 D6 太累）：D6 昆明→石林（1.5 小时，玩 2.5 小时）→兴义（约 3 小时）住兴义，D7 兴义→南宁（约 5.5–6 小时）；多玩石林 / 万峰林，但 D7 仍要 8:30 前出发。",
+    "不去昆明：D5 建水玩到中午，下午往弥勒 / 兴义方向拆段，D6 回百色，车程更均匀，但少了红嘴鸥和翠湖。",
+    "若 12/26 预报昆明有雨：D6 跳过海埂大坝，8:00 直接出发，16:00 前到百色更从容。"
+  ]
+});
+
+PLANS.push({
+  id: "D",
+  badge: "最轻松 · 吃得最好",
+  short: "粤西广州线",
+  title: "粤西→广州 · 岭南美食环线",
+  theme: "梧州骑楼 · 肇庆七星岩 · 广州早茶 · 开平碉楼 · 海陵岛",
+  summary: "六条线里车程最短、天气最干爽、吃住最成熟的一条：一路骑楼、早茶、碉楼、海岛，日均只开 2–3 小时，长辈最不累。适合“不想赶景点、想舒舒服服吃一周”的一家人。",
+  oneLiner: "想最省心、天气最稳、吃得好，选它；广州 / 肇庆几乎全程无雨，仅海陵岛风大不能下海。",
+  fits: "不想长时间坐车、爱吃会吃、想兼顾城市与海边的家庭",
+  color: "#23678a",
+  km: "约 1,500 km",
+  drive: "约 16 小时",
+  perDay: "日均 2.3 h",
+  intensity: "★★☆☆☆",
+  intensityNote: "轻松",
+  weatherScore: 8.5,
+  wxText: "广东干爽，沿海风大",
+  budget: "约 ¥1.0–1.3 万",
+  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票，不含购物与海鲜大餐加菜",
+  tags: ["早茶", "骑楼", "碉楼", "海岛", "车程最短", "美食"],
+  wxStrategy: "广州、肇庆 12/21–27 基本无雨，13–20℃，是六条线里天气最稳的；梧州 12/22–25 有雨，但骑楼连廊正好遮雨；海陵岛有 60% 概率晴、东北风 4–5 级，不能下海但看海 / 博物馆没问题。整体只带轻薄羽绒 + 防风外套，长辈最舒服。",
+  map: {
+    nodes: [
+      { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
+      { id: "wuzhou", label: "梧州", num: "1", dates: ["12/21", "12/22"], lx: 0, ly: -22 },
+      { id: "zhaoqing", label: "肇庆", num: "2", dates: ["12/22", "12/23"], lx: -4, ly: -22 },
+      { id: "guangzhou", label: "广州", num: "3", dates: ["12/23", "12/24", "12/25"], ox: 16, oy: -14, lx: 0, ly: -24 },
+      { id: "foshan", label: "佛山", num: "4", dates: ["12/25"], ox: -12, oy: 14, lx: -48, ly: 4 },
+      { id: "kaiping", label: "开平", num: "5", dates: ["12/25", "12/26"], lx: 0, ly: 31 },
+      { id: "hailingdao", label: "海陵岛", num: "6", dates: ["12/26", "12/27"], lx: 0, ly: 31 }
+    ],
+    legs: [
+      { a: "nanning", b: "wuzhou", label: "≈3.5–4h · 330km", ldx: 0, ldy: -22 },
+      { a: "wuzhou", b: "zhaoqing", label: "≈2h · 190km", ldx: 0, ldy: -22 },
+      { a: "zhaoqing", b: "guangzhou", label: "≈1.5h · 100km", ldx: -12, ldy: -32 },
+      { a: "guangzhou", b: "foshan", label: "≈0.7h · 30km", ldx: 16, ldy: 50 },
+      { a: "foshan", b: "kaiping", label: "≈1.5–2h · 130km", ldx: 44, ldy: 14 },
+      { a: "kaiping", b: "hailingdao", label: "≈2h · 150km", ldx: -14, ldy: -22 },
+      { a: "hailingdao", b: "nanning", label: "≈5h · 480km", ldx: 0, ldy: 26 }
+    ],
+    regions: [
+      { n: "广西", lon: 109.45, lat: 23.45 },
+      { n: "广东", lon: 112.15, lat: 23.38 }
+    ]
+  },
+  days: [
+    {
+      d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿梧州", route: "南宁 → 梧州",
+      drive: "约 330 km · 3.5–4 小时", wx: "南宁 多云转晴 13/7℃ → 梧州 多云 14/4℃",
+      items: [
+        ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
+        ["13:00", "出发（G80 广昆高速 → 梧州方向）。"],
+        ["15:00", "服务区休息 15 分钟。"],
+        ["17:00", "到梧州，入住骑楼城附近。"],
+        ["17:30", "骑楼城（1.5 小时，连廊遮雨）。"],
+        ["19:00", "纸包鸡晚餐 + 双钱龟苓膏。"]
+      ],
+      stay: "住梧州骑楼城附近（1 晚）",
+      tip: "今天轻松，梧州比南宁低 3–4℃；骑楼城连廊多，小雨也能逛吃。"
+    },
+    {
+      d: "D2", date: "12/22", wd: "周二", title: "梧州早茶 → 肇庆七星岩", route: "梧州 → 肇庆",
+      drive: "约 190 km · 2 小时", wx: "梧州 多云转小雨 16/6℃ → 肇庆 多云 15/8℃",
+      items: [
+        ["07:30", "冰泉豆浆馆早餐（白云山脚，滴珠豆浆 + 油条）。"],
+        ["08:30", "骑楼城补拍 / 梧州博物馆（1 小时，可选）。"],
+        ["09:30", "出发去肇庆（约 2 小时）。"],
+        ["11:30", "到肇庆，午餐裹蒸粽 + 西江河鲜。"],
+        ["13:00", "七星岩（观光车 + 平路步行，4 小时）。"],
+        ["17:30", "入住牌坊广场附近；18:30 岩前村湖边晚餐。"]
+      ],
+      stay: "住肇庆（1 晚）",
+      tip: "七星岩坐观光车 + 走平路即可；梧州上午可能小雨，室外改室内。"
+    },
+    {
+      d: "D3", date: "12/23", wd: "周三", title: "肇庆城墙 → 广州 · 陈家祠与珠江夜游", route: "肇庆 → 广州",
+      drive: "约 100 km · 1.5 小时", wx: "肇庆 多云 18/13℃ → 广州 多云 20/13℃",
+      items: [
+        ["08:30", "宋城墙 / 阅江楼（1 小时）。"],
+        ["10:30", "退房出发去广州。"],
+        ["12:00", "到广州，酒店放车、午餐 / 入住。"],
+        ["13:30", "陈家祠（1.5 小时）。"],
+        ["15:30", "沙面岛（1.5 小时）。"],
+        ["17:30", "黄沙水产市场 / 上下九晚餐。"],
+        ["19:00", "珠江夜游（1.5 小时，天字码头）。"]
+      ],
+      stay: "住广州（2 晚）",
+      tip: "车停酒店不动，市区地铁 + 打车；珠江夜游提前 1 天订票，选有顶舱位。"
+    },
+    {
+      d: "D4", date: "12/24", wd: "周四", title: "广州全天 · 早茶与西关老城", route: "广州市区（地铁 + 打车）",
+      drive: "市区约 20 km · 地铁", wx: "广州 多云 20/13℃",
+      items: [
+        ["08:30", "早茶（点都德 / 陶陶居，9:00 前取号）。"],
+        ["10:30", "南越王博物院（2 小时，室内）。"],
+        ["12:30", "北京路午餐 / 逛街。"],
+        ["14:30", "永庆坊 + 粤剧艺术博物馆（2 小时）。"],
+        ["17:00", "上下九 / 陈添记鱼皮；18:30 南信双皮奶。"]
+      ],
+      stay: "住广州（同 D3）",
+      tip: "今天步行约 8,000–10,000 步，穿最舒服的鞋；每逛 1.5 小时找茶楼 / 咖啡馆坐 20 分钟。"
+    },
+    {
+      d: "D5", date: "12/25", wd: "周五", title: "广州 → 佛山祖庙 → 开平碉楼", route: "广州 → 佛山 → 开平",
+      drive: "约 160 km · 2.5 小时（分段）", wx: "广州 多云 17/8℃ → 开平 多云 17/10℃",
+      items: [
+        ["08:30", "出发去佛山祖庙（约 40 分钟）。"],
+        ["09:00", "祖庙（2 小时，10:00 醒狮表演，以景区为准）。"],
+        ["11:00", "南风古灶（1 小时）或岭南天地。"],
+        ["12:00", "岭南天地午餐（应记面家 / 民信老铺）。"],
+        ["13:30", "出发去开平（约 1.5–2 小时）。"],
+        ["15:30", "自力村碉楼群（2 小时，日落前光线好）。"],
+        ["18:00", "入住塘口 / 赤坎；19:00 黄鳝饭晚餐。"]
+      ],
+      stay: "住开平塘口 / 赤坎（1 晚）",
+      tip: "祖庙醒狮是外公会喜欢的点，10:00 场次提前 15 分钟占前排；碉楼内楼梯陡，上楼让年轻人来。"
+    },
+    {
+      d: "D6", date: "12/26", wd: "周六", title: "开平 → 海陵岛 · 南海 I 号与银滩", route: "开平 → 海陵岛",
+      drive: "约 150 km · 2 小时", wx: "开平 晴 17/7℃ → 海陵岛 晴 16/14℃（风 5 级）",
+      items: [
+        ["08:30", "立园（1.5 小时）或赤坎华侨古镇（2 小时）。"],
+        ["10:30", "出发去海陵岛。"],
+        ["12:30", "到闸坡，海鲜午餐（先问价）。"],
+        ["14:00", "南海 I 号博物馆（1.5–2 小时，室内）。"],
+        ["16:00", "十里银滩看海（风大不下水）。"],
+        ["17:30", "马尾岛看日落（视体力）。"],
+        ["18:30", "闸坡渔港海鲜 / 鹅乸饭。"]
+      ],
+      stay: "住海陵岛闸坡 / 保利银滩（1 晚）",
+      tip: "岛上风 4–5 级，帽子要系绳、外套防风；海鲜先问清单价再称重，确认死活。"
+    },
+    {
+      d: "D7", date: "12/27", wd: "周日", title: "海陵岛 → 南宁", route: "海陵岛 → 南宁",
+      drive: "约 480 km · 5 小时", wx: "海陵岛 晴 16/13℃（风 5 级）→ 南宁 多云转晴 17/7℃",
+      items: [
+        ["08:30", "早餐后退房，9:00 出发（经茂名 / 玉林）。"],
+        ["11:00", "服务区休息 15 分钟。"],
+        ["12:30", "服务区午餐 30 分钟。"],
+        ["14:30–15:00", "到南宁，结束行程。"]
+      ],
+      stay: "回南宁",
+      tip: "今天 5 小时高速，两人轮换；周日 16:00 后进南宁会堵，尽量 15:00 前到。"
+    }
+  ],
+  alternatives: [
+    "想多玩一天广州：D5 不去开平，广州→佛山当天往返，D6 广州→海陵岛（约 3 小时），D7 回南宁；少看碉楼。",
+    "若海陵岛 12/26 预报转雨 / 大风：改去开平赤坎古镇 + 立园，D6 住开平，D7 开平→南宁（约 5 小时）。",
+    "若 12/22 梧州小雨不想逛：直接梧州→肇庆，把七星岩放 D2 下午，时间更宽。"
+  ]
+});
+
+/* ============ 线路数据 E / F ============ */
+PLANS.push({
+  id: "E",
+  badge: "烟雨之选 · 山水情怀",
+  short: "桂北漓江线",
+  title: "桂北漓江 · 黄姚古城线",
+  theme: "柳州螺蛳粉 · 桂林漓江 · 阳朔遇龙河 · 黄姚古镇 · 梧州",
+  summary: "一路向东北：柳州嗦粉、桂林看山、坐漓江游船到阳朔，再转黄姚古镇、梧州骑楼回南宁。路线轻松，但 12/22–24 桂北持续小雨，是“烟雨漓江”的味道，也是六条线里雨最多的一条。",
+  oneLiner: "不介意雨天、想看烟雨漓江和古镇，选它；后半周 12/25 起转干，黄姚和梧州天气反而很好。",
+  fits: "喜欢桂林山水、能接受 2–3 天小雨与 4–11℃ 湿冷的家庭",
+  color: "#55688f",
+  km: "约 1,200 km",
+  drive: "约 15 小时",
+  perDay: "日均 2.1 h",
+  intensity: "★★☆☆☆",
+  intensityNote: "轻松",
+  weatherScore: 5,
+  wxText: "23–25 日多雨，烟雨漓江",
+  budget: "约 ¥0.9–1.2 万",
+  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、游船 / 门票 / 观光车，不含购物",
+  tags: ["漓江", "烟雨", "古镇", "米粉", "车程短"],
+  wxStrategy: "12/22 下午起桂林、阳朔转小雨，23–24 日持续；25 日阳朔转多云、黄姚转晴，26–27 日桂东放晴。所以把“雨中也有味道”的漓江游船、十里画廊包车、银子岩溶洞排在前半段，把古镇、梧州和返程留给后半周的好天气。若讨厌雨天，这条不如 C / D。",
+  map: {
+    nodes: [
+      { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
+      { id: "liuzhou", label: "柳州", num: "1", dates: ["12/21", "12/22"], lx: -32, ly: 6 },
+      { id: "guilin", label: "桂林", num: "2", dates: ["12/22", "12/23"], lx: 34, ly: 4 },
+      { id: "yangshuo", label: "阳朔", num: "3", dates: ["12/23", "12/24"], lx: 34, ly: 8 },
+      { id: "huangyao", label: "黄姚古镇", num: "4", dates: ["12/25", "12/26"], lx: 40, ly: 8 },
+      { id: "wuzhou", label: "梧州", num: "5", dates: ["12/26", "12/27"], lx: 34, ly: 8 }
+    ],
+    legs: [
+      { a: "nanning", b: "liuzhou", label: "≈2.5h · 220km", ldx: 50, ldy: -6 },
+      { a: "liuzhou", b: "guilin", label: "≈2h · 160km", ldx: 0, ldy: -20 },
+      { a: "guilin", b: "yangshuo", label: "≈1.5h · 65km", ldx: 58, ldy: 2 },
+      { a: "yangshuo", b: "huangyao", label: "≈2.5–3h · 210km", ldx: -62, ldy: 8 },
+      { a: "huangyao", b: "wuzhou", label: "≈2h · 170km", ldx: 0, ldy: -22 },
+      { a: "wuzhou", b: "nanning", label: "≈3.5–4h · 330km", ldx: 0, ldy: 24 }
+    ],
+    regions: [
+      { n: "广西", lon: 109.05, lat: 23.2 },
+      { n: "广东", lon: 111.98, lat: 23.45 }
+    ]
+  },
+  days: [
+    {
+      d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿柳州", route: "南宁 → 柳州",
+      drive: "约 220 km · 2.5 小时", wx: "南宁 多云转晴 13/7℃ → 柳州 晴 14/3℃",
+      items: [
+        ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
+        ["13:00", "出发（G72 泉南高速）。"],
+        ["15:30", "到柳州，入住五星步行街附近。"],
+        ["16:00", "柳侯公园（1 小时）。"],
+        ["17:30", "窑埠古镇 + 柳江夜景（1.5 小时）。"],
+        ["18:30", "螺蛳粉晚餐（可点三鲜 / 微辣）。"]
+      ],
+      stay: "住柳州（1 晚）",
+      tip: "柳州 3–14℃，晚上江边冷；螺蛳粉酸笋味重，第一次先点微辣、给长辈点三鲜。"
+    },
+    {
+      d: "D2", date: "12/22", wd: "周二", title: "柳州 → 桂林 · 象鼻山与两江四湖", route: "柳州 → 桂林",
+      drive: "约 160 km · 2 小时", wx: "柳州 多云转小雨 15/5℃ → 桂林 阴转小雨 12/4℃",
+      items: [
+        ["08:30", "柳州博物馆（1.5 小时，周二开放、室内避雨）。"],
+        ["10:30", "出发去桂林。"],
+        ["12:30", "到桂林，午餐桂林米粉。"],
+        ["14:00", "象鼻山（1 小时，带伞）。"],
+        ["15:30", "东西巷 / 正阳步行街（1.5 小时 → 找地方喝热饮歇脚）。"],
+        ["17:30", "两江四湖夜游（1.5 小时，船内有顶）。"],
+        ["19:30", "晚餐，回酒店。"]
+      ],
+      stay: "住桂林市中心（1 晚）",
+      tip: "今天开始转雨，象鼻山带伞；两江四湖夜游提前订票，雨天照常发船。"
+    },
+    {
+      d: "D3", date: "12/23", wd: "周三", title: "桂林 → 阳朔 · 漓江三星游船", route: "桂林竹江码头 → 阳朔",
+      drive: "约 65 km · 船程 4 小时", wx: "桂林 小雨 13/8℃ → 阳朔 小雨 13/8℃",
+      items: [
+        ["07:30", "早餐、退房；8:00 到竹江码头（行李装车，车停码头停车场）。"],
+        ["09:00", "三星游船开船（全程约 4 小时，看九马画山、黄布倒影、20 元背景）。"],
+        ["13:00", "到阳朔码头，13:30 午餐啤酒鱼。"],
+        ["15:00", "入住西街外围（选离主街远一点的房）。"],
+        ["16:00", "西街慢逛 / 咖啡馆躲雨。"],
+        ["18:30", "晚餐，早休息。"]
+      ],
+      stay: "住阳朔（2 晚）",
+      tip: "游船全程有座，雨天甲板冷、待在舱内看烟雨漓江；码头停车费约 30 元/天，提前问清。"
+    },
+    {
+      d: "D4", date: "12/24", wd: "周四", title: "阳朔全天 · 遇龙河与银子岩", route: "阳朔（包车约 40 km）",
+      drive: "包车约 40 km · 半天", wx: "阳朔 小雨 11/7℃",
+      items: [
+        ["08:30", "包车游十里画廊（1.5 小时，车上看 + 少量下车拍照）。"],
+        ["10:30", "遇龙河畔（不入筏；富里桥 / 旧县段步行 1 小时）。"],
+        ["12:00", "农家乐午餐（田螺酿 / 芋扣肉）。"],
+        ["13:30", "银子岩（2 小时，溶洞约 18℃、暖和）。"],
+        ["16:30", "回酒店休息、换干爽衣服。"],
+        ["18:00", "西街晚餐 / 桂花酿。"]
+      ],
+      stay: "住阳朔（同 D3）",
+      tip: "遇龙河竹筏景区通常规定 70 岁以上不能坐，外公改包车；银子岩台阶多，走慢点。今天 7℃ 小雨，羽绒服别收。"
+    },
+    {
+      d: "D5", date: "12/25", wd: "周五", title: "阳朔 → 黄姚古镇", route: "阳朔 → 黄姚",
+      drive: "约 210 km · 2.5–3 小时", wx: "阳朔 多云 13/4℃ → 黄姚 少云转晴 10/7℃",
+      items: [
+        ["08:30", "出发（经恭城 / 钟山）。"],
+        ["11:30", "到黄姚，先午餐豆豉鸡。"],
+        ["13:00", "黄姚古镇（带龙桥 / 仙人古井 / 石板街，3 小时）。"],
+        ["17:00", "入住古镇内或入口旁客栈。"],
+        ["17:30", "古镇傍晚 + 夜景（带手电）。"],
+        ["18:30", "农家乐晚餐。"]
+      ],
+      stay: "住黄姚古镇（1 晚）",
+      tip: "今天阳朔转多云、黄姚转晴，是拍古镇的好天气；石板路雨后仍滑，穿防滑鞋。"
+    },
+    {
+      d: "D6", date: "12/26", wd: "周六", title: "黄姚晨景 → 梧州骑楼城", route: "黄姚 → 梧州",
+      drive: "约 170 km · 2 小时", wx: "黄姚 晴 13/5℃ → 梧州 多云 15/5℃",
+      items: [
+        ["08:30", "晨逛黄姚 1 小时，9:30 退房。"],
+        ["10:00", "出发去梧州。"],
+        ["12:00", "到梧州，纸包鸡午餐。"],
+        ["13:30", "骑楼城（1.5 小时）+ 双钱龟苓膏。"],
+        ["15:30", "珠山 / 梧州博物馆（1 小时）。"],
+        ["17:00", "入住；18:30 西江边晚餐。"]
+      ],
+      stay: "住梧州（1 晚）",
+      tip: "黄姚→梧州约 2 小时，路况好；骑楼城连廊可遮阳，下午逛很舒服。"
+    },
+    {
+      d: "D7", date: "12/27", wd: "周日", title: "梧州 → 南宁", route: "梧州 → 南宁",
+      drive: "约 330 km · 3.5–4 小时", wx: "梧州 多云 17/6℃ → 南宁 多云转晴 17/7℃",
+      items: [
+        ["08:00", "冰泉豆浆馆早餐（滴珠豆浆 + 油条）。"],
+        ["09:00", "出发回南宁。"],
+        ["11:00", "服务区休息 15 分钟。"],
+        ["12:30–13:00", "到南宁，结束行程。"]
+      ],
+      stay: "回南宁",
+      tip: "返程短，周日下午还能在家休息；如果意犹未尽，可在贵港 / 横州服务区歇脚，不建议再加景点。"
+    }
+  ],
+  alternatives: [
+    "若怕雨：直接砍掉桂林、阳朔，只走“柳州→黄姚→梧州→南宁”，少 2 天雨程、少 300 km，但少了漓江。",
+    "若 12/23 漓江游船因大雾停航（极少见）：改包车走兴坪古镇 + 20 元人民币背景 + 银子岩。",
+    "若 12/26 放晴想多玩：黄姚多逛 1 小时，12:30 到梧州即可，下午骑楼城时间更宽。"
+  ]
+});
+
+PLANS.push({
+  id: "F",
+  badge: "慢游保底 · 最省心",
+  short: "桂西边关线",
+  title: "桂西边关 · 明仕浩坤慢游线",
+  theme: "明仕田园 · 德天瀑布 · 靖西鹅泉 · 浩坤湖",
+  summary: "不往远处跑，就在桂西边关慢慢玩：明仕田园、德天瀑布、靖西鹅泉 / 通灵大峡谷、凌云浩坤湖，最后百色回南宁。每天只开 1.5–3 小时，总里程约 1,000 km，是带长辈最省力的“保底方案”。",
+  oneLiner: "不想坐长时间车、想每天睡到自然醒，选它；12/24–25 有小雨，但雨天看浩坤湖云雾正合适。",
+  fits: "想把节奏放到最慢、外公不想久坐车、以后还想再去远方的家庭",
+  color: "#2f7b78",
+  km: "约 1,000 km",
+  drive: "约 12 小时",
+  perDay: "日均 1.7 h",
+  intensity: "★☆☆☆☆",
+  intensityNote: "非常轻松",
+  weatherScore: 6.5,
+  wxText: "21–23 干爽，24–25 有小雨",
+  budget: "约 ¥0.8–1.0 万",
+  budgetNote: "3 人合计，含油费过路费、6 晚住宿 2 间、餐饮、门票 / 竹筏 / 观光车，不含购物",
+  tags: ["边关", "瀑布", "田园", "湖泊", "长辈最省力"],
+  wxStrategy: "车程最短、每天只开 1.5–3 小时，但 12/23 起桂西转阴、24–25 日有小雨：把德天瀑布放 D2（22 日，多云到阴）、通灵大峡谷放 D3（23 日，阴天不晒），D4 转移浩坤湖（3 小时车程，雨天正好看云雾），D5 湖景后去百色。26–27 日转阴无雨，百色老城和返程都舒服。",
+  map: {
+    nodes: [
+      { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
+      { id: "mingshi", label: "明仕田园", num: "1", dates: ["12/21"], ox: 12, oy: -8, lx: 0, ly: 28 },
+      { id: "detian", label: "德天瀑布", num: "2", dates: ["12/22"], ox: -14, oy: 14, lx: -22, ly: 34 },
+      { id: "jingxi", label: "靖西", num: "3", dates: ["12/22", "12/23"], lx: -36, ly: 6 },
+      { id: "haokunhu", label: "浩坤湖", num: "4", dates: ["12/24", "12/25"], lx: 34, ly: 4 },
+      { id: "baise", label: "百色", num: "5", dates: ["12/25", "12/26", "12/27"], lx: 36, ly: 16 }
+    ],
+    legs: [
+      { a: "nanning", b: "mingshi", label: "≈2.5–3h · 210km", ldx: 0, ldy: 24 },
+      { a: "mingshi", b: "detian", label: "≈40min · 30km", ldx: 0, ldy: -38 },
+      { a: "detian", b: "jingxi", label: "≈1.5–2h · 100km", ldx: -52, ldy: -6 },
+      { a: "jingxi", b: "haokunhu", label: "≈2.5–3h · 170km", ldx: -44, ldy: 0 },
+      { a: "haokunhu", b: "baise", label: "≈1.5h · 70km", ldx: -46, ldy: 0 },
+      { a: "baise", b: "nanning", label: "≈2.5h · 230km", ldx: 28, ldy: 26 }
+    ],
+    regions: [
+      { n: "广西", lon: 107.62, lat: 23.5 },
+      { n: "越南", lon: 106.55, lat: 22.48 }
+    ]
+  },
+  days: [
+    {
+      d: "D1", date: "12/21", wd: "周一", title: "上午办事 → 13:00 出发，夜宿明仕田园", route: "南宁 → 明仕田园",
+      drive: "约 210 km · 2.5–3 小时", wx: "南宁 多云转晴 13/7℃ → 大新 多云 14/5℃",
+      items: [
+        ["08:00", "上午在市区办事；10:30 前回家装车（行李、证件、常用药）。"],
+        ["13:00", "出发（G7211 南友高速 → 崇左 → 大新）。"],
+        ["15:30–16:00", "到明仕田园民宿入住。"],
+        ["16:30", "明仕村田园漫步；若赶得上且民宿能约，坐竹筏（1.5 小时）。"],
+        ["18:30", "农家乐土鸡 / 河鱼晚餐。"]
+      ],
+      stay: "住明仕田园旁民宿（1 晚）",
+      tip: "今天最轻松；若 16:00 后才到，竹筏改到 D2 一早或放弃，田园走走也很美。"
+    },
+    {
+      d: "D2", date: "12/22", wd: "周二", title: "德天跨国瀑布 → 靖西旧州", route: "明仕 → 德天 → 靖西",
+      drive: "约 120 km · 2–2.5 小时（分段）", wx: "大新 阴转小雨 14/6℃ → 靖西 晴转多云 15/4℃",
+      items: [
+        ["08:00", "出发去德天（约 40 分钟）。"],
+        ["08:45", "坐观光车上最高观景台，再一路往下到瀑布（2.5–3 小时）。"],
+        ["12:00", "硕龙镇午餐（越南卷粉 / 农家菜）。"],
+        ["13:30", "出发去靖西（约 1.5–2 小时）。"],
+        ["15:30", "到靖西入住；16:30 旧州老街（1.5 小时，绣球街）。"],
+        ["18:00", "靖西米饺 / 家常菜晚餐。"]
+      ],
+      stay: "住靖西市区（1 晚）",
+      tip: "大新与靖西交界预报有差异，今晚看 12/23 预报再定通灵时间；德天水雾大，手机相机防水。"
+    },
+    {
+      d: "D3", date: "12/23", wd: "周三", title: "通灵大峡谷 → 鹅泉", route: "靖西（约 50 km）",
+      drive: "约 50 km · 1 小时", wx: "靖西 阴 13/9℃",
+      items: [
+        ["08:30", "出发去通灵大峡谷（约 40 分钟）。"],
+        ["09:15", "通灵大峡谷（2.5–3 小时，走到瀑布就回，不硬走全程）。"],
+        ["12:30", "午餐。"],
+        ["14:00", "鹅泉（1.5–2 小时，九曲桥 / 日落）。"],
+        ["17:00", "回市区；18:00 晚餐。"]
+      ],
+      stay: "住靖西（同 D2）",
+      tip: "通灵台阶多且湿滑，给外公登山杖；走一半到瀑布观景台就返回，别下到谷底再爬上来。"
+    },
+    {
+      d: "D4", date: "12/24", wd: "周四", title: "靖西 → 浩坤湖 · 湖边慢生活", route: "靖西 → 浩坤湖",
+      drive: "约 170 km · 2.5–3 小时", wx: "靖西 阴转小雨 15/11℃ → 浩坤湖 阴转小雨 16/11℃",
+      items: [
+        ["08:30", "出发（经百色 / 凌云方向）。"],
+        ["11:00", "服务区 / 百色短歇 15 分钟。"],
+        ["12:30", "到浩坤湖，民宿午餐。"],
+        ["14:00", "湖边栈道慢走 1 小时（带伞，雨大就回房）。"],
+        ["16:00", "湖景民宿下午茶 / 发呆看云雾。"],
+        ["18:00", "民宿土菜晚餐。"]
+      ],
+      stay: "住浩坤湖湖景民宿（1 晚）",
+      tip: "今天有小雨，湖面云雾大概率能看到；湖边栈道湿滑，只走平缓段。"
+    },
+    {
+      d: "D5", date: "12/25", wd: "周五", title: "浩坤湖 → 百色 · 红色老城", route: "浩坤湖 → 百色",
+      drive: "约 70 km · 1.5 小时", wx: "浩坤湖 阴转小雨 15/8℃ → 百色 阴转小雨 16/9℃",
+      items: [
+        ["08:30", "环湖 / 观景台（2 小时，雨小才走远）。"],
+        ["11:00", "退房出发去百色。"],
+        ["12:00", "到百色，午餐。"],
+        ["13:30", "百色起义纪念园（周五开放，1.5–2 小时，室内展馆为主）。"],
+        ["16:00", "粤东会馆（1 小时）。"],
+        ["17:30", "解放街；18:30 百色烧烤。"]
+      ],
+      stay: "住百色（1 晚）",
+      tip: "纪念园周一闭馆、周五正常开；今天小雨，室内展馆正好。"
+    },
+    {
+      d: "D6", date: "12/26", wd: "周六", title: "百色慢游 · 澄碧湖与老城", route: "百色市区（约 15 km）",
+      drive: "市区约 15 km", wx: "百色 阴 16/8℃",
+      items: [
+        ["08:30", "卷筒粉早餐。"],
+        ["09:30", "半岛公园 / 右江边散步（1 小时）。"],
+        ["10:30", "百色市博物馆 / 粤东会馆补漏（1 小时）。"],
+        ["12:00", "午饭。"],
+        ["14:00", "澄碧湖（1.5–2 小时）或回酒店休息。"],
+        ["17:30", "解放街晚餐。"]
+      ],
+      stay: "住百色（1 晚）",
+      tip: "今天无雨、安排最轻；若想提前回家，14:00 出发回南宁（16:30 到），D7 在家休整。"
+    },
+    {
+      d: "D7", date: "12/27", wd: "周日", title: "百色 → 南宁", route: "百色 → 南宁",
+      drive: "约 230 km · 2.5 小时", wx: "百色 阴 17/9℃ → 南宁 多云转晴 17/7℃",
+      items: [
+        ["08:30", "早餐。"],
+        ["09:00", "百色起义纪念园补打卡（1.5 小时）或解放街 40 分钟。"],
+        ["10:45", "出发回南宁。"],
+        ["12:45–13:15", "到南宁，结束行程。"]
+      ],
+      stay: "回南宁",
+      tip: "返程只有 2.5 小时，轻轻松松；周日还能在家整理照片、准备周一上班。"
+    }
+  ],
+  alternatives: [
+    "若 12/22 德天预报中雨：把 D2 德天和 D3 通灵对调（D2 先到靖西旧州 / 鹅泉，D3 去德天再回靖西），但要多开 2.5 小时回头路，需早出发。",
+    "若嫌 D4–D5 雨天无聊：D4 直接住百色、D5 去澄碧湖 + 纪念园，D6 再去浩坤湖当天往返（百色→浩坤湖 1.5 小时，早去下午回），多开 3 小时。",
+    "想提前结束：D6 14:00 回南宁，D7 在家休息；或 D5 晚直接回南宁（19:00 到）。"
+  ]
+});
+
+/* ============ 一周天气对比表（2026-12-18 预报，来源：中国天气网 / 中央气象台 / 墨迹天气） ============ */
+const WX_TABLE = {
+  dates: [
+    { d: "12/21", wd: "周一" }, { d: "12/22", wd: "周二" }, { d: "12/23", wd: "周三" },
+    { d: "12/24", wd: "周四" }, { d: "12/25", wd: "周五" }, { d: "12/26", wd: "周六" }, { d: "12/27", wd: "周日" }
+  ],
+  cities: [
+    { name: "南宁", vals: ["多云转晴 13/7℃", "多云转阴 15/10℃", "小雨 12/9℃", "小雨 16/10℃", "多云 14/9℃", "多云转阴 13/8℃", "多云转晴 17/7℃"] },
+    { name: "荔波", vals: ["晴转多云 12/2℃", "晴转阴 13/3℃", "小雨 10/7℃", "小雨 11/6℃", "阴 10/4℃", "阴 15/4℃", "阴转多云 13/6℃"] },
+    { name: "贵阳", vals: ["多云转阴 9/0℃", "阴 8/2℃", "阴 7/3℃", "小雨 8/4℃", "小雨 7/2℃", "小雨转阴 9/2℃", "阴 9/2℃"] },
+    { name: "兴义", vals: ["多云转阴 11/1℃", "多云转阴 12/2℃", "阴转小雨 11/5℃", "小雨 12/7℃", "小雨 9/4℃", "阴 10/3℃", "阴 10/4℃"] },
+    { name: "重庆", vals: ["多云 11/5℃", "阴 10/8℃", "阴 11/9℃", "小雨 11/10℃", "阴 10/6℃", "阴 12/6℃", "小雨 12/7℃"] },
+    { name: "普者黑", vals: ["多云 16/2℃", "多云 17/5℃", "多云 17/6℃", "多云转小雨 19/6℃", "小雨 11/5℃", "阴 13/5℃", "阴 18/6℃"] },
+    { name: "建水", vals: ["多云 17/10℃", "小雨转多云 18/10℃", "多云 19/10℃", "多云 21/9℃", "多云 20/7℃", "阴 17/8℃", "阴 17/8℃"] },
+    { name: "昆明", vals: ["多云 14/5℃", "多云 16/5℃", "多云 17/6℃", "多云 17/5℃", "阴转多云 13/5℃", "阴转多云 18/6℃", "小雨转多云 13/6℃"] },
+    { name: "广州", vals: ["晴转多云 14/4℃", "多云 17/7℃", "多云 20/13℃", "多云 20/13℃", "多云 17/8℃", "多云 15/6℃", "多云转晴 16/6℃"] },
+    { name: "海陵岛", vals: ["晴 14/10℃ 风5级", "晴 18/13℃ 风4级", "晴 18/16℃ 风4级", "晴 20/17℃ 风4级", "晴 18/16℃ 风4级", "晴 16/14℃ 风5级", "晴 16/13℃ 风5级"] },
+    { name: "桂林", vals: ["多云 12/1℃", "阴转小雨 12/4℃", "小雨 13/8℃", "小雨 10/7℃", "多云 11/5℃", "晴 14/5℃", "晴 14/4℃"] },
+    { name: "靖西", vals: ["晴转多云 13/4℃", "晴转多云 15/4℃", "阴 13/9℃", "阴转小雨 15/11℃", "阴转小雨 14/7℃", "阴转多云 13/6℃", "阴 13/6℃"] }
+  ]
+};
+
+/* ============ 页面逻辑：标签切换、路线地图、城市面板、天气表、清单 ============ */
+(function () {
+  "use strict";
+
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const esc = (s) =>
+    String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  /* 城市坐标（经度, 纬度）—— 路线节点只存 id，投影时从这里取点 */
+  const CITY_COORDS = {
+    nanning: [108.32, 22.82], libo: [107.88, 25.41], xijiang: [108.17, 26.50],
+    guiyang: [106.63, 26.65], anshun: [105.95, 26.25], xingyi: [104.90, 25.09],
+    baise: [106.62, 23.90], chongqing: [106.55, 29.56], zunyi: [106.93, 27.73],
+    puzhehei: [104.16, 24.10], mile: [103.43, 24.41], jianshui: [102.83, 23.62],
+    kunming: [102.72, 25.04], wuzhou: [111.28, 23.48], zhaoqing: [112.47, 23.05],
+    guangzhou: [113.26, 23.13], foshan: [113.12, 23.02], kaiping: [112.70, 22.38],
+    hailingdao: [111.80, 21.60], liuzhou: [109.42, 24.33], guilin: [110.29, 25.28],
+    yangshuo: [110.50, 24.78], huangyao: [111.20, 24.25], mingshi: [107.03, 22.63],
+    detian: [106.66, 22.86], jingxi: [106.42, 23.13], haokunhu: [106.55, 24.30]
+  };
+  const nodeLonLat = (n) => {
+    const c = CITY_COORDS[n.id] || [104, 24];
+    return [n.lon != null ? n.lon : c[0], n.lat != null ? n.lat : c[1]];
+  };
+
+  const TAB_IDS = ["overview", "A", "B", "C", "D", "E", "F", "weather", "tips"];
+
+  /* ---------------- 天气小工具 ---------------- */
+  function wxClass(text) {
+    const t = String(text || "");
+    if (/雪/.test(t)) return "snow";
+    if (/雨/.test(t)) return "rain";
+    if (/^晴|^少云/.test(t)) return "sun";
+    if (/^阴/.test(t) && !/多云/.test(t)) return "overcast";
+    return "cloud";
+  }
+  function wxChip(text) {
+    return `<span class="wx-chip wx-${wxClass(text)}">${esc(text)}</span>`;
+  }
+  function wxChipCell(text) {
+    return `<span class="wxc ${wxClass(text)}">${esc(text)}</span>`;
+  }
+
+  /* ---------------- 地图投影与 SVG ---------------- */
+  function makeProjection(nodes, W, H, padX, padY, compact) {
+    const k = Math.cos((25 * Math.PI) / 180);
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    nodes.forEach((n) => {
+      const [lon, lat] = nodeLonLat(n);
+      const x = lon * k, y = -lat;
+      if (x < minX) minX = x;
+      if (x > maxX) maxX = x;
+      if (y < minY) minY = y;
+      if (y > maxY) maxY = y;
+    });
+    const dx = Math.max(maxX - minX, 0.001);
+    const dy = Math.max(maxY - minY, 0.001);
+    const s = Math.min((W - 2 * padX) / dx, (H - 2 * padY) / dy);
+    const ox = (W - dx * s) / 2 - minX * s;
+    const oy = (H - dy * s) / 2 - minY * s;
+    const proj = (lon, lat) => ({ x: ox + lon * k * s, y: oy + -lat * s });
+    const pos = {};
+    nodes.forEach((n) => {
+      const [lon, lat] = nodeLonLat(n);
+      const p = proj(lon, lat);
+      pos[n.id] = { x: p.x + (compact ? 0 : n.ox || 0), y: p.y + (compact ? 0 : n.oy || 0) };
+    });
+    return { pos, proj };
+  }
+
+  function routeSequence(plan) {
+    return [plan.map.legs[0].a].concat(plan.map.legs.map((l) => l.b));
+  }
+
+  function miniMapSVG(plan) {
+    const W = 360, H = 188;
+    const { pos } = makeProjection(plan.map.nodes, W, H, 34, 30, true);
+    const seq = routeSequence(plan);
+    const pts = seq.map((id) => `${pos[id].x.toFixed(1)},${pos[id].y.toFixed(1)}`).join(" ");
+    const stops = plan.map.nodes.map((n) => {
+      const p = pos[n.id];
+      if (n.start) {
+        return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="5.4" fill="${plan.color}" stroke="#fff" stroke-width="2"/>`;
+      }
+      return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.7" fill="#fff" stroke="${plan.color}" stroke-width="2.2"/>`;
+    }).join("");
+    let grid = "";
+    for (let x = 45; x < W; x += 45) grid += `<line x1="${x}" y1="0" x2="${x}" y2="${H}"/>`;
+    for (let y = 38; y < H; y += 42) grid += `<line x1="0" y1="${y}" x2="${W}" y2="${y}"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(plan.short)}路线缩略图">
+      <defs><linearGradient id="mg-${plan.id}" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fbf8f1"/><stop offset="1" stop-color="#f1e9da"/>
+      </linearGradient></defs>
+      <rect width="${W}" height="${H}" rx="14" fill="url(#mg-${plan.id})"/>
+      <g stroke="#e6dccb" stroke-width="1" opacity=".65">${grid}</g>
+      <path d="M -10 150 C 70 120 120 160 190 142 S 300 118 370 148" fill="none" stroke="#e2d6c2" stroke-width="1.2" opacity=".8"/>
+      <polyline points="${pts}" fill="none" stroke="${plan.color}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".12"/>
+      <polyline points="${pts}" fill="none" stroke="${plan.color}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      ${stops}
+    </svg>`;
+  }
+
+  function fullMapSVG(plan) {
+    const W = 760, H = 460;
+    const { pos, proj } = makeProjection(plan.map.nodes, W, H, 64, 58, false);
+    const seq = routeSequence(plan);
+    const pts = seq.map((id) => `${pos[id].x.toFixed(1)},${pos[id].y.toFixed(1)}`).join(" ");
+
+    let grid = "";
+    for (let x = 60; x < W; x += 64) grid += `<line class="map-bg-grid" x1="${x}" y1="0" x2="${x}" y2="${H}"/>`;
+    for (let y = 58; y < H; y += 64) grid += `<line class="map-bg-grid" x1="0" y1="${y}" x2="${W}" y2="${y}"/>`;
+
+    const regions = (plan.map.regions || []).map((r) => {
+      const p = proj(r.lon, r.lat);
+      return `<text class="prov-label" x="${p.x.toFixed(1)}" y="${p.y.toFixed(1)}" text-anchor="middle">${esc(r.n)}</text>`;
+    }).join("");
+
+    const legPills = plan.map.legs.map((leg) => {
+      const a = pos[leg.a], b = pos[leg.b];
+      const mx = (a.x + b.x) / 2 + (leg.ldx || 0);
+      const my = (a.y + b.y) / 2 + (leg.ldy || 0);
+      let tw = 0;
+      Array.from(leg.label).forEach((ch) => { tw += ch.charCodeAt(0) > 255 ? 10.4 : 6.1; });
+      const w = tw + 18;
+      const h = 20;
+      return `<g class="leg-pill"><rect x="${(mx - w / 2).toFixed(1)}" y="${(my - h / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="10"/>` +
+        `<text x="${mx.toFixed(1)}" y="${(my + 3.7).toFixed(1)}" text-anchor="middle">${esc(leg.label)}</text></g>`;
+    }).join("");
+
+    const nodes = plan.map.nodes.map((n) => {
+      const p = pos[n.id];
+      const lx = n.lx || 0;
+      const ly = n.ly == null ? 26 : n.ly;
+      return `<g class="node${n.start ? " node-start" : ""}" data-city="${n.id}" tabindex="0" role="button" aria-label="查看${esc(n.label)}的玩法与美食" transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)})">
+        <circle class="node-ring" r="19" stroke="${plan.color}"></circle>
+        <circle class="node-dot" r="12.5" stroke="${plan.color}"></circle>
+        <text class="node-num" text-anchor="middle" y="4">${esc(n.num)}</text>
+        <text class="node-name" x="${lx}" y="${ly}" text-anchor="middle">${esc(n.label)}</text>
+      </g>`;
+    }).join("");
+
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(plan.short)}路线示意图：${esc(plan.map.legs.map((l) => l.label).join("，"))}">
+      <defs>
+        <linearGradient id="bg-${plan.id}" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fcf9f3"/><stop offset="0.55" stop-color="#f8f3e8"/><stop offset="1" stop-color="#f0e7d6"/>
+        </linearGradient>
+      </defs>
+      <rect width="${W}" height="${H}" fill="url(#bg-${plan.id})"/>
+      <g>${grid}</g>
+      <path d="M -10 404 C 120 356 236 430 366 394 S 606 344 780 402" fill="none" stroke="#e0d4be" stroke-width="1.2" opacity=".75"/>
+      <path d="M -10 426 C 130 380 250 448 384 414 S 618 366 780 420" fill="none" stroke="#e6dcc9" stroke-width="1" opacity=".7"/>
+      <circle cx="${(W - 42).toFixed(0)}" cy="42" r="17" fill="rgba(255,253,248,.72)" stroke="#d9cdb8"/>
+      <path d="M ${W - 42} 29 l 5 12 h -10 z" fill="#7c6d54"/>
+      <path d="M ${W - 42} 55 l 5 -12 h -10 z" fill="#c9bca6"/>
+      <text x="${W - 42}" y="27" text-anchor="middle" font-size="9" font-weight="700" fill="#6b5d47" font-family="sans-serif">N</text>
+      ${regions}
+      <polyline class="route-shadow" points="${pts}"/>
+      <polyline class="route-line" points="${pts}" stroke="${plan.color}"/>
+      <polyline class="route-dash" points="${pts}"/>
+      ${legPills}
+      ${nodes}
+    </svg>`;
+  }
+
+  /* ---------------- 城市详情面板 ---------------- */
+  function selectCity(planId, cityId) {
+    const plan = PLANS.find((p) => p.id === planId);
+    const node = plan && plan.map.nodes.find((n) => n.id === cityId);
+    const city = CITIES[cityId];
+    if (!plan || !node || !city) return;
+
+    const wrap = document.querySelector(`[data-map="${planId}"]`);
+    if (wrap) {
+      wrap.querySelectorAll(".node").forEach((g) => g.classList.toggle("is-active", g.dataset.city === cityId));
+    }
+    const panel = document.querySelector(`[data-city-panel="${planId}"]`);
+    if (!panel) return;
+
+    const wxRow = (node.dates || []).map((d) => {
+      const t = (city.wx && city.wx[d]) || "";
+      return t ? `<span class="wx-chip wx-${wxClass(t)}">${esc(d)} ${esc(t)}</span>` : "";
+    }).join("");
+
+    const plays = city.plays.map((it) => {
+      const free = /免费|含在/.test(it[2]);
+      return `<li class="poi">
+        <div class="poi-top"><span class="poi-name">${esc(it[0])}</span>
+          <span class="chip chip-time">建议 ${esc(it[1])}</span>
+          <span class="chip ${free ? "chip-free" : "chip-money"}">${esc(it[2])}</span></div>
+        <p class="poi-desc">${esc(it[3])}</p>
+      </li>`;
+    }).join("");
+
+    const foods = city.foods.map((f) => `<li class="food">
+      <span class="food-shop">${esc(f[0])}</span>
+      <span class="food-dish">${esc(f[1])}</span>
+      <span class="food-price">${esc(f[2])}</span>
+      <span class="food-note">${esc(f[3])}</span>
+    </li>`).join("");
+
+    const stopLabel = node.start ? "起点 / 终点" : `第 ${esc(node.num)} 站`;
+
+    panel.innerHTML = `
+      <div class="city-kicker">方案 ${plan.id} · ${stopLabel}</div>
+      <div class="city-top">
+        <div>
+          <h3 class="city-name">${esc(city.name)}</h3>
+          <p class="city-theme">${esc(city.theme)}</p>
+        </div>
+      </div>
+      <div class="city-wx-row">${wxRow}</div>
+      <div class="city-meta">
+        <div><b>建议停留：</b>${esc(city.stay)}</div>
+        <div><b>住哪儿：</b>${esc(city.area)}</div>
+      </div>
+      <div class="block">
+        <h4 class="block-title">玩什么 <small>建议时长 · 参考门票</small></h4>
+        <ul class="poi-list">${plays}</ul>
+      </div>
+      <div class="block">
+        <h4 class="block-title">吃什么 <small>参考店铺 · 人均消费</small></h4>
+        <ul class="food-list">${foods}</ul>
+      </div>
+      <div class="elder-tip"><b>带长辈的小提醒</b>${esc(city.tip)}</div>
+      <p class="price-note">门票 / 人均为 2026-12 公开信息整理，仅供预算参考；景区淡旺季、店铺菜单与营业时间可能浮动，出发前以官方当日公告为准。</p>
+    `;
+    panel.scrollTop = 0;
+  }
+
+  function bindPlan(p) {
+    const wrap = document.querySelector(`[data-map="${p.id}"]`);
+    if (!wrap) return;
+    wrap.querySelectorAll(".node").forEach((g) => {
+      const go = () => selectCity(p.id, g.dataset.city);
+      g.addEventListener("click", go);
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " " || e.key === "Spacebar") {
+          e.preventDefault();
+          go();
+        }
+      });
+    });
+  }
+
+  /* ---------------- 方案模板 ---------------- */
+  function dayHTML(d) {
+    const items = d.items.map(([t, x]) => `<li><span class="t">${esc(t)}</span><span>${esc(x)}</span></li>`).join("");
+    return `<article class="day">
+      <div class="day-left">
+        <div class="day-no">${esc(d.d)}</div>
+        <div class="day-date"><b>${esc(d.date)}</b>${esc(d.wd)}</div>
+      </div>
+      <div class="day-main">
+        <div class="day-title-row">
+          <h4 class="day-title">${esc(d.title)}</h4>
+          <span class="drive-chip">车程 ${esc(d.drive)}</span>
+          <span class="wx-chip wx-${wxClass(d.wx)}">${esc(d.wx)}</span>
+        </div>
+        <p class="day-route">路线：<b>${esc(d.route)}</b></p>
+        <ul class="sched">${items}</ul>
+        <div class="day-foot">
+          <span><b>住宿：</b>${esc(d.stay)}</span>
+          <span class="day-tip"><b>贴士：</b>${esc(d.tip)}</span>
+        </div>
+      </div>
+    </article>`;
+  }
+
+  function planPanelHTML(p) {
+    const tags = p.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("");
+    const days = p.days.map(dayHTML).join("");
+    const alts = p.alternatives.map((a) => `<li>${esc(a)}</li>`).join("");
+    return `<section class="tab-panel plan-panel" id="tab-${p.id}" role="tabpanel" aria-labelledby="tabbtn-${p.id}" data-plan="${p.id}" style="--accent:${p.color}" hidden>
+      <div class="plan-hero">
+        <div class="plan-head">
+          <div>
+            <div class="plan-kicker">方案 ${p.id} · ${esc(p.badge)}</div>
+            <h2 class="plan-title">${esc(p.title)}</h2>
+            <p class="plan-sub">${esc(p.summary)}</p>
+            <div class="plan-tags">${tags}</div>
+          </div>
+          <button type="button" class="btn" data-goto="overview" style="background:rgba(255,255,255,.14);box-shadow:none;border:1px solid rgba(255,255,255,.28)">← 返回总览对比</button>
+        </div>
+        <div class="plan-stats">
+          <div class="pstat"><b>${esc(p.km.replace("约 ", ""))}</b><span>总里程（含市内）</span></div>
+          <div class="pstat"><b>${esc(p.drive.replace("约 ", ""))}</b><span>纯驾驶 · ${esc(p.perDay)}</span></div>
+          <div class="pstat"><b>${esc(p.intensity)}</b><span>驾驶强度 · ${esc(p.intensityNote)}</span></div>
+          <div class="pstat"><b>${p.weatherScore}<small>/10</small></b><span>天气友好度 · ${esc(p.wxText)}</span></div>
+          <div class="pstat"><b>${esc(p.budget.replace("约 ", ""))}</b><span>3 人预算参考</span></div>
+        </div>
+        <div class="wx-strategy"><b>天气策略</b>${esc(p.wxStrategy)}</div>
+      </div>
+      <div class="plan-body">
+        <div class="plan-layout">
+          <div class="card map-card">
+            <div class="map-head">
+              <h3 class="map-title">路线地图 · ${esc(p.short)}</h3>
+              <span class="map-note">示意图 · 非精确比例 ｜ 车程为含休息估算</span>
+            </div>
+            <div class="map-wrap" data-map="${p.id}">${fullMapSVG(p)}</div>
+            <div class="map-foot">
+              <span class="lg-item"><span class="lg-node start"></span>起点 / 终点</span>
+              <span class="lg-item"><span class="lg-node"></span>停留城市（可点击）</span>
+              <span class="lg-item"><span class="lg-line"></span>行车路线</span>
+              <span class="lg-item"><span class="lg-pill">≈2.5h · 170km</span>城际车程 · 里程</span>
+              <span class="map-hint">点城市圆点，看玩什么 / 吃什么 / 人均 →</span>
+            </div>
+          </div>
+          <aside class="card city-card" data-city-panel="${p.id}" aria-live="polite"></aside>
+        </div>
+        <div class="days-head">
+          <div>
+            <div class="sec-kicker">DAY BY DAY</div>
+            <h3>逐日行程 · 几点到哪、玩多久、住哪里</h3>
+          </div>
+          <span class="sec-desc">每天只排 1 个核心景点；时间点为建议，可按体力前后浮动 30–60 分钟</span>
+        </div>
+        <div class="days">${days}</div>
+        <div class="alt-box"><b>备选与调整</b><ul>${alts}</ul></div>
+      </div>
+    </section>`;
+  }
+
+  /* ---------------- 总览渲染 ---------------- */
+  function meterHTML(score) {
+    const n = Math.round(Number(score) || 0);
+    let out = "";
+    for (let i = 1; i <= 10; i++) out += `<i class="${i <= n ? "on" : ""}"></i>`;
+    return out;
+  }
+
+  function renderOverview() {
+    const cards = PLANS.map((p) => `<article class="plan-card" style="--accent:${p.color}">
+      <div class="card-head"><span class="card-badge">${esc(p.badge)}</span><span class="card-id">${p.id}</span></div>
+      <div class="mini-map">${miniMapSVG(p)}</div>
+      <div class="card-body">
+        <h3 class="card-title">${esc(p.title)}</h3>
+        <p class="card-theme">${esc(p.theme)}</p>
+        <div class="card-tags">${p.tags.slice(0, 4).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+        <div class="card-stats">
+          <div class="stat-mini"><b>${esc(p.km.replace("约 ", ""))}</b><span>总里程</span></div>
+          <div class="stat-mini"><b>${esc(p.drive.replace("约 ", ""))}</b><span>纯驾驶</span></div>
+          <div class="stat-mini"><b>${esc(p.intensity)}</b><span>${esc(p.intensityNote)}</span></div>
+        </div>
+        <div class="meter-row"><span>天气友好度</span><div class="meter">${meterHTML(p.weatherScore)}</div><b>${p.weatherScore}/10</b></div>
+        <p class="card-theme" style="margin-top:10px;color:#3f4d47">${esc(p.oneLiner)}</p>
+        <div class="card-actions">
+          <button type="button" class="btn" data-goto="${p.id}">查看完整路线 →</button>
+          <span class="linkish" data-goto="${p.id}">${p.id} 线 · 3 人 ${esc(p.budget.replace("约 ", ""))}</span>
+        </div>
+      </div>
+    </article>`).join("");
+    $("#plan-cards").innerHTML = cards;
+
+    const rows = PLANS.map((p) => `<tr style="--accent:${p.color}">
+      <td class="plan-cell"><span class="dot"></span>${p.id} · ${esc(p.short)}<small>${esc(p.badge)}</small></td>
+      <td>${esc(p.km)} · ${esc(p.drive)}<small>${esc(p.perDay)} · ${esc(p.intensityNote)}</small></td>
+      <td class="nowrap">${esc(p.intensity)}</td>
+      <td class="nowrap"><span class="star">${p.weatherScore}<span class="off">/10</span></span><small>${esc(p.wxText)}</small></td>
+      <td class="nowrap">${esc(p.budget)}</td>
+      <td>${esc(p.fits)}<small>${esc(p.oneLiner)}</small></td>
+    </tr>`).join("");
+    $("#cmp-table").innerHTML = `<thead><tr>
+      <th>方案</th><th>里程 · 驾驶 / 强度</th><th>驾驶强度</th><th>天气友好度</th><th>3 人预算参考</th><th>适合谁 · 一句话</th>
+    </tr></thead><tbody>${rows}</tbody>`;
+  }
+
+  /* ---------------- 方案面板注入 ---------------- */
+  function renderPlanPanels() {
+    $("#plan-mount").innerHTML = PLANS.map(planPanelHTML).join("");
+    PLANS.forEach((p) => {
+      bindPlan(p);
+      const first = p.map.nodes.find((n) => !n.start) || p.map.nodes[0];
+      selectCity(p.id, first.id);
+    });
+  }
+
+  /* ---------------- 天气与预算 ---------------- */
+  function renderWeather() {
+    const t = WX_TABLE;
+    const head = `<tr><th>城市 / 日期</th>${t.dates.map((d) => `<th>${esc(d.d)}<br><span style="font-weight:500;color:#9a8d78">${esc(d.wd)}</span></th>`).join("")}</tr>`;
+    const body = t.cities.map((c) => `<tr><th>${esc(c.name)}</th>${c.vals.map((v) => `<td>${wxChipCell(v)}</td>`).join("")}</tr>`).join("");
+    $("#wx-table").innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+
+    $("#wx-impact").innerHTML = PLANS.map((p) => `<div class="wx-insight mix">
+      <div class="wi-tag" style="color:${p.color}">方案 ${p.id} · ${esc(p.short)} · 天气 ${p.weatherScore}/10</div>
+      <h3>${esc(p.title)}</h3>
+      <p>${esc(p.wxStrategy)}</p>
+      <p style="margin-top:8px;color:var(--faint);font-size:12px">占比：${esc(p.km)} / ${esc(p.drive)} · 强度 ${esc(p.intensity)} · 预算 ${esc(p.budget)}</p>
+    </div>`).join("");
+  }
+
+  function renderBudget() {
+    const el = $("#budget-list");
+    if (!el) return;
+    el.innerHTML = PLANS.map((p) => `<li><b>${p.id} ${esc(p.short)}</b>：${esc(p.budget)} <span style="color:var(--faint)">· ${esc(p.km)} / ${esc(p.drive)}</span></li>`).join("");
+  }
+
+  /* ---------------- 出发清单（localStorage） ---------------- */
+  function initPack() {
+    const KEY = "nanning-trip-pack-2026";
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { saved = {}; }
+    $$("#pack-list input").forEach((inp) => {
+      inp.checked = !!saved[inp.dataset.pack];
+      inp.addEventListener("change", () => {
+        saved[inp.dataset.pack] = inp.checked;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) { /* 文件本地打开时可能受限，忽略 */ }
+      });
+    });
+  }
+
+  /* ---------------- 标签切换 ---------------- */
+  function activateTab(id, updateHash) {
+    if (!TAB_IDS.includes(id)) id = "overview";
+    $$(".tab").forEach((t) => t.setAttribute("aria-selected", t.dataset.tab === id ? "true" : "false"));
+    $$(".tab-panel").forEach((sec) => { sec.hidden = sec.id !== "tab-" + id; });
+    if (updateHash !== false) {
+      try { history.replaceState(null, "", "#tab-" + id); } catch (e) { location.hash = "tab-" + id; }
+    }
+    window.scrollTo(0, 0);
+    const btn = document.getElementById("tabbtn-" + id);
+    if (btn && btn.parentElement) {
+      const nav = btn.parentElement;
+      const target = btn.offsetLeft - nav.clientWidth / 2 + btn.clientWidth / 2;
+      nav.scrollTo({ left: Math.max(0, target), behavior: "auto" });
+    }
+  }
+
+  function initEvents() {
+    document.addEventListener("click", (e) => {
+      const goto = e.target.closest("[data-goto]");
+      if (goto) {
+        e.preventDefault();
+        activateTab(goto.dataset.goto);
+        return;
+      }
+      const tab = e.target.closest(".tab");
+      if (tab) activateTab(tab.dataset.tab);
+    });
+    window.addEventListener("hashchange", () => {
+      const id = (location.hash || "").replace(/^#tab-/, "");
+      if (TAB_IDS.includes(id)) activateTab(id, false);
+    });
+  }
+
+  function init() {
+    renderOverview();
+    renderPlanPanels();
+    renderWeather();
+    renderBudget();
+    initPack();
+    initEvents();
+    const initial = (location.hash || "").replace(/^#tab-/, "");
+    activateTab(TAB_IDS.includes(initial) ? initial : "overview", false);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+
+</script>
+</body>
+</html>
