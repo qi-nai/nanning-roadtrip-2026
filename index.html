@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>南宁出发 · 7 天 6 晚自驾游方案（6 条路线 · 天气 · 地图 · 玩法与美食）</title>
-<meta name="description" content="2026.12.21–12.27 南宁出发，带妈妈和外公的 7 天自驾游：6 条路线、可交互路线地图、逐日行程、城市玩法、门票与人均消费、一周天气。">
+<meta name="description" content="2026.12.21–12.27 南宁出发，带妈妈和外公的 7 天自驾游：默认打开主选 A 粤西→广州线，12/26 雨大/风大可从开平直接回南宁；含 6 条路线、可交互路线地图、逐日行程、城市玩法、门票与人均消费、一周天气。">
 <meta name="theme-color" content="#1d6a58">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -13,7 +13,7 @@
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:title" content="南宁出发 · 7 天 6 晚自驾游方案">
-<meta property="og:description" content="2026.12.21–12.27，6 条路线可选：主选 A 粤西→广州，次选 B 滇东南；交互地图、逐日行程、玩法时长、门票与美食人均、一周天气。">
+<meta property="og:description" content="2026.12.21–12.27，默认打开主选 A 粤西→广州线：12/26 海陵岛雨大/风大可从开平直接回南宁；含交互地图、逐日行程、玩法时长、门票与美食人均、一周天气。">
 <meta property="og:locale" content="zh_CN">
 <style>
 /* ============ 桂行记 · 旅行方案样式 ============ */
@@ -295,6 +295,19 @@ table.wx-table thead th:first-child{z-index:3}
   border-left:4px solid #ecc37f;border-radius:12px;padding:12px 15px;font-size:13.5px;line-height:1.7;color:#e7eee9;
 }
 .wx-strategy b{color:#f6d59c;font-weight:700;letter-spacing:.04em;margin-right:6px}
+.rain-plan{
+  position:relative;z-index:1;margin-top:14px;border-radius:14px;padding:13px 16px;
+  background:linear-gradient(135deg,rgba(126,178,206,.2),rgba(126,178,206,.08));
+  border:1px solid rgba(166,210,232,.34);border-left:4px solid #9fd0e8;
+  font-size:13px;line-height:1.7;color:#e6f0f5;
+}
+.rain-plan .rp-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.rain-plan .rp-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#102a35;background:#a8d8ec;border-radius:6px;padding:2px 7px;line-height:1.5}
+.rain-plan b{color:#fff;font-weight:700}
+.rain-plan p{margin:6px 0 0}
+.rain-plan ul{margin:6px 0 0;padding-left:18px}
+.rain-plan li{margin:4px 0}
+.rain-plan .rp-note{color:#bfd9e4;font-size:12px;margin-top:8px}
 .toll-note{position:relative;z-index:1;margin:10px 0 0;font-size:12px;line-height:1.65;color:#b8c9c1}
 .toll-note b{color:#f6d59c;font-weight:700;letter-spacing:.04em;margin-right:6px}
 .plan-body{padding-top:18px}
@@ -486,7 +499,10 @@ table.wx-table thead th:first-child{z-index:3}
   .pstat{background:#fff;border-color:#bbb}
   .pstat b,.pstat span{color:#111}
   .plan-tags .tag,.wx-strategy{background:#fff;color:#111;border-color:#bbb}
-  .wx-strategy b,.toll-note b{color:#111}
+  .wx-strategy b,.toll-note b,.rain-plan b{color:#111}
+  .rain-plan{background:#fff;color:#111;border-color:#999;border-left-color:#555}
+  .rain-plan .rp-tag{background:#eee;color:#111}
+  .rain-plan .rp-note{color:#333}
   .toll-note{color:#333}
   .city-card{position:static;max-height:none;overflow:visible}
   a{color:#111}
@@ -506,8 +522,8 @@ table.wx-table thead th:first-child{z-index:3}
         <span class="brand-text">桂行记<small>2026 WINTER · 7 DAYS</small></span>
       </a>
       <nav class="tabs" role="tablist" aria-label="页面导航">
-        <button class="tab" role="tab" id="tabbtn-overview" data-tab="overview" aria-controls="tab-overview" aria-selected="true">总览 · 怎么选</button>
-        <button class="tab" role="tab" id="tabbtn-A" data-tab="A" aria-controls="tab-A" aria-selected="false">A 粤西广州 · 主选</button>
+        <button class="tab" role="tab" id="tabbtn-overview" data-tab="overview" aria-controls="tab-overview" aria-selected="false">总览 · 怎么选</button>
+        <button class="tab" role="tab" id="tabbtn-A" data-tab="A" aria-controls="tab-A" aria-selected="true">A 粤西广州 · 主选</button>
         <button class="tab" role="tab" id="tabbtn-B" data-tab="B" aria-controls="tab-B" aria-selected="false">B 滇东南 · 次选</button>
         <button class="tab" role="tab" id="tabbtn-C" data-tab="C" aria-controls="tab-C" aria-selected="false">C 黔桂环线</button>
         <button class="tab" role="tab" id="tabbtn-D" data-tab="D" aria-controls="tab-D" aria-selected="false">D 桂西边关</button>
@@ -521,26 +537,26 @@ table.wx-table thead th:first-child{z-index:3}
 
   <main class="wrap">
     <!-- ================= 总览 ================= -->
-    <section class="tab-panel" id="tab-overview" role="tabpanel" aria-labelledby="tabbtn-overview">
+    <section class="tab-panel" id="tab-overview" role="tabpanel" aria-labelledby="tabbtn-overview" hidden>
       <div class="hero">
         <div class="hero-copy">
           <div class="eyebrow">2026 · 冬 · 7 天 6 晚 · 3 人自驾</div>
           <h1>带妈妈和外公，<br>去<em>冬天不冷</em>的地方。</h1>
-          <p class="lead"><b>12/21 傍晚已到梧州。</b>按最新预报，A 线后 6 天已重排：12/22 干爽先玩七星岩，12/23 转雨走室内双馆，12/24 最暖 24℃ 逛沙面 + 珠江夜游，12/25 小雨只留祖庙并转场开平，12/26 转干但海陵岛风 5–6 级（碉楼改上午、海滩只短停），12/27 放晴，<b>15:00 前回到南宁</b>。下面 6 条线仍可点地图城市看玩法、时长、门票与人均。</p>
+          <p class="lead"><b>12/21 傍晚已到梧州。</b>按最新预报，A 线后 6 天已重排：12/22 干爽先玩七星岩，12/23 转雨走室内双馆，12/24 最暖 24℃ 逛沙面 + 珠江夜游，12/25 小雨只留祖庙并转场开平。<b>12/26 海陵岛小雨 + 风 5–6 级：建议放弃上岛，从开平直接回南宁，周六 16:00–16:30 到家，不必等周日；</b>若转晴风小，才上岛住一晚、12/27 放晴返程。</p>
           <div class="hero-facts">
             <span class="pill"><i></i>12/21 周一 13:00 出发</span>
-            <span class="pill"><i></i>12/27 周日回南宁</span>
+            <span class="pill"><i></i>雨大可 12/26 周六回南宁</span>
             <span class="pill"><i></i>外公：身体好、能爬小山</span>
             <span class="pill"><i></i>先看天气再定路线</span>
           </div>
         </div>
         <aside class="hero-side" aria-label="天气洞察">
           <h2 class="side-title">已到梧州 · 后半程天气重排</h2>
-          <p class="side-sub">12/21 17:50 更新 · A 线与天气表已按最新预报同步</p>
+          <p class="side-sub">12/21 17:50 更新 · A 线已加“周六提前回”雨版</p>
           <div class="rhythm">
             <div class="rhythm-item"><span class="rt">12/22</span><span class="rx"><b>最佳窗口</b>：梧州 6–18℃ 无雨、肇庆 18℃ 基本无雨，<b>七星岩放心玩</b>。</span></div>
             <div class="rhythm-item"><span class="rt">12/23–25</span><span class="rx"><b>转雨</b>：23 日阵雨、24 日最暖 24℃ 只有零星小雨、25 日小雨 + 阵风。23 走室内双馆，24 全天排户外，25 只留祖庙 + 转场。</span></div>
-            <div class="rhythm-item"><span class="rt">12/26–27</span><span class="rx"><b>转干</b>：26 日无雨但海陵岛风 5–6 级，碉楼改上午、海滩只短停 20–30 分钟；27 日放晴，返程干爽。</span></div>
+            <div class="rhythm-item"><span class="rt">12/26–27</span><span class="rx"><b>周六看风定返程</b>：26 日开平无雨，但海陵岛小雨 + 风 5–6 级；<b>雨大/风大就放弃上岛，从开平直接回南宁</b>（16:00–16:30 到），周日在家休整；风小才上岛、27 日放晴返程。</span></div>
             <div class="rhythm-item"><span class="rt">结论</span><span class="rx"><b>A 线继续走，不必换线</b>；B 滇东南留作备选，C / E 雨更冷、F 持续小雨。</span></div>
           </div>
           <p class="side-note">天气来源：Open-Meteo 逐日预报（2026-12-21 17:50 更新），参考中央气象台趋势。A 线逐日行程、A 线城市与天气表已同步；B–F 的逐日文案仍是 12/18 旧预报，仅作备选参考。</p>
@@ -551,7 +567,7 @@ table.wx-table thead th:first-child{z-index:3}
         <div class="verdict-mark">选</div>
         <div>
           <h2>方案已定：主选 A 粤西→广州，次选 B 滇东南</h2>
-          <p><b>A 粤西→广州（天气 7.5/10 · 主选 · 最轻松）</b>：约 1,500 km、日均只开 2.3 小时；梧州骑楼、肇庆七星岩、广州早茶、佛山美食、开平碉楼、海陵岛看海一路吃过去，长辈最不累。<b>12/22 最干爽（18℃ 基本无雨）</b>；12/23–25 转小雨，已把室内博物馆放到 23 日、沙面 + 永庆坊 + 珠江夜游挪到 24 日最暖一天，25 日只留祖庙（室内多）并转场开平；26 日转干但海陵岛风 5–6 级，碉楼改上午、海滩只短停；27 日放晴返程。</p>
+          <p><b>A 粤西→广州（天气 7.5/10 · 主选 · 最轻松）</b>：约 1,500 km、日均只开 2.3 小时；梧州骑楼、肇庆七星岩、广州早茶、佛山美食、开平碉楼、海陵岛看海一路吃过去，长辈最不累。<b>12/22 最干爽（18℃ 基本无雨）</b>；12/23–25 转小雨，已把室内博物馆放到 23 日、沙面 + 永庆坊 + 珠江夜游挪到 24 日最暖一天，25 日只留祖庙（室内多）并转场开平；<b>26 日海陵岛小雨 + 风 5–6 级，建议放弃上岛，自力村后从开平直接回南宁，周六 16:00–16:30 到家，不用等周日</b>；若转晴风小，才上岛住一晚、27 日放晴返程。</p>
           <p><b>B 滇东南（天气 9/10 · 次选）</b>：15–21℃，前半周干爽，普者黑、弥勒温泉、建水小火车、昆明红嘴鸥一条龙，天气最舒服；代价是 D6 昆明→百色要开约 6.5 小时（备选可拆到兴义住一晚）。A 线目前没遇到必须换线的大雨，继续走即可。</p>
           <p class="alt">其余按推荐度排：<b>C 黔桂环线</b>（原计划）已保留并做了“雨天版”排序——小七孔抢在 12/22 晴天，12/24–25 的雨换成省博、青岩、安顺小吃，12/26 转阴再玩黄果树；<b>D 桂西边关</b> 每天只开 1.5–3 小时，是外公累了时的省力保底；<b>E 重庆</b> 最累，除非砍掉一站，否则不太建议带长辈走；<b>F 桂北漓江</b> 适合想看烟雨漓江、不介意下雨。</p>
         </div>
@@ -603,13 +619,13 @@ table.wx-table thead th:first-child{z-index:3}
             <div class="wi-list"><span class="wi-chip">广州 12/24 零星小雨 24/14℃</span><span class="wi-chip">广州 12/25 小雨 18/11℃</span><span class="wi-chip">佛山 小雨 18/11℃</span><span class="wi-chip">贵阳 中雨 9/4℃</span><span class="wi-chip">海陵岛 小雨 20/14℃ 风5–6级</span></div>
           </div>
           <div class="wx-insight mix">
-            <div class="wi-tag">12/26–27 · 转干放晴</div>
-            <h3>26 日风大、27 日放晴返程</h3>
-            <p>26 日广东降水基本结束，但海陵岛风 5–6 级、16/11℃，海边只短停 20–30 分钟；27 日放晴，海陵岛 16/9℃、南宁 16/6℃，返程路况好，尽量 15:00 前到南宁。</p>
-            <div class="wi-list"><span class="wi-chip">海陵岛 12/26 小雨转阴 16/11℃ 风5–6级</span><span class="wi-chip">开平 阴 15/8℃</span><span class="wi-chip">海陵岛 12/27 晴 16/9℃ 风5级</span><span class="wi-chip">南宁 晴 16/6℃</span></div>
+            <div class="wi-tag">12/26–27 · 周六看风，周日放晴</div>
+            <h3>26 日海陵岛风大，可周六提前回南宁</h3>
+            <p>26 日广东降水基本结束，开平阴 15/8℃、无雨；但海陵岛小雨 + 风 5–6 级，海边不好玩。建议自力村后放弃上岛，从开平直接回南宁（约 520–540 km、5.5–6.5 小时），<b>周六 16:00–16:30 到家，不用等周日</b>；只有转晴、风 ≤4 级才上岛，27 日放晴返程。</p>
+            <div class="wi-list"><span class="wi-chip">开平 12/26 阴 15/8℃</span><span class="wi-chip">海陵岛 12/26 小雨转阴 16/11℃ 风5–6级</span><span class="wi-chip">南宁 12/26 阴 16/9℃</span><span class="wi-chip">海陵岛 12/27 晴 16/9℃ 风5级</span><span class="wi-chip">南宁 12/27 晴 16/6℃</span></div>
           </div>
         </div>
-        <p class="wx-note">说明：以上为 12/21 17:50 更新的逐日预报（Open-Meteo，参考中央气象台趋势）；A 线逐日行程、A 线城市与天气表已同步重排；B–F 逐日文案仍为 12/18 版备选参考。完整 7 天 × 15 城市表格见“一周天气”。</p>
+        <p class="wx-note">说明：以上为 12/21 17:50 更新的逐日预报（Open-Meteo，参考中央气象台趋势）；A 线逐日行程、A 线城市与天气表已同步重排，并新增“12/26 雨大/风大则周六从开平直接回南宁”的雨版；B–F 逐日文案仍为 12/18 版备选参考。完整 7 天 × 15 城市表格见“一周天气”。</p>
       </section>
     </section>
 
@@ -1139,7 +1155,7 @@ Object.assign(CITIES, {
       ["马冈鹅（开平老店）", "烧鹅 / 卤鹅", "约¥60–80/人", "皮脆肉厚，点四分之一只够 3 人"],
       ["赤坎古镇糖水铺", "芝麻糊、番薯糖水", "约¥10–15/人", "逛累了来一碗热的"]
     ],
-    tip: "D5 下午小雨，15:30 先到塘口民宿入住歇脚，不自力村；D6 早上转干（降水概率 6%，8–15℃）08:30 去自力村（1.5–2 小时，上午顺光），10:30 出发去海陵岛，立园与赤坎古镇这次都不排。碉楼内楼梯陡，长辈上楼要扶稳。",
+    tip: "D5 下午小雨，15:30 先到塘口民宿入住歇脚，不自力村；D6 早上转干（8–15℃）08:30 去自力村（1.5–2 小时，上午顺光）。10:00 看海陵岛预报：有雨或风 ≥5 级就不上岛，10:30 从开平直接回南宁（约 520–540 km、5.5–6.5 小时，16:00–16:30 到）；转晴、风 ≤4 级才去海陵岛。立园与赤坎古镇这次都不排。碉楼内楼梯陡，长辈上楼要扶稳。",
     wx: { "12/21": "阴 14/5℃", "12/22": "零星小雨 18/9℃", "12/23": "小雨 22/14℃", "12/24": "零星小雨 24/15℃", "12/25": "小雨 19/12℃", "12/26": "阴 15/8℃", "12/27": "晴 15/6℃" }
   },
 
@@ -1160,7 +1176,7 @@ Object.assign(CITIES, {
       ["猪肠碌 · 阳江豆豉", "猪肠碌、豆豉小吃", "约¥15–25/人", "阳江特色小吃"],
       ["钱大妈海鲜饭店（闸坡店，连锁）", "海鲜、海胆饭", "约¥90–120/人", "明码标价，省心"]
     ],
-    tip: "D6 12:30 到海陵岛，午餐后先去南海 I 号博物馆（室内避风），16:00 十里银滩只走 20–30 分钟（风 5–6 级）；马尾岛看风况和体力，风大就放弃；D7 放晴，9:00 出发回南宁（约 5 小时）。海风大，带防风外套，帽子系绳，不下海。",
+    tip: "D6 12/26 先看预报：小雨或风 ≥5 级（当前预报正是小雨 + 5–6 级）就别上岛，自力村后从开平直接回南宁，周六 16:00–16:30 到家；转晴、风 ≤4 级才来：12:30 到，午餐后先去南海 I 号博物馆（室内避风），16:00 十里银滩只走背风侧 20–30 分钟，马尾岛看风况决定；D7 放晴 9:00 回南宁（约 5 小时）。海风大，带防风外套，帽子系绳，不下海。",
     wx: { "12/21": "阴 15/7℃（风5级）", "12/22": "阴 19/12℃（风4级）", "12/23": "阵雨 20/16℃（风4级）", "12/24": "阴 22/17℃（风4级）", "12/25": "小雨 20/14℃（风5–6级）", "12/26": "小雨转阴 16/11℃（风5–6级）", "12/27": "晴 16/9℃（风5级）" }
   }
 });
@@ -1799,8 +1815,8 @@ PLANS.push({
   short: "粤西广州线",
   title: "粤西→广州 · 岭南美食环线",
   theme: "梧州骑楼 · 肇庆七星岩 · 广州早茶 · 开平碉楼 · 海陵岛",
-  summary: "这次的主选方案：六条线里车程最短、吃住最成熟的一条——一路骑楼、早茶、碉楼、海岛，日均只开 2–3 小时，长辈最不累。按 12/21 傍晚最新预报重排：12/22 最干爽先玩七星岩，12/23 转雨走室内双馆，12/24 最暖逛沙面，12/25 小雨只留祖庙，12/26 风大下午只短停海滩，12/27 放晴返程。",
-  oneLiner: "本次主选：约 1,500 km、日均 2.3 小时；12/22 最干爽（18℃ 基本无雨），12/23–25 有小雨（24 日最暖 24℃），12/26 转干但海陵岛风 5–6 级，12/27 放晴返程。",
+  summary: "这次的主选方案：六条线里车程最短、吃住最成熟的一条——一路骑楼、早茶、碉楼、海岛，日均只开 2–3 小时，长辈最不累。按 12/21 傍晚最新预报重排：12/22 最干爽先玩七星岩，12/23 转雨走室内双馆，12/24 最暖逛沙面，12/25 小雨只留祖庙并转场开平；12/26 海陵岛若下雨或风 5 级以上，就不上岛、从开平直接回南宁，周六 16:00–16:30 到家，不必等周日。",
+  oneLiner: "本次主选：约 1,500 km、日均 2.3 小时；12/22 最干爽（18℃ 基本无雨），12/23–25 有小雨（24 日最暖 24℃），12/26 转干但海陵岛风 5–6 级：雨大/风大就从开平直接回南宁（周六到家），天气好才上岛、周日回。",
   fits: "不想长时间坐车、爱吃会吃、想兼顾城市与海边的家庭",
   color: "#23678a",
   km: "约 1,500 km",
@@ -1814,7 +1830,17 @@ PLANS.push({
   budgetNote: "3 人合计，含油费、高速费约 ¥615–770（过路费）、6 晚住宿 2 间、餐饮、门票，不含购物与海鲜大餐加菜",
   toll: "约 ¥615–770",
   tags: ["早茶", "骑楼", "碉楼", "海岛", "车程最短", "美食"],
-  wxStrategy: "12/21 傍晚行程中更新：12/22（D2）梧州 6–18℃、肇庆 18℃ 基本无雨，是后半程唯一整天干爽的窗口，七星岩放心玩；12/23（D3）起广东转零星到阵雨，把室内双馆（陈家祠、南越王博物院）放这天，沙面与珠江夜游整体挪到 12/24；12/24（D4）14–24℃ 是全程最暖、雨最弱（16%）的一天，全天排沙面、永庆坊、上下九；12/25（D5）冷空气过境，广州 / 佛山 / 开平小雨 + 阵风、11–19℃，南风古灶和露天碉楼都撤掉，只留祖庙（室内多）+ 午餐 + 转场开平；12/26（D6）降水概率降到 6% 但海陵岛风 5–6 级、16/11℃，碉楼改上午，下午南海 I 号室内避风、银滩只短停 20–30 分钟；12/27（D7）放晴 16℃ 左右，返程干爽，9:00 出发、15:00 前到南宁。",
+  wxStrategy: "12/21 傍晚行程中更新：12/22（D2）梧州 6–18℃、肇庆 18℃ 基本无雨，是后半程唯一整天干爽的窗口，七星岩放心玩；12/23（D3）起广东转零星到阵雨，把室内双馆（陈家祠、南越王博物院）放这天，沙面与珠江夜游整体挪到 12/24；12/24（D4）14–24℃ 是全程最暖、雨最弱（16%）的一天，全天排沙面、永庆坊、上下九；12/25（D5）冷空气过境，广州 / 佛山 / 开平小雨 + 阵风、11–19℃，南风古灶和露天碉楼都撤掉，只留祖庙（室内多）+ 午餐 + 转场开平；12/26（D6）开平转干 8–15℃，但海陵岛小雨 + 风 5–6 级阵风大，建议不去海岛：自力村后从开平直接回南宁（约 520–540 km、5.5–6.5 小时，16:00–16:30 到家），不必等周日；若转晴、风 ≤4 级，才按原计划上岛住一晚；12/27（D7）放晴 16℃，雨版已在南宁休整，晴版 9:00 从海陵岛返程、15:00 前到。",
+  rainPlan: {
+    tag: "雨天提前返程",
+    title: "12/26 周六可直接回南宁，不用等周日",
+    text: "决定点：12/25 晚或 12/26 07:00 看海陵岛预报。若 12/26 有雨或海上风 ≥5 级（当前预报小雨 + 5–6 级阵风），就不上岛；从开平直接回南宁更舒服，也避开海边大风。只有转晴、风 ≤4 级，才按原计划上岛住一晚。",
+    items: [
+      "雨版 · 周六回：08:30 自力村（雨大就跳过）→ 10:30 开平出发 → 12:00 服务区午餐 → 16:00–16:30 到南宁。约 520–540 km / 5.5–6.5 小时，高速费约 ¥230–270；省 1 晚住宿，12/27 周日在家休整。",
+      "晴版 · 原计划：08:30 自力村 → 10:30 去海陵岛 → 12:30 海鲜午餐 → 14:00 南海 I 号 → 16:00 银滩短停 → 住闸坡 → 12/27 09:00 回南宁，14:30–15:00 到。"
+    ],
+    note: "当前 12/26 海陵岛预报小雨转阴 16/11℃、风 5–6 级，建议直接按雨版走；周六开平到南宁白天 15–16℃、无雨，路况比周日更从容。带松鼠也适合早一天回家，不在海边吹大风。"
+  },
   map: {
     nodes: [
       { id: "nanning", label: "南宁", num: "起", dates: ["12/21", "12/27"], lx: 0, ly: 31, start: true },
@@ -1917,42 +1943,45 @@ PLANS.push({
       tip: "12/25 冷空气过境：小雨 + 阵风、11–19℃；南风古灶（露天）与自力村（露天碉楼）都撤掉，只留祖庙（室内多）+ 开车转场，别让长辈淋雨；自力村改到 12/26 08:30。"
     },
     {
-      d: "D6", date: "12/26", wd: "周六", title: "自力村晨游 → 海陵岛 · 南海 I 号避风", route: "开平 → 海陵岛",
+      d: "D6", date: "12/26", wd: "周六", title: "自力村 → 海陵岛；周六雨大/风大直接回南宁", route: "开平 → 海陵岛（雨版：开平 → 南宁）",
       drive: "约 165 km · 2.2 小时（含自力村段）", wx: "开平 阴 15/8℃ → 海陵岛 零星小雨转阴 16/11℃（风 5–6 级）",
       toll: "约 ¥65–85",
       items: [
         ["08:00", "早餐、退房（行李装车）。"],
         ["08:30", "自力村碉楼群（1.5–2 小时；昨晚雨停、今天无雨，上午顺光；碉楼内楼梯陡，长辈只走一层）。"],
-        ["10:30", "出发去海陵岛（约 2 小时）。"],
-        ["12:30", "到闸坡，海鲜午餐（先问价）。"],
-        ["14:00", "南海 I 号博物馆（1.5–2 小时，室内避风最稳）。"],
-        ["16:00", "十里银滩（风 5–6 级，只走背风侧 20–30 分钟，防风外套、帽子系绳；不下水、不靠近大角湾收费口）。"],
-        ["17:00", "回公寓歇脚；马尾岛日落看体力和风况，风大就放弃。"],
-        ["18:30", "闸坡渔港海鲜 / 鹅乸饭。"]
+        ["10:00", "【定方案】看海陵岛预报：有雨或风 ≥5 级 → 雨版，直接回南宁；转晴、风 ≤4 级 → 晴版，上岛。"],
+        ["10:30", "【雨版】开平出发回南宁（约 520–540 km、5.5–6.5 小时）；12:00 服务区午餐，16:00–16:30 到家。"],
+        ["10:30", "【晴版】出发去海陵岛（约 2 小时）。"],
+        ["12:30", "【晴版】到闸坡，海鲜午餐（先问价）。"],
+        ["14:00", "【晴版】南海 I 号博物馆（1.5–2 小时，室内避风最稳）。"],
+        ["16:00", "【晴版】十里银滩（风 5–6 级，只走背风侧 20–30 分钟，防风外套、帽子系绳；不下水、不靠近大角湾收费口）。"],
+        ["17:00", "【晴版】回公寓歇脚；马尾岛日落看体力和风况，风大就放弃。"],
+        ["18:30", "【晴版】闸坡渔港海鲜 / 鹅乸饭。"]
       ],
-      stay: "住海陵岛闸坡 / 保利银滩（1 晚）",
-      tip: "12/26 转干（降水概率 6%），但海上风 5–6 级、阵风更大，体感比 16℃ 冷；碉楼放上午光线好，海滩压缩到 20–30 分钟，主要时间留给室内博物馆和吃饭。"
+      stay: "雨版：回南宁家中；晴版：住海陵岛闸坡 / 保利银滩（1 晚）",
+      tip: "当前预报海陵岛 12/26 小雨转阴 16/11℃、风 5–6 级且阵风大，带长辈和松鼠都不适合久待海边，建议走雨版：不上岛，自力村后直接从开平回南宁，周六 16:00–16:30 到家；只有 12/25 晚确认转晴、风 ≤4 级，才切晴版上岛。"
     },
     {
-      d: "D7", date: "12/27", wd: "周日", title: "海陵岛 → 南宁 · 放晴返程", route: "海陵岛 → 南宁",
+      d: "D7", date: "12/27", wd: "周日", title: "海陵岛 → 南宁 · 放晴返程（雨版周日休整）", route: "海陵岛 → 南宁（雨版：已在南宁休整）",
       drive: "约 480 km · 5 小时", wx: "海陵岛 晴 16/9℃（风 5 级）→ 南宁 晴 16/6℃",
       toll: "约 ¥220–260",
       items: [
-        ["08:00", "早餐；若想补拍晴天海景，08:15 十里银滩晨阳 20 分钟（风仍大，外套穿好）。"],
-        ["09:00", "退房出发（经茂名 / 玉林），一路干爽。"],
-        ["11:00", "服务区休息 15 分钟。"],
-        ["12:30", "服务区午餐 30 分钟。"],
-        ["14:30–15:00", "到南宁，结束行程。"]
+        ["雨版", "若 12/26 已提前回南宁：今天睡到自然醒、整理行李，不开车；可在家附近喝早茶。"],
+        ["08:00", "【晴版】早餐；若想补拍晴天海景，08:15 十里银滩晨阳 20 分钟（风仍大，外套穿好）。"],
+        ["09:00", "【晴版】退房出发（经茂名 / 玉林），一路干爽。"],
+        ["11:00", "【晴版】服务区休息 15 分钟。"],
+        ["12:30", "【晴版】服务区午餐 30 分钟。"],
+        ["14:30", "【晴版】15:00 前到南宁，结束行程。"]
       ],
-      stay: "回南宁",
-      tip: "12/27 放晴（16℃ 左右），返程视线好；今天 5 小时高速，两人轮换；周日 16:00 后进南宁会堵，尽量 15:00 前到。"
+      stay: "回南宁（雨版周六已到家）",
+      tip: "若周六已按雨版回南宁，今天完全休整，不用再开 5 小时；若走晴版，12/27 放晴 16℃ 左右，9:00 出发、15:00 前到，周日 16:00 后进南宁会堵。"
     }
   ],
   alternatives: [
+    "若 12/26 海陵岛下雨或风 5 级以上（当前预报小雨 + 5–6 级阵风）：放弃上岛，12/26 10:30 从开平直接回南宁（约 520–540 km、5.5–6.5 小时），16:00–16:30 到家；省 1 晚住宿，12/27 周日在家休整。",
     "若 12/24 广州转大雨：把珠江夜游改到 D3（有顶舱位），D4 只留永庆坊 + 上下九室内段，沙面删掉。",
     "若 12/25 佛山雨太大不想进祖庙：广州直接去开平（约 1.5–2 小时），下午只泡民宿，傍晚雨停再逛赤坎外围。",
-    "若 12/26 海陵岛阵风更大不想上岛：开平多住一晚，D6 改新会陈皮村 + 圭峰山（约 1 小时车程），D7 新会→南宁约 4.5 小时。",
-    "若 12/27 放晴想多待：可 10:30 再走，15:00–15:30 到南宁，别拖到傍晚。"
+    "若走晴版、12/27 放晴想多待：可 10:30 再走，15:00–15:30 到南宁，别拖到傍晚。"
   ]
 });
 
@@ -2569,6 +2598,12 @@ const WX_TABLE = {
     const tags = p.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("");
     const days = p.days.map(dayHTML).join("");
     const alts = p.alternatives.map((a) => `<li>${esc(a)}</li>`).join("");
+    const rainBox = p.rainPlan ? `<div class="rain-plan">
+        <div class="rp-head"><span class="rp-tag">${esc(p.rainPlan.tag || "雨天备选")}</span><b>${esc(p.rainPlan.title || "")}</b></div>
+        ${p.rainPlan.text ? `<p>${esc(p.rainPlan.text)}</p>` : ""}
+        ${p.rainPlan.items && p.rainPlan.items.length ? `<ul>${p.rainPlan.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        ${p.rainPlan.note ? `<p class="rp-note">${esc(p.rainPlan.note)}</p>` : ""}
+      </div>` : "";
     return `<section class="tab-panel plan-panel" id="tab-${p.id}" role="tabpanel" aria-labelledby="tabbtn-${p.id}" data-plan="${p.id}" style="--accent:${p.color}" hidden>
       <div class="plan-hero">
         <div class="plan-head">
@@ -2589,6 +2624,7 @@ const WX_TABLE = {
           <div class="pstat"><b>${esc(p.toll.replace("约 ", ""))}</b><span>高速费参考 · 一类客车</span></div>
         </div>
         <p class="toll-note"><b>高速费估算</b>按 5/7 座一类客车估算（高速路段约 0.45–0.55 元/km，含少量桥隧；市区 / 景区道路多免费），ETC 通常另享 95–98 折；每日金额见下方逐日行程，实际以收费站为准。</p>
+        ${rainBox}
         <div class="wx-strategy"><b>天气策略</b>${esc(p.wxStrategy)}</div>
       </div>
       <div class="plan-body">
@@ -2714,12 +2750,26 @@ const WX_TABLE = {
   }
 
   /* ---------------- 标签切换 ---------------- */
+  const DEFAULT_TAB = "A";
+  function hashForTab(id) {
+    return PLAN_ORDER.includes(id) ? "plan-" + id : "tab-" + id;
+  }
+  function tabFromHash(rawHash) {
+    const raw = String(rawHash || "").replace(/^#/, "");
+    if (!raw) return null;
+    // 旧版主选粤西的方案编号是 D，旧链接 #tab-D 自动回到现在的 A 线
+    if (raw === "tab-D") return "A";
+    const m = raw.match(/^(?:tab|plan)-(.+)$/);
+    if (m && TAB_IDS.includes(m[1])) return m[1];
+    if (TAB_IDS.includes(raw)) return raw;
+    return null;
+  }
   function activateTab(id, updateHash) {
     if (!TAB_IDS.includes(id)) id = "overview";
     $$(".tab").forEach((t) => t.setAttribute("aria-selected", t.dataset.tab === id ? "true" : "false"));
     $$(".tab-panel").forEach((sec) => { sec.hidden = sec.id !== "tab-" + id; });
     if (updateHash !== false) {
-      try { history.replaceState(null, "", "#tab-" + id); } catch (e) { location.hash = "tab-" + id; }
+      try { history.replaceState(null, "", "#" + hashForTab(id)); } catch (e) { location.hash = hashForTab(id); }
     }
     window.scrollTo(0, 0);
     const btn = document.getElementById("tabbtn-" + id);
@@ -2742,8 +2792,8 @@ const WX_TABLE = {
       if (tab) activateTab(tab.dataset.tab);
     });
     window.addEventListener("hashchange", () => {
-      const id = (location.hash || "").replace(/^#tab-/, "");
-      if (TAB_IDS.includes(id)) activateTab(id, false);
+      const id = tabFromHash(location.hash);
+      if (id) activateTab(id, true);
     });
   }
 
@@ -2755,8 +2805,8 @@ const WX_TABLE = {
     renderBudget();
     initPack();
     initEvents();
-    const initial = (location.hash || "").replace(/^#tab-/, "");
-    activateTab(TAB_IDS.includes(initial) ? initial : "overview", false);
+    const initial = tabFromHash(location.hash) || DEFAULT_TAB;
+    activateTab(initial, true);
   }
 
   if (document.readyState === "loading") {
